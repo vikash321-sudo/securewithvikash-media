@@ -135,6 +135,19 @@ Per channel:
 Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the rest as drafts and say so.
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
+## 4b. TikTok (Metricool)
+TikTok is scheduled through **Metricool** (brand blogId `8556786`, timezone Europe/London), not Buffer.
+Metricool Free = **20 posts per month**, so TikTok gets **one reel every other day** (odd days of the month), the
+stronger of the day's two reels, at that reel's slot. Before creating, `getScheduledPosts` for the month and count
+TikTok posts already used (scheduled + published); never exceed 20 in a calendar month, and never post twice in one
+slot. Create it with `createScheduledPost`: `draft: true` (Vikash approves it in the Metricool app, like Buffer),
+`autoPublish: true`, providers `[{"network":"tiktok"}]`, media = the reel's raw GitHub URL,
+`videoCoverMilliseconds` = the cover frame, and `tiktokData: {privacyOption: "PUBLIC_TO_EVERYONE", title: <hook>,
+isAigc: true}` (the reels use AI voice and generated visuals, and TikTok requires that label).
+Caption: one hook line + the comment prompt + 6-8 hashtags incl. #techtok #learnontiktok.
+YouTube Shorts are not automated yet (Metricool YouTube is paid-only): attach the day's reels in the summary so
+Vikash can upload them by hand.
+
 ## 5. Captions (house style)
 News: a one-line hook with one emoji, 2-3 short lines of facts, one question to the reader ("Good move or risky? 👇"),
 `Source: <outlet>`, then 5-7 hashtags (#cybersecurity #cybernews + 3-5 specific).
@@ -143,7 +156,7 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer (and Metricool for TikTok) drafts: approve by 08:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
 preview on his phone.
 
 ## Never

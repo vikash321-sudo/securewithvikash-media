@@ -62,7 +62,8 @@
   "topic": "USB drop attack: don't plug in found USB sticks (malware, keyboard-emulating devices)",
   "sources": [
    "Tischer et al., IEEE S&P 2016, 'Users Really Do Plug in USB Drives They Find'"
-  ]
+  ],
+  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
  },
  {
   "date": "2026-12-05",
@@ -71,6 +72,7 @@
   "topic": "quishing: fake QR code stickers on car park pay machines",
   "sources": [
    "Action Fraud via Which? / The Independent 2025: ~\u00a33.5m lost, Apr 2024-Apr 2025, car parks most common"
-  ]
+  ],
+  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
  }
 ]
