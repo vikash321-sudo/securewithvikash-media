@@ -151,3 +151,29 @@ export function serverRoom() {
     for (const L of leds) { const on = Math.sin(t * (3 + L.k % 5) + L.k) > -0.2; const turned = rd * 97 > L.k; L.m.color.copy(on ? (turned ? red : blue) : off); }
   } };
 }
+
+/** a car park at night: one streetlight, parked cars, a USB stick (glowing red = the threat) on the ground.
+ * extra(n) places n more small USB sticks across the ground (for the "300 dropped" shot). update(t, { show: 0..1 of extras, picked: 0..1 vanish }) */
+export function carPark() {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#05070C'); scene.fog = new THREE.Fog('#05070C', 6, 22);
+  scene.add(box(40, 0.1, 40, std('#1A1E26', 0.85), 0, -0.05, -6));
+  const lineM = new THREE.MeshBasicMaterial({ color: '#3A3F4A' });
+  for (let i = -3; i <= 3; i++) { const l = new THREE.Mesh(new THREE.PlaneGeometry(0.08, 4.5), lineM); l.rotation.x = -Math.PI / 2; l.position.set(i * 2.6, 0.006, -7); scene.add(l); }
+  const carCols = ['#2B3343', '#3A3330', '#262B36', '#33303A', '#2E3850'];
+  [[-5.2, -7.3], [-2.6, -7.0], [2.6, -7.2], [5.2, -6.9], [-1.3, -12.5], [3.9, -12.8]].forEach(([x, z], i) => {
+    const m = std(carCols[i % carCols.length], 0.45, { metalness: 0.4 });
+    scene.add(box(1.9, 0.75, 4.2, m, x, 0.55, z), box(1.6, 0.6, 2.2, m, x, 1.2, z + 0.2));
+    const glass = std('#0A0D14', 0.1, { metalness: 0.6 }); scene.add(box(1.62, 0.45, 0.05, glass, x, 1.22, z + 1.32));
+    for (const [wx, wz] of [[-0.85, 1.3], [0.85, 1.3], [-0.85, -1.3], [0.85, -1.3]]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 0.25, 20), std('#07080B', 0.9)); w.rotation.z = Math.PI / 2; w.position.set(x + wx, 0.36, z + wz); scene.add(w); }
+  });
+  scene.add(box(0.12, 5, 0.12, std('#1C2230'), 0.9, 2.5, -1.5)); lamp(scene, 0.2, 4.9, -1.5, 26);
+  // the USB stick: red glowing body + steel connector
+  const usb = new THREE.Group(); const body = box(0.16, 0.035, 0.06, subjectMat(2.6), 0, 0.02, 0); const tip = box(0.06, 0.025, 0.045, std('#B9C0CC', 0.3, { metalness: 0.9 }), 0.11, 0.02, 0);
+  usb.add(body, tip); usb.rotation.y = 0.5; usb.position.set(0.15, 0, -1.6); scene.add(usb);
+  const glow = new THREE.PointLight('#E4322B', 0.6, 0.8, 2); glow.position.set(0.15, 0.08, -1.6); scene.add(glow);
+  const extras = []; const exG = new THREE.BoxGeometry(0.16, 0.035, 0.06), exM = subjectMat(2.0);
+  for (let i = 0; i < 60; i++) { const e = new THREE.Mesh(exG, exM); const a = i * 2.39996, r = 1.2 + Math.sqrt(i) * 1.15; e.position.set(Math.cos(a) * r * 1.3, 0.02, -6 + Math.sin(a) * r * 0.9); e.rotation.y = i * 1.7; e.visible = false; scene.add(e); extras.push(e); }
+  scene.add(new THREE.HemisphereLight('#2A3550', '#05070C', 0.7));
+  const moon = new THREE.DirectionalLight('#7F98D0', 0.7); moon.position.set(-6, 9, 4); scene.add(moon);
+  return { scene, usb, update(t, o = {}) { const sh = o.show || 0, pk = o.picked || 0; extras.forEach((e, i) => { e.visible = i / extras.length < sh && (i * 37 % 60) / 60 >= pk; }); usb.visible = !(o.hideMain); glow.visible = usb.visible; } };
+}

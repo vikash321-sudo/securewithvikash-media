@@ -229,6 +229,20 @@ export function followCard(x, y, s = 1, p = 1, press = 0) {
   ctx.restore();
 }
 
+/** a big USB stick drawn flat; o.xray 0..1 cuts the case open to show a hidden red chip; o.ban 0..1 draws a red no-sign */
+export function usbStick(x, y, s = 1, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 50; rr(-260, -90, 400, 180, 40); ctx.fillStyle = '#1F2633'; ctx.fill(); ctx.shadowBlur = 0;
+  rr(140, -60, 140, 120, 8); ctx.fillStyle = '#B9C0CC'; ctx.fill(); ctx.fillStyle = '#5B6577'; ctx.fillRect(180, -30, 30, 20); ctx.fillRect(230, -30, 30, 20); ctx.fillRect(180, 10, 30, 20); ctx.fillRect(230, 10, 30, 20);
+  rr(-230, -60, 120, 30, 10); ctx.fillStyle = '#2B3343'; ctx.fill(); mono('32GB', -170, 40, 34, '#7F8BA6', 'center');
+  const xr = clamp(o.xray || 0);
+  if (xr > 0) { ctx.save(); ctx.globalAlpha = xr; rr(-240, -70, 360, 140, 30); ctx.fillStyle = '#0B1020'; ctx.fill(); ctx.strokeStyle = '#4FD1E8'; ctx.lineWidth = 4; ctx.stroke();
+    ctx.strokeStyle = 'rgba(79,209,232,0.5)'; ctx.lineWidth = 3; for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(-220 + i * 60, -60); ctx.lineTo(-200 + i * 60, 60); ctx.stroke(); }
+    ctx.shadowColor = P.red; ctx.shadowBlur = 40; rr(-90, -45, 120, 90, 10); ctx.fillStyle = P.red; ctx.fill(); ctx.shadowBlur = 0; mono('???', -30, 2, 36, P.ink, 'center'); ctx.restore(); }
+  ctx.restore();
+  const bn = clamp(o.ban || 0); if (bn > 0) { ctx.save(); ctx.translate(x, y); ctx.strokeStyle = P.red; ctx.lineWidth = 26; ctx.globalAlpha = bn; ctx.beginPath(); ctx.arc(0, 0, 330 * s, 0, Math.PI * 2 * bn); ctx.stroke(); if (bn > 0.6) { ctx.beginPath(); ctx.moveTo(-233 * s, -233 * s); ctx.lineTo(233 * s, 233 * s); ctx.stroke(); } ctx.restore(); }
+}
+
 // ═════════════════════════ FILM LOOK (call last, before captions) ═════════════════════════
 export function filmLook(t, vign = 0.75) {
   const g = ctx.createRadialGradient(540, 900, 300, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${vign})`);

@@ -65,7 +65,7 @@ answer ("Comment 'pwned' or 'safe'") and/or "Follow for more." Every number chec
 in script.json "sources". Numbers written as words.
 **Voice:** built-in Kokoro `bm_george` (UK male, documentary), `speed` 1.0, music `"tension"`.
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh night-file <name>`, then copy `SKILL/reel-kit/core/*.js` over
-`src/core/` (adds the desk room, server room, cyber inserts: stamp, pwField, emailCard, loginCard, pwCard, phone,
+`src/core/` (adds the desk room, server room, car park with a USB stick, cyber inserts: usbStick, stamp, pwField, emailCard, loginCard, pwCard, phone,
 dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor). Use the two example reels in
 `SKILL/reel-kit/examples/` as the model for shots and script.json. Red = the hacker (glows red); "you" = dark witness.
 4:5-safe layout always: captions at y 1450 (already set in kit.js), top text at y ≥ 330, nothing important below

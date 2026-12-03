@@ -1,0 +1,28 @@
+{
+  "title": "Would You Plug In a USB Stick You Found?",
+  "voice": "bm_george",
+  "speed": 1.1,
+  "lead": 0.4,
+  "outro": 1.6,
+  "gap": 0.32,
+  "music": "tension",
+  "sources": [
+    "Tischer et al., 'Users Really Do Plug in USB Drives They Find', IEEE Symposium on Security and Privacy 2016 (University of Illinois, University of Michigan, Google): 297 drives dropped on campus; 98% picked up (290); files opened on 45% (135); first drive connected in under six minutes; most connected it to find the owner (68%)"
+  ],
+  "lines": [
+    { "text": "You find a USB stick on the ground.", "caps": "You find a *USB stick | on the *ground." },
+    { "text": "Would you plug it in?", "caps": "Would you *plug it in?" },
+    { "text": "Researchers actually tested this.", "caps": "Researchers *actually | *tested this." },
+    { "text": "They dropped nearly three hundred USB sticks around a university campus,", "caps": "They *dropped | nearly *300 USB sticks | around a *university campus," },
+    { "text": "and almost every single one got picked up.", "caps": "and almost *every | single one | got *picked up." },
+    { "text": "People opened the files on nearly half of them,", "caps": "People *opened the files | on nearly *half of them," },
+    { "text": "and the first one was plugged in within six minutes.", "caps": "and the *first one | was plugged in | within *6 minutes." },
+    { "text": "Most said they just wanted to find the owner.", "caps": "Most said | they just wanted | to find the *owner." },
+    { "text": "But that kindness is exactly what hackers count on,", "caps": "But that *kindness | is exactly what | *hackers count on," },
+    { "text": "because a stick can hide malware,", "caps": "because a stick | can hide *malware," },
+    { "text": "or even pretend to be a keyboard and type commands by itself.", "caps": "or even pretend | to be a *keyboard | and type *commands | by *itself." },
+    { "text": "So if you find one, hand it in. Don't plug it in.", "caps": "So if you *find one, | *hand it in. | *Don't plug it in." },
+    { "text": "Would you have plugged it in? Comment yes or no.", "caps": "Would you have | *plugged it in? | Comment *yes | or *no." },
+    { "text": "Follow for more.", "caps": "*Follow for more.", "gap": 0.3 }
+  ]
+}
