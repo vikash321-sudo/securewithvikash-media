@@ -49,6 +49,8 @@ def make(p, out):
     for y in range(470, IMG_H): fd.line([(0, y), (W, y)], fill=int(255 * min(1, (y - 470) / 330) ** 1.35))
     im.paste(Image.new('RGB', (W, IMG_H), 'white'), (0, 0), fade)
     d = ImageDraw.Draw(im)
+    if p.get('credit'):   # licensed photo credit, small, bottom-right of the photo
+        d.text((W - 24, 120), p['credit'], font=F('Regular', 20), fill=(235, 235, 235), anchor='ra', stroke_width=2, stroke_fill=(0, 0, 0))
     # country / topic tag, top-left
     if p.get('tag'):
         f = F('Bold', 34); tw = d.textlength(p['tag'], font=f)

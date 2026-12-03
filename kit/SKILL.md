@@ -47,7 +47,15 @@ Record, Reuters, official .gov.uk/ncsc.gov.uk, the company's own statement). Ran
 "claims" unless the company confirmed. Note the source for the caption.
 **Write the headline:** your own words, 20-32 words, one or two sentences, plain English, no hype words ("shocking",
 "massive"), facts only, a number if there is one. End with an action when there is one ("Update your phone").
-**Make the image** (never use news photos, logos or photos of real people; everything is drawn in our 3D style):
+**Make the image.** First choice: a REAL, LICENSED photo of the place, building, object or scene in the story
+(e.g. the company's HQ building, a hospital/council building, a pay machine, a server room, a phone). Search
+Openverse (`https://api.openverse.org/v1/images/?q=<query>&license_type=commercial&page_size=20`) and Wikimedia
+Commons; use only CC0, Public Domain, CC BY or CC BY-SA (commercial use allowed), at least 1080 px wide, and keep its
+author + licence. Put the credit on the image (`"credit": "Photo: <author> / <licence>"` in posts.json) and in the
+caption. NEVER: news-agency/press photos (Getty, Reuters, AP, PA, AFP, newspaper photos), screenshots of other
+outlets, photos of real people (no faces, no public figures), or a company's logo as the main image. If those
+sites are unreachable or nothing fits well, use our 3D style below (it is always a safe, on-brand fallback).
+3D stills:
 copy the faceless-shorts Night File example into a stills project, replace `src/core/{kit,sets3d,captions}.js` with
 `SKILL/reel-kit/core/*`, and write one still per story in `src/shots.js` following
 `SKILL/reel-kit/examples/news-stills.shots.js` (fake 1-second timing per story: lines.json + empty words.json).
@@ -105,7 +113,7 @@ Delete `media/` folders older than 14 days in the same commit (Buffer has copied
 ## 4. Buffer drafts
 `get_account` (organization "My organization", timezone Europe/London; use its currentTime for dates) →
 `list_channels` (Instagram, Facebook, Threads). For each item create a post with `saveToDraft: true`,
-`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below for **today** (the run starts ~06:30 and finishes ~07:30; Vikash approves by ~09:30), with
+`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below for **today** (the run starts ~06:30 and finishes ~07:30; Vikash approves by 08:30), with
 the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime offset).
 
 | slot (UK) | item |
@@ -135,8 +143,7 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is in Buffer drafts:
-approve by 09:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
 preview on his phone.
 
 ## Never
