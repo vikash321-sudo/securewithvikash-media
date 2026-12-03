@@ -9,7 +9,7 @@ lines, words = [], []
 for i, ln in enumerate(S['lines']):
     lo, hi = WIN[i]; toks = [w for w in ln['text'].split() if norm(w)]
     # phrases split after commas (not the last word)
-    cuts = [k for k, w in enumerate(toks[:-1]) if w.endswith(',')]
+    cuts = [k for k, w in enumerate(toks[:-1]) if w.endswith(',') or w[-1:] in '.?!']
     wt = lambda ws: sum(len(norm(w)) + 2.5 for w in ws)
     inner = [p for p in PAUSES if p[0] > lo + 0.1 and p[1] < hi - 0.1]
     bounds = [(lo, None)]; used = set()
