@@ -145,6 +145,9 @@ made today (for tomorrow), include in the final message a ready-to-paste block:
 - **YouTube Shorts:** title (under 60 characters, hook-first, ends with #Shorts), a 2-3 line description with the source,
   and 8-12 comma-separated tags; "Altered or synthetic content": Yes.
 Plus the raw GitHub link to each MP4 so he can download it on his phone.
+Also save the same blocks as `media/<reel date>/manual-posting.md` (one section per reel: MP4 link, TikTok caption +
+hashtags, YouTube title, description, tags, AI-label reminders) and commit it, so he can open it any time at
+`https://github.com/vikash321-sudo/securewithvikash-media/blob/main/media/<reel date>/manual-posting.md`.
 
 ## 5. Captions (house style)
 News: a one-line hook with one emoji, 2-3 short lines of facts, one question to the reader ("Good move or risky? 👇"),
@@ -154,8 +157,8 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
-preview on his phone.
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30. TikTok/YouTube captions: <link to manual-posting.md>", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, and anything that failed. Also send the PNGs, the MP4s and manual-posting.md with SendUserFile so he can
+preview and copy them on his phone.
 
 ## Never
 Publish or schedule live; use real news photos, logos, or photos of real people; copy another outlet's wording;
