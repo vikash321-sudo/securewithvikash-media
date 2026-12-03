@@ -31,6 +31,13 @@ name needs his tap on the day, and a scheduled run cannot give that.
 4. Read `log/posted.json` in the media repo: topics and headlines already used. Never repeat a news story or a reel
    topic from the last 60 days.
 
+## 0b. Check what today already has (do this before making anything)
+`list_posts` for the organization with `dueAt` = today 00:00 → 23:59 (UK) and status draft/scheduled/sent. Count, per
+channel, today's news posts (image assets) and reels (video assets). Vikash sometimes makes or schedules content
+himself, and earlier days may already be planned. Make only what is missing: news up to 4 (5 on a big news day),
+reels up to 2. If today is already full, make nothing new and just report that. Never create a second post in a slot
+that already has one.
+
 ## 1. News posts (4-5)
 **Find:** WebSearch the last 24-48 h of cyber news. Prefer, in order: UK stories (NCSC, UK gov, UK companies,
 councils, NHS), things ordinary people can act on (app/phone updates, scams, breaches of popular services), then big
