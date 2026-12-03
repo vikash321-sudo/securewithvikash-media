@@ -32,10 +32,11 @@ name needs his tap on the day, and a scheduled run cannot give that.
    topic from the last 60 days.
 
 ## 0b. Check what today already has (do this before making anything)
-`list_posts` for the organization with `dueAt` = today 00:00 → 23:59 (UK) and status draft/scheduled/sent. Count, per
-channel, today's news posts (image assets) and reels (video assets). Vikash sometimes makes or schedules content
-himself, and earlier days may already be planned. Make only what is missing: news up to 4 (5 on a big news day),
-reels up to 2. If today is already full, make nothing new and just report that. Never create a second post in a slot
+**News is for today; reels are for TOMORROW (one day ahead).** `list_posts` for the organization with `dueAt` = today
+00:00 → tomorrow 23:59 (UK) and status draft/scheduled/sent. Count, per channel, TODAY's news posts (image assets) and
+TOMORROW's reels (video assets). Vikash sometimes makes or schedules content
+himself, and earlier days may already be planned. Make only what is missing: news for today up to 4 (5 on a big news day),
+reels for tomorrow up to 2. If today is already full, make nothing new and just report that. Never create a second post in a slot
 that already has one. Also read `kit/day-notes.md`: if it has a line for today's date, follow it (it records things
 Vikash did outside Buffer, e.g. a reel he posted himself), then delete that line in your final commit.
 
@@ -71,8 +72,8 @@ DATA BREACH / ANDROID / SCAM ALERT, date "4 DEC 2026", headline) and run
 **QA:** open every PNG and check: headline spelled right and true to the source, nothing overlaps (label, handle,
 brand mark), the image matches the story.
 
-## 2. Reels (2)
-**Topic:** pick by weekday (UK time), from the theme list; never a topic in the log.
+## 2. Reels (2, for tomorrow)
+**Topic:** pick by TOMORROW's weekday (UK time), from the theme list; never a topic in the log.
 Mon scam alert · Tue "how hackers do X" · Wed myth vs fact · Thu one quick fix (2FA, updates, password manager,
 backups) · Fri "what would you do if…" · Sat the week's biggest news, explained · Sun answer a common question.
 **Script:** 85-100 words (30-40 s), spoken like a friend. Hook in the first line (a surprising claim or a question
@@ -114,16 +115,16 @@ Delete `media/` folders older than 14 days in the same commit (Buffer has copied
 ## 4. Buffer drafts
 `get_account` (organization "My organization", timezone Europe/London; use its currentTime for dates) →
 `list_channels` (Instagram, Facebook, Threads). For each item create a post with `saveToDraft: true`,
-`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below for **today** (the run starts ~06:30 and finishes ~07:30; Vikash approves by 08:30), with
+`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below: **news on today's date** (the run starts ~06:30 and finishes ~07:30; Vikash approves by 08:30), **reels on tomorrow's date** (approved any time before then), with
 the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime offset).
 
 | slot (UK) | item |
 |---|---|
 | 10:00 | news 1 |
-| 12:00 | reel 1 |
+| 12:00 | reel 1 (tomorrow) |
 | 14:00 | news 2 |
 | 17:00 | news 3 |
-| 20:00 | reel 2 |
+| 20:00 | reel 2 (tomorrow) |
 | 21:30 | news 4 (+ news 5 at 19:00 if there is a fifth) |
 
 Per channel:
@@ -137,8 +138,8 @@ Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the r
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
 ## 4b. TikTok and YouTube (manual, by Vikash)
-Do NOT schedule TikTok or YouTube (no Metricool posts). Vikash uploads them himself each evening. For each of
-today's reels, include in the final message a ready-to-paste block:
+Do NOT schedule TikTok or YouTube (no Metricool posts). Vikash uploads them himself each evening. For each reel
+made today (for tomorrow), include in the final message a ready-to-paste block:
 - **TikTok:** caption (hook line + comment prompt, under 150 characters) + 5-8 hashtags incl. #techtok #learnontiktok;
   remind him to switch on "AI-generated content" (AI voice + generated visuals).
 - **YouTube Shorts:** title (under 60 characters, hook-first, ends with #Shorts), a 2-3 line description with the source,
