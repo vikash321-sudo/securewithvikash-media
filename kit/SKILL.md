@@ -1,6 +1,6 @@
 ---
 name: securewithvikash-daily
-description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 Night File 3D reels) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
+description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 Night File 3D reels) as Buffer drafts for Instagram, Facebook and Threads. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
 ---
 
 # SecureWithVikash daily content pack
@@ -10,8 +10,8 @@ people, not experts). Every day this skill produces:
 
 | item | how many | format | goes to |
 |---|---|---|---|
-| News posts | 4-5 | 1080x1350 PNG (news template) | Instagram feed post, Facebook post |
-| Reels | 2 | 1080x1920 MP4, Night File 3D, ~30-40 s | Instagram reel, Facebook reel, TikTok |
+| News posts | 4-5 | 1080x1350 PNG (news template) | Instagram feed post, Facebook post, Threads image post |
+| Reels | 2 | 1080x1920 MP4, Night File 3D, ~35-42 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, Threads video post |
 
 Everything lands in **Buffer as drafts**. Vikash reviews them in the Buffer app and taps "Add to queue".
 **Never publish or schedule live yourself**: always `saveToDraft: true`, never `mode: shareNow`. Publishing under his
@@ -63,11 +63,25 @@ backups) · Fri "what would you do if…" · Sat the week's biggest news, explai
 about *you*), 2-3 escalating steps, one clear fix, and end with a call to action: a comment prompt that is easy to
 answer ("Comment 'pwned' or 'safe'") and/or "Follow for more." Every number checked against a source and listed
 in script.json "sources". Numbers written as words.
-**Voice:** built-in Kokoro `bm_george` (UK male, documentary), `speed` 1.0, music `"tension"`.
+**Voice: always Miles (ElevenLabs)**. The brand's voice; never switch voices (it hurts credibility).
+1. Write the script.json first (lines + caps), then call ElevenLabs `creative_generate_speech` with
+   `voice_id: "rNzVNTrvSffyxdrTbLKv"` (Miles - Technical, Precise and British), `model_id: "eleven_v4"`,
+   `generations_count: 1`, and the prompt = every script line **on its own paragraph (blank line between lines)**
+   so the voice pauses between lines. Call it once only (each call spends credits; ~600 per reel).
+2. Wait ~25 s, then `creative_get_generations` with the flow_id + generation_id → take `preview_url`, download it
+   with `curl -sS -o vo.mp3 "<preview_url>"` (elevenlabsusercontent.com is allowed), then
+   `ffmpeg -i vo.mp3 -ac 1 -ar 24000 data/narration.wav`.
+3. Time it: `python3 SKILL/scripts/vo_lines.py <project>` (picks the line breaks from the pauses, spreads words,
+   snaps commas/full stops; writes data/lines.json + words.json and prints the line table). Check the table: every
+   line should start where the speaker starts it. If it says there are too few pauses, the voice ran lines together:
+   generate once more with a blank line between every line.
+4. In script.json set `"voice": "elevenlabs:Miles"`, music `"tension"`. Do NOT run voice.py/words.py.
+Fallback ONLY if ElevenLabs is unreachable or out of credits: skip that reel and say why in the summary (don't
+switch to another voice).
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh night-file <name>`, then copy `SKILL/reel-kit/core/*.js` over
-`src/core/` (adds the desk room, server room, car park with a USB stick, cyber inserts: usbStick, stamp, pwField, emailCard, loginCard, pwCard, phone,
-dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor). Use the two example reels in
-`SKILL/reel-kit/examples/` as the model for shots and script.json. Red = the hacker (glows red); "you" = dark witness.
+`src/core/` (adds the desk room, server room, car park with a USB stick (hide it with `hideMain`), cyber inserts: payMachine, qrPattern, phoneWith, usbStick, stamp, pwField, emailCard, loginCard, pwCard, phone,
+dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor). Use the example reels in
+`SKILL/reel-kit/examples/` (password heist, email leaked, USB stick, QR parking scam) as the model for shots and script.json. Red = the hacker (glows red); "you" = dark witness.
 4:5-safe layout always: captions at y 1450 (already set in kit.js), top text at y ≥ 330, nothing important below
 y 1520 or above y 230. Last shot: `K.followCard` with @SecureWithVikash.
 **Render:** `node tools/capture.mjs check` → `cues` → `py tools/mix.py .` → QA sheet (`sheet review/all.jpg 1 8` with
@@ -83,24 +97,26 @@ Delete `media/` folders older than 14 days in the same commit (Buffer has copied
 
 ## 4. Buffer drafts
 `get_account` (organization "My organization", timezone Europe/London; use its currentTime for dates) →
-`list_channels` (Instagram, Facebook, TikTok). For each item create a post with `saveToDraft: true`,
-`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below for **tomorrow** (or today if
-the slot is still 2+ hours away), with the UK offset.
+`list_channels` (Instagram, Facebook, Threads). For each item create a post with `saveToDraft: true`,
+`schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below for **today** (the run starts ~06:30 and finishes ~07:30; Vikash approves by ~09:30), with
+the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime offset).
 
 | slot (UK) | item |
 |---|---|
-| 08:00 | news 1 |
+| 10:00 | news 1 |
 | 12:00 | reel 1 |
-| 15:00 | news 2 |
-| 18:00 | news 3 |
+| 14:00 | news 2 |
+| 17:00 | news 3 |
 | 20:00 | reel 2 |
-| 21:30 | news 4 (+ news 5 at 10:00 if there is a fifth) |
+| 21:30 | news 4 (+ news 5 at 19:00 if there is a fifth) |
 
 Per channel:
 - **Instagram news:** image asset (altText = the headline), `metadata.instagram: {type: "post", shouldShareToFeed: true}`.
 - **Instagram reel:** video asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true}`.
 - **Facebook news:** image asset, `metadata.facebook: {type: "post"}`. **Facebook reel:** video, `{type: "reel"}`.
-- **TikTok:** reels only (video asset, `metadata.tiktok.title` = the hook line). No news posts on TikTok.
+- **Threads:** news = image asset + a shorter caption (no hashtags); reels = video asset, no metadata needed.
+- Buffer channel ids (organization 6b11ad8c448f94fe5de52510): Instagram 6b11af0b8541f09ecb33ac40,
+  Facebook 6b11af908541f09ecb33be84, Threads 6b11afc88541f09ecb33c318 (confirm with list_channels).
 Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the rest as drafts and say so.
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
@@ -112,8 +128,8 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): how many drafts are waiting in
-Buffer, each headline and reel title, anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is in Buffer drafts:
+approve by 09:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
 preview on his phone.
 
 ## Never
