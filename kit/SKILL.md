@@ -36,7 +36,8 @@ name needs his tap on the day, and a scheduled run cannot give that.
 channel, today's news posts (image assets) and reels (video assets). Vikash sometimes makes or schedules content
 himself, and earlier days may already be planned. Make only what is missing: news up to 4 (5 on a big news day),
 reels up to 2. If today is already full, make nothing new and just report that. Never create a second post in a slot
-that already has one.
+that already has one. Also read `kit/day-notes.md`: if it has a line for today's date, follow it (it records things
+Vikash did outside Buffer, e.g. a reel he posted himself), then delete that line in your final commit.
 
 ## 1. News posts (4-5)
 **Find:** WebSearch the last 24-48 h of cyber news. Prefer, in order: UK stories (NCSC, UK gov, UK companies,
@@ -135,18 +136,14 @@ Per channel:
 Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the rest as drafts and say so.
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
-## 4b. TikTok (Metricool)
-TikTok is scheduled through **Metricool** (brand blogId `8556786`, timezone Europe/London), not Buffer.
-Metricool Free = **20 posts per month**, so TikTok gets **one reel every other day** (odd days of the month), the
-stronger of the day's two reels, at that reel's slot. Before creating, `getScheduledPosts` for the month and count
-TikTok posts already used (scheduled + published); never exceed 20 in a calendar month, and never post twice in one
-slot. Create it with `createScheduledPost`: `draft: true` (Vikash approves it in the Metricool app, like Buffer),
-`autoPublish: true`, providers `[{"network":"tiktok"}]`, media = the reel's raw GitHub URL,
-`videoCoverMilliseconds` = the cover frame, and `tiktokData: {privacyOption: "PUBLIC_TO_EVERYONE", title: <hook>,
-isAigc: true}` (the reels use AI voice and generated visuals, and TikTok requires that label).
-Caption: one hook line + the comment prompt + 6-8 hashtags incl. #techtok #learnontiktok.
-YouTube Shorts are not automated yet (Metricool YouTube is paid-only): attach the day's reels in the summary so
-Vikash can upload them by hand.
+## 4b. TikTok and YouTube (manual, by Vikash)
+Do NOT schedule TikTok or YouTube (no Metricool posts). Vikash uploads them himself each evening. For each of
+today's reels, include in the final message a ready-to-paste block:
+- **TikTok:** caption (hook line + comment prompt, under 150 characters) + 5-8 hashtags incl. #techtok #learnontiktok;
+  remind him to switch on "AI-generated content" (AI voice + generated visuals).
+- **YouTube Shorts:** title (under 60 characters, hook-first, ends with #Shorts), a 2-3 line description with the source,
+  and 8-12 comma-separated tags; "Altered or synthetic content": Yes.
+Plus the raw GitHub link to each MP4 so he can download it on his phone.
 
 ## 5. Captions (house style)
 News: a one-line hook with one emoji, 2-3 short lines of facts, one question to the reader ("Good move or risky? 👇"),
@@ -156,7 +153,7 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer (and Metricool for TikTok) drafts: approve by 08:30", the list of each item with its time, headline/reel title, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, and anything that failed. Also send the PNGs and MP4s with SendUserFile so he can
 preview on his phone.
 
 ## Never
