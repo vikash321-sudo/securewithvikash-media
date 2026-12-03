@@ -1,0 +1,10 @@
+[
+ {"id":"01-uk-ransomware-payment-ban","image":"/root/faceless-shorts/news-stills/review/s/t0.50.jpg","crop_y":460,"tag":"UK","date":"3 DEC 2026",
+  "headline":"The UK will ban schools, councils, hospitals and critical infrastructure from paying ransomware gangs, and medium and large businesses will have to report attacks."},
+ {"id":"02-dwp-ai-cyberattack","image":"/root/faceless-shorts/news-stills/review/s/t1.50.jpg","crop_y":460,"tag":"UK","date":"30 NOV 2026",
+  "headline":"The Prime Minister says the cyberattack that took DWP's Universal Credit, State Pension and PIP services offline was carried out using AI tools."},
+ {"id":"03-foxconn-ransomware","image":"/root/faceless-shorts/news-stills/review/s/t2.50.jpg","crop_y":460,"tag":"DATA BREACH","date":"3 DEC 2026",
+  "headline":"Foxconn confirms hackers broke into its servers, as a ransomware gang demands $15 million in Bitcoin and claims it stole 55GB of data."},
+ {"id":"04-android-december-update","image":"/root/faceless-shorts/news-stills/review/s/t3.50.jpg","crop_y":460,"tag":"ANDROID","date":"3 DEC 2026",
+  "headline":"Google's December Android update fixes 85 security flaws, including one critical bug. Check your phone's Settings for the update."}
+]

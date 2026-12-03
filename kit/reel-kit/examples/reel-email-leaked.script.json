@@ -1,0 +1,30 @@
+{
+  "title": "Your Email Has Probably Already Been Leaked",
+  "voice": "elevenlabs",
+  "speed": 1.0,
+  "lead": 0.05,
+  "outro": 1.6,
+  "gap": 0.4,
+  "music": "tension",
+  "sources": [
+    "TechSpot / PCWorld (Oct 2025): Have I Been Pwned lists 916 breached websites and over 15.3 billion affected accounts",
+    "haveibeenpwned.com: free breach lookup by email address"
+  ],
+  "lines": [
+    { "text": "Your email has probably already been leaked,", "caps": "Your *email | has *probably | already been *leaked," },
+    { "text": "and you don't even know it.", "caps": "and you *don't | even *know it." },
+    { "text": "Every time a website gets hacked,", "caps": "Every *time | a *website | gets *hacked," },
+    { "text": "its list of emails and passwords ends up online,", "caps": "its list of *emails | and *passwords | ends up *online," },
+    { "text": "where hackers buy, sell and swap them.", "caps": "where *hackers | *buy, | sell and *swap them." },
+    { "text": "But one free website tracks these leaks,", "caps": "But one *free website | tracks these *leaks," },
+    { "text": "and it has logged over fifteen billion hacked accounts.", "caps": "and it has *logged | {over} over *15 billion | hacked *accounts." },
+    { "text": "It's called Have I Been Pwned.", "caps": "It's *called | Have I Been *Pwned." },
+    { "text": "That's P, W, N, E, D.", "caps": "*That's | {P} *P-W-N-E-D." },
+    { "text": "Type in your email.", "caps": "Type in your *email." },
+    { "text": "If it says \"pwned\", your details were in a breach.", "caps": "If it says *\"pwned\", | your *details | were in a *breach." },
+    { "text": "So change that password on every site that uses it,", "caps": "So *change | that *password | on *every site | that *uses it," },
+    { "text": "and turn on two-factor login.", "caps": "and *turn on | *two-factor login." },
+    { "text": "Comment \"pwned\" or \"safe\" and tell me what you got.", "caps": "*Comment | {pwned} *\"pwned\" or \"safe\" | and *tell me | what you *got." },
+    { "text": "Follow for more.", "caps": "*Follow for more.", "gap": 0.3 }
+  ]
+}
