@@ -1,0 +1,29 @@
+{
+  "title": "The Parking QR Code Scam",
+  "voice": "elevenlabs:Miles (rNzVNTrvSffyxdrTbLKv), eleven_v4",
+  "speed": 1.1,
+  "lead": 0.4,
+  "outro": 1.6,
+  "gap": 0.32,
+  "music": "tension",
+  "sources": [
+    "Action Fraud via Which? and The Independent (2025): fake QR codes most commonly found in car parks as stickers on payment machines; almost £3.5m lost to QR code scams, 784 reports, Apr 2024 - Apr 2025",
+    "Staffordshire County Council / PSNI advice: check for a sticker placed over another code; if it peels off, be wary; contact your bank if caught"
+  ],
+  "lines": [
+    { "text": "You park your car, and there's a QR code on the pay machine.", "caps": "You park your *car, | and there's a *QR code | on the pay *machine." },
+    { "text": "Scan it, pay, done.", "caps": "*Scan it, | pay, | *done." },
+    { "text": "But that code might be a sticker,", "caps": "But that code | might be a *sticker," },
+    { "text": "stuck over the real one by a scammer.", "caps": "stuck over | the *real one | by a *scammer." },
+    { "text": "It opens a fake payment page,", "caps": "It opens a *fake | payment *page," },
+    { "text": "and your card details go straight to the scammer.", "caps": "and your *card details | go *straight | to the *scammer." },
+    { "text": "It's called quishing.", "caps": "It's called *quishing." },
+    { "text": "Action Fraud says almost three and a half million pounds was lost to QR code scams in a year,", "caps": "Action *Fraud says | {almost} almost *£3.5 million | was *lost | to QR code scams | in a *year," },
+    { "text": "and car parks are where it happens most.", "caps": "and *car parks | are where it | happens *most." },
+    { "text": "So before you scan, touch the code.", "caps": "So before you *scan, | *touch the code." },
+    { "text": "If it's a sticker you can peel off, don't use it.", "caps": "If it's a *sticker | you can *peel off, | *don't use it." },
+    { "text": "Pay with the official app, or at the machine instead.", "caps": "Pay with the *official app, | or at the *machine | instead." },
+    { "text": "Have you seen one of these? Comment below.", "caps": "Have you *seen | one of these? | *Comment below." },
+    { "text": "Follow for more.", "caps": "*Follow for more.", "gap": 0.3 }
+  ]
+}

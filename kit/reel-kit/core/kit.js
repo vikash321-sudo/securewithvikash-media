@@ -243,6 +243,39 @@ export function usbStick(x, y, s = 1, rot = 0, o = {}) {
   const bn = clamp(o.ban || 0); if (bn > 0) { ctx.save(); ctx.translate(x, y); ctx.strokeStyle = P.red; ctx.lineWidth = 26; ctx.globalAlpha = bn; ctx.beginPath(); ctx.arc(0, 0, 330 * s, 0, Math.PI * 2 * bn); ctx.stroke(); if (bn > 0.6) { ctx.beginPath(); ctx.moveTo(-233 * s, -233 * s); ctx.lineTo(233 * s, 233 * s); ctx.stroke(); } ctx.restore(); }
 }
 
+/** a QR-code-looking pattern (not a real code), size px square, seed picks the pattern */
+export function qrPattern(x, y, size, seed = 1, col = '#06070A', bg = '#FFFFFF') {
+  const n = 21, c = size / n; ctx.fillStyle = bg; ctx.fillRect(x - size / 2 - c, y - size / 2 - c, size + 2 * c, size + 2 * c); ctx.fillStyle = col;
+  const inF = (i, j) => (i < 8 && j < 8) || (i > 12 && j < 8) || (i < 8 && j > 12);
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { if (inF(i, j)) continue; if (rnd(i * 31 + j * 17 + seed * 101) > 0.52) ctx.fillRect(x - size / 2 + i * c, y - size / 2 + j * c, c + 0.5, c + 0.5); }
+  for (const [fi, fj] of [[0, 0], [14, 0], [0, 14]]) { const fx = x - size / 2 + fi * c, fy = y - size / 2 + fj * c; ctx.fillRect(fx, fy, 7 * c, 7 * c); ctx.fillStyle = bg; ctx.fillRect(fx + c, fy + c, 5 * c, 5 * c); ctx.fillStyle = col; ctx.fillRect(fx + 2 * c, fy + 2 * c, 3 * c, 3 * c); }
+}
+/** a pay-and-display parking machine; o.fake 0..1 slaps a sticker QR over the real one, o.peel 0..1 peels that sticker off */
+export function payMachine(x, y, s = 1, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 50; rr(-230, -420, 460, 840, 30); ctx.fillStyle = '#2E3850'; ctx.fill(); ctx.shadowBlur = 0;
+  rr(-200, -390, 400, 110, 14); ctx.fillStyle = '#EAE3D2'; ctx.fill(); mono('PAY & DISPLAY', 0, -352, 38, P.ink, 'center'); mono('1 HR £2.00', 0, -308, 30, '#4A4640', 'center');
+  rr(-200, -260, 400, 330, 14); ctx.fillStyle = '#D8CFBA'; ctx.fill(); mono('SCAN TO PAY', 0, -230, 32, P.ink, 'center');
+  qrPattern(0, -80, 210, 7);
+  rr(-150, 110, 120, 60, 8); ctx.fillStyle = '#151A24'; ctx.fill(); mono('COINS', -90, 190, 22, '#B8BFCC', 'center');
+  rr(30, 110, 120, 60, 8); ctx.fillStyle = '#151A24'; ctx.fill(); mono('CARD', 90, 190, 22, '#B8BFCC', 'center');
+  rr(-120, 250, 240, 40, 8); ctx.fillStyle = '#0B0E14'; ctx.fill();
+  const f = clamp(o.fake || 0), pl = clamp(o.peel || 0);
+  if (f > 0) { ctx.save(); const sc = lerp(1.6, 1, eoK(f)); ctx.globalAlpha = clamp(f * 3); ctx.translate(8, -78); ctx.rotate(0.035 - pl * 0.5); ctx.translate(-pl * 30, -pl * 160); ctx.scale(sc, sc);
+    ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 14 + pl * 30; rr(-130, -130, 260, 260, 6); ctx.fillStyle = '#FFFFFF'; ctx.fill(); ctx.shadowBlur = 0; qrPattern(0, 0, 210, 99);
+    if (pl > 0) { ctx.beginPath(); ctx.moveTo(130, 130); ctx.lineTo(130 - 70 * (0.4 + pl), 130); ctx.lineTo(130, 130 - 70 * (0.4 + pl)); ctx.closePath(); ctx.fillStyle = '#C9C1AE'; ctx.fill(); }
+    ctx.restore(); }
+  ctx.restore();
+}
+const eoK = (t) => 1 - Math.pow(1 - t, 3);
+/** a phone with a custom screen: draw(w, h) is called with the origin at the screen's top-left (screen 340x700) */
+export function phoneWith(x, y, s, rot, draw) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 60; rr(-190, -380, 380, 760, 56); ctx.fillStyle = '#12151B'; ctx.fill(); ctx.shadowBlur = 0;
+  rr(-170, -350, 340, 700, 40); ctx.fillStyle = '#151A24'; ctx.fill(); ctx.save(); rr(-170, -350, 340, 700, 40); ctx.clip(); ctx.translate(-170, -350); draw(340, 700); ctx.restore();
+  rr(-50, -340, 100, 22, 11); ctx.fillStyle = '#05060A'; ctx.fill(); ctx.restore();
+}
+export const monoText = mono;
+
 // ═════════════════════════ FILM LOOK (call last, before captions) ═════════════════════════
 export function filmLook(t, vign = 0.75) {
   const g = ctx.createRadialGradient(540, 900, 300, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${vign})`);
