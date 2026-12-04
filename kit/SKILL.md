@@ -163,7 +163,7 @@ Per channel:
   and tell Vikash in the summary to tick "AI info" if Facebook asks. YouTube (manual): the sheet reminds him to set
   "Altered or synthetic content: Yes". News images are drawn by code, not AI, so they need no label.
 - Buffer channel ids (organization 6b11ad8c448f94fe5de52510): Instagram 6b11af0b8541f09ecb33ac40,
-  Facebook 6b11af908541f09ecb33be84; TikTok: look its id up with list_channels (service "tiktok").
+  Facebook 6b11af908541f09ecb33be84; TikTok 6b1328568541f09ecb49a843 (confirm with list_channels).
 Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the rest as drafts and say so.
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
