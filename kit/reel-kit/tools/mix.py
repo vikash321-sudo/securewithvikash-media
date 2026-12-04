@@ -174,6 +174,13 @@ vf = P / 'data/narration.wav'
 voice = None
 if vf.exists():
     v = load_audio(vf)[:N]; voice = np.zeros((N, 2)); voice[:len(v)] = v
+    if script.get('music') == 'cyber':                                           # broadcast voice chain
+        m0 = voice.mean(1); m0 = hp(m0, 80)                                       # rumble out
+        m0 = m0 + 0.22 * bp(m0, 2500, 6000)                                       # presence / clarity
+        e = np.abs(m0); e = signal.lfilter([1 - 0.995], [1, -0.995], e) + 1e-6      # ~4 ms envelope
+        thr = np.percentile(e[e > e.max() * 0.05], 60)                            # compress the loud half, 3:1
+        g = np.where(e > thr, (thr / e) ** (1 - 1 / 3), 1.0); g = signal.lfilter([1 - 0.9993], [1, -0.9993], g)
+        m0 = m0 * g; voice = np.stack([m0, m0], 1)
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
 # music

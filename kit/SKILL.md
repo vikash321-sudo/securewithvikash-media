@@ -40,6 +40,14 @@ reels for tomorrow up to 2. If today is already full, make nothing new and just 
 that already has one. Also read `kit/day-notes.md`: if it has a line for today's date, follow it (it records things
 Vikash did outside Buffer, e.g. a reel he posted himself), then delete that line in your final commit.
 
+## 0c. Morning trend research (10 min, before choosing reel topics)
+Reels are picked from what is actually spreading right now, not only from the weekday theme. Search (WebSearch, a
+few queries, several sources): this week's UK scam warnings (Which? scam alerts, Report Fraud, NCSC, banks, Ofcom),
+cyber stories going viral (BBC tech, The Register, BleepingComputer), and what cybersecurity Shorts/TikToks/Reels are
+doing well ("viral cybersecurity tiktok this week", "scam warning tiktok trend"). Pick the 2 reel topics that are
+(a) new to the log, (b) relevant to ordinary people in the UK, (c) scary-but-true with a simple fix. The weekday theme
+is the tie-breaker. Put 3 short lines of what you found (with links) in the final summary under "Trends today".
+
 ## 1. News posts (4-5)
 **Find:** WebSearch the last 24-48 h of cyber news. Prefer, in order: UK stories (NCSC, UK gov, UK companies,
 councils, NHS), things ordinary people can act on (app/phone updates, scams, breaches of popular services), then big
@@ -116,8 +124,10 @@ in script.json "sources". Numbers written as words.
    line should start where the speaker starts it. If it says there are too few pauses, the voice ran lines together:
    generate once more with a blank line between every line.
 4. In script.json set `"voice": "elevenlabs:Miles"`, music `"cyber"`. Do NOT run voice.py/words.py.
-Fallback ONLY if ElevenLabs is unreachable or out of credits: skip that reel and say why in the summary (don't
-switch to another voice).
+Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a month): use the free local Kokoro
+voice from the faceless-shorts skill with a British male voice (`bm_george`, else `bm_lewis`), via
+`SKILL/scripts/voice.py <proj>`, then time it with vo_lines.py as usual. If Kokoro cannot be installed either, skip the
+reel. Either way, say clearly in the summary which voice each reel used.
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh night-file <name>`, then copy `SKILL/reel-kit/core/*.js` over
 `src/core/` (adds the desk room, server room, car park with a USB stick (hide it with `hideMain`), cyber inserts: payMachine, qrPattern, phoneWith, usbStick, stamp, pwField, emailCard, loginCard, pwCard, phone,
 dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor). Use the example reels in
@@ -125,9 +135,11 @@ dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor)
 4:5-safe layout always: captions at y 1450 (already set in kit.js), top text at y ≥ 330, nothing important below
 y 1520 or above y 230. Last shot: `K.followCard` with @SecureWithVikash.
 **Render:** `node tools/capture.mjs check` → `cues` → `py tools/mix.py .` → QA sheet (`sheet review/all.jpg 1 8` with
-`SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'`) and fix everything the faceless-shorts QA list catches → video with
-`SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' FPS=24` (~8 min per reel; run each in the foreground with a 600000 ms
-timeout). Look at a final contact sheet of the MP4 before using it.
+`SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'`) and fix everything the faceless-shorts QA list catches → final video with the **high-quality renderer** (`SKILL/reel-kit/tools/render_hq.sh`: res 0.85, anti-aliasing,
+2048 shadows, the SecureWithVikash colour grade). `bash render_hq.sh <proj> count` gives the number of 12 s segments;
+render them **two at a time in parallel** in one foreground command with a 600000 ms timeout
+(`bash render_hq.sh <proj> seg 0 & bash render_hq.sh <proj> seg 1 & wait`, ~6 min per pair), then
+`bash render_hq.sh <proj> final renders/final.mp4`. About 20 min per reel. Look at a final contact sheet of the MP4 before using it.
 
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
