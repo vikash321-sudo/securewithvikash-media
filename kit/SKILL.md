@@ -73,6 +73,29 @@ DATA BREACH / ANDROID / SCAM ALERT, date "4 DEC 2026", headline) and run
 brand mark), the image matches the story.
 
 ## 2. Reels (2, for tomorrow)
+**Retention formula (read before writing; this is what decides reach).** Instagram ranks Reels mainly on watch time,
+then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Shorts judge the first 2-3 seconds.
+- **Hook (0-2 s):** one line, said over a moving shot, no intro, no "today I'll show you". Speak to "you", promise
+  something the viewer must keep watching to collect, never answer it in the hook. Fear is fine **only when it is
+  true and general** ("Your WhatsApp can be stolen with one six-digit code"), never a fake alert, never "you have
+  been hacked" as a claim about the viewer, never a fake notification that looks real. Meta can refuse monetization
+  for clickbait or sensational posts, so every scary line must be backed by the source.
+  Hook patterns to rotate: *"Stop doing X"* · *"If your phone does X, someone may be in it"* · *"This [everyday
+  thing] is how scammers get you"* · *"You have [N] seconds to spot the scam"* · an odd, specific number from the
+  source ("98% picked it up") · a question about the viewer ("Would you plug this in?").
+- **Pace:** a new shot or a big camera move every 2-3 s (8-12 visual changes in 30 s). If a shot runs past 3 s,
+  add a push-in, a whip or an insert. Put a whoosh or thud cue on every cut.
+- **Middle:** 2-3 escalating beats ("and it gets worse…"), then ONE clear fix the viewer can do in 30 s.
+- **Ending (last 4 s):** a send prompt ("Send this to someone who…") AND the comment prompt. If
+  `kit/config.json` has `"dm_keyword_live": true`, the comment prompt is the keyword: *"Comment HACKED and I'll send
+  you the free 10-minute check"* (keywords and links are in `toolkit/README.md`); otherwise use an easy YES/NO or
+  one-word question. Cut the last frame so it loops cleanly into the first.
+- **Length:** 28-40 s. (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
+  switch one reel a day to 61-70 s once we are close to 10k AND the ElevenLabs plan has room. Not yet.)
+- **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice, adds a hit on frame 1 and a
+  riser into the CTA). Copy `SKILL/reel-kit/tools/mix.py` over the project's `tools/mix.py` before mixing.
+- **Credits:** the ElevenLabs Starter plan is 40,000 credits a month, about 2 reels a day. Never generate a voice
+  twice for the same reel unless the first one is unusable, and never generate music or sound effects with ElevenLabs.
 **Topic:** pick by TOMORROW's weekday (UK time), from the theme list; never a topic in the log.
 Mon scam alert · Tue "how hackers do X" · Wed myth vs fact · Thu one quick fix (2FA, updates, password manager,
 backups) · Fri "what would you do if…" · Sat the week's biggest news, explained · Sun answer a common question.
@@ -92,7 +115,7 @@ in script.json "sources". Numbers written as words.
    snaps commas/full stops; writes data/lines.json + words.json and prints the line table). Check the table: every
    line should start where the speaker starts it. If it says there are too few pauses, the voice ran lines together:
    generate once more with a blank line between every line.
-4. In script.json set `"voice": "elevenlabs:Miles"`, music `"tension"`. Do NOT run voice.py/words.py.
+4. In script.json set `"voice": "elevenlabs:Miles"`, music `"cyber"`. Do NOT run voice.py/words.py.
 Fallback ONLY if ElevenLabs is unreachable or out of credits: skip that reel and say why in the summary (don't
 switch to another voice).
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh night-file <name>`, then copy `SKILL/reel-kit/core/*.js` over
@@ -114,7 +137,7 @@ Delete `media/` folders older than 14 days in the same commit (Buffer has copied
 
 ## 4. Buffer drafts
 `get_account` (organization "My organization", timezone Europe/London; use its currentTime for dates) →
-`list_channels` (Instagram, Facebook, Threads). For each item create a post with `saveToDraft: true`,
+`list_channels` (Instagram, Facebook, TikTok; Threads is no longer used: if it is still connected, skip it). For each item create a post with `saveToDraft: true`,
 `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the slot below: **news on today's date** (the run starts ~06:30 and finishes ~07:30; Vikash approves by 08:30), **reels on tomorrow's date** (approved any time before then), with
 the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime offset).
 
@@ -129,16 +152,23 @@ the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime
 
 Per channel:
 - **Instagram news:** image asset (altText = the headline), `metadata.instagram: {type: "post", shouldShareToFeed: true}`.
-- **Instagram reel:** video asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true}`.
+- **Instagram reel:** video asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
 - **Facebook news:** image asset, `metadata.facebook: {type: "post"}`. **Facebook reel:** video, `{type: "reel"}`.
-- **Threads:** news = image asset + a shorter caption (no hashtags); reels = video asset, no metadata needed.
+- **TikTok (reels only, no news):** video asset, `metadata.tiktok: {title: <hook, under 90 chars>, isAiGenerated: true}`;
+  caption = hook line + comment/send prompt + 5-8 hashtags incl. #techtok #learnontiktok. If no TikTok channel is
+  connected yet, put the TikTok caption in the manual-posting sheet instead.
+- **AI label, always:** every reel uses an AI voice (ElevenLabs) and generated 3D visuals, and Meta requires a label
+  for realistic AI audio. Instagram reels: `metadata.instagram.isAiGenerated: true`. TikTok: `isAiGenerated: true`.
+  Facebook (Buffer has no AI switch for it): end the caption with the line `🤖 AI voice and AI-generated visuals.`
+  and tell Vikash in the summary to tick "AI info" if Facebook asks. YouTube (manual): the sheet reminds him to set
+  "Altered or synthetic content: Yes". News images are drawn by code, not AI, so they need no label.
 - Buffer channel ids (organization 6b11ad8c448f94fe5de52510): Instagram 6b11af0b8541f09ecb33ac40,
-  Facebook 6b11af908541f09ecb33be84, Threads 6b11afc88541f09ecb33c318 (confirm with list_channels).
+  Facebook 6b11af908541f09ecb33be84; TikTok: look its id up with list_channels (service "tiktok").
 Free plan: 10 scheduled posts per channel at once. If Buffer refuses, keep the rest as drafts and say so.
 Tag every post with a Buffer tag `daily-YYYY-MM-DD` (create it if missing).
 
-## 4b. TikTok and YouTube (manual, by Vikash)
-Do NOT schedule TikTok or YouTube (no Metricool posts). Vikash uploads them himself each evening. For each reel
+## 4b. YouTube (manual, by Vikash), and TikTok if it is not in Buffer yet
+Do NOT schedule YouTube, and never use Metricool. Vikash uploads them himself each evening. For each reel
 made today (for tomorrow), include in the final message a ready-to-paste block:
 - **TikTok:** caption (hook line + comment prompt, under 150 characters) + 5-8 hashtags incl. #techtok #learnontiktok;
   remind him to switch on "AI-generated content" (AI voice + generated visuals).
@@ -159,6 +189,11 @@ TikTok: one short line + 5-7 hashtags.
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
 Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30. TikTok/YouTube captions: <link to manual-posting.md>", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, and anything that failed. Also send the PNGs, the MP4s and manual-posting.md with SendUserFile so he can
 preview and copy them on his phone.
+
+## Facts to keep straight
+- UK fraud reporting is **Report Fraud** (reportfraud.police.uk, 0300 123 2040) since Dec 2025; Action Fraud no
+  longer exists (only cite it as the source of older statistics). Scotland: Police Scotland 101. Scam emails:
+  report@phishing.gov.uk. Scam texts: 7726. Bank fraud line: 159.
 
 ## Never
 Publish or schedule live; use real news photos, logos, or photos of real people; copy another outlet's wording;
