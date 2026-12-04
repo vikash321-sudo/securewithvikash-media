@@ -1,6 +1,6 @@
 ---
 name: securewithvikash-daily
-description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 Night File 3D reels) as Buffer drafts for Instagram, Facebook and Threads. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
+description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 Night File 3D reels) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
 ---
 
 # SecureWithVikash daily content pack
@@ -10,8 +10,8 @@ people, not experts). Every day this skill produces:
 
 | item | how many | format | goes to |
 |---|---|---|---|
-| News posts | 4-5 | 1080x1350 PNG (news template) | Instagram feed post, Facebook post, Threads image post |
-| Reels | 2 | 1080x1920 MP4, Night File 3D, ~35-42 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, Threads video post |
+| News posts | 4-5 | 1080x1350 PNG (news template) | Instagram feed post, Facebook post |
+| Reels | 2 | 1080x1920 MP4, Night File 3D, 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 Everything lands in **Buffer as drafts**. Vikash reviews them in the Buffer app and taps "Add to queue".
 **Never publish or schedule live yourself**: always `saveToDraft: true`, never `mode: shareNow`. Publishing under his
