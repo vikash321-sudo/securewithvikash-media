@@ -1,78 +1,89 @@
 [
- {
-  "date": "2026-12-04",
-  "kind": "reel",
-  "id": "reel-how-hackers-steal-your-password",
-  "topic": "phishing, password reuse/credential stuffing, weak passwords, 2FA",
-  "sources": [
-   "Microsoft Security Blog 2019 (MFA 99.9%)",
-   "Hive Systems Password Table 2025",
-   "OWASP credential stuffing"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "kind": "reel",
-  "id": "reel-email-leaked-check",
-  "topic": "data breaches + Have I Been Pwned check",
-  "sources": [
-   "TechSpot/PCWorld Oct 2025: HIBP 15.3B accounts"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "kind": "news",
-  "id": "01-uk-ransomware-payment-ban",
-  "headline": "UK bans public sector and CNI ransomware payments; mandatory reporting for medium/large firms",
-  "sources": [
-   "The Register 3 Dec 2026"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "kind": "news",
-  "id": "02-dwp-ai-cyberattack",
-  "headline": "PM says DWP cyberattack was AI-enabled",
-  "sources": [
-   "City AM / BBC, 30 Nov 2026"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "kind": "news",
-  "id": "03-foxconn-ransomware",
-  "headline": "Foxconn confirms server hack; WhiteArmor claims 55GB, demands $15M",
-  "sources": [
-   "SecurityWeek 3 Dec 2026"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "kind": "news",
-  "id": "04-android-december-update",
-  "headline": "Android December 2026 update fixes 85 flaws, 1 critical",
-  "sources": [
-   "SecurityWeek 3 Dec 2026"
-  ]
- },
- {
-  "date": "2026-12-05",
-  "kind": "reel",
-  "id": "reel-usb-stick-found",
-  "topic": "USB drop attack: don't plug in found USB sticks (malware, keyboard-emulating devices)",
-  "sources": [
-   "Tischer et al., IEEE S&P 2016, 'Users Really Do Plug in USB Drives They Find'"
-  ],
-  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
- },
- {
-  "date": "2026-12-05",
-  "kind": "reel",
-  "id": "reel-qr-code-parking-scam",
-  "topic": "quishing: fake QR code stickers on car park pay machines",
-  "sources": [
-   "Action Fraud via Which? / The Independent 2025: ~\u00a33.5m lost, Apr 2024-Apr 2025, car parks most common"
-  ],
-  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
- }
+  {
+    "date": "2026-12-04",
+    "kind": "reel",
+    "id": "reel-how-hackers-steal-your-password",
+    "topic": "phishing, password reuse/credential stuffing, weak passwords, 2FA",
+    "sources": [
+      "Microsoft Security Blog 2019 (MFA 99.9%)",
+      "Hive Systems Password Table 2025",
+      "OWASP credential stuffing"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "reel",
+    "id": "reel-email-leaked-check",
+    "topic": "data breaches + Have I Been Pwned check",
+    "sources": [
+      "TechSpot/PCWorld Oct 2025: HIBP 15.3B accounts"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "news",
+    "id": "01-uk-ransomware-payment-ban",
+    "headline": "UK bans public sector and CNI ransomware payments; mandatory reporting for medium/large firms",
+    "sources": [
+      "The Register 3 Dec 2026"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "news",
+    "id": "02-dwp-ai-cyberattack",
+    "headline": "PM says DWP cyberattack was AI-enabled",
+    "sources": [
+      "City AM / BBC, 30 Nov 2026"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "news",
+    "id": "03-foxconn-ransomware",
+    "headline": "Foxconn confirms server hack; WhiteArmor claims 55GB, demands $15M",
+    "sources": [
+      "SecurityWeek 3 Dec 2026"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "news",
+    "id": "04-android-december-update",
+    "headline": "Android December 2026 update fixes 85 flaws, 1 critical",
+    "sources": [
+      "SecurityWeek 3 Dec 2026"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "reel",
+    "id": "reel-usb-stick-found",
+    "topic": "USB drop attack: don't plug in found USB sticks (malware, keyboard-emulating devices)",
+    "sources": [
+      "Tischer et al., IEEE S&P 2016, 'Users Really Do Plug in USB Drives They Find'"
+    ],
+    "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "reel",
+    "id": "reel-qr-code-parking-scam",
+    "topic": "quishing: fake QR code stickers on car park pay machines",
+    "sources": [
+      "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
+    ],
+    "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "reel",
+    "id": "reel-whatsapp-code-scam",
+    "topic": "WhatsApp account takeover: 'I sent you my code by mistake' six-digit code scam; two-step verification",
+    "headline": "Would you send your friend this WhatsApp code?",
+    "sources": [
+      "Action Fraud press release, 27 Mar 2023 (WhatsApp account takeover scam)",
+      "Action Fraud, actionfraud.police.uk/whatsappscam"
+    ]
+  }
 ]

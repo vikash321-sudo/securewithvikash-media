@@ -1,0 +1,72 @@
+{
+  "title": "The WhatsApp Code Scam",
+  "voice": "elevenlabs:Miles",
+  "speed": 1.1,
+  "lead": 0.4,
+  "outro": 1.6,
+  "gap": 0.32,
+  "music": "tension",
+  "sources": [
+    "Action Fraud press release, 27 Mar 2023 (via WiredGov): criminal takes over a friend's or group member's WhatsApp, says they sent their six-digit code to you 'by accident' and asks for it; the code is for your own account; they log in, lock you out, then target your contacts. Advice: set up two-step verification (Settings > Account > Two-step verification > Enable); never share the six-digit code; if a friend makes an unusual request, call them.",
+    "Action Fraud, actionfraud.police.uk/whatsappscam: hijackers then message contacts asking them to transfer money urgently."
+  ],
+  "lines": [
+    {
+      "text": "A friend messages you on WhatsApp.",
+      "caps": "A *friend | messages you | on *WhatsApp."
+    },
+    {
+      "text": "Sorry, I sent you my code by mistake. Can you send it back?",
+      "caps": "Sorry, | I sent you my *code | by *mistake. | Can you *send it back?"
+    },
+    {
+      "text": "And a six-digit code just landed in your texts.",
+      "caps": "And a *six-digit code | just *landed | in your *texts."
+    },
+    {
+      "text": "What would you do?",
+      "caps": "What would *you do?"
+    },
+    {
+      "text": "It's a friend, right?",
+      "caps": "It's a *friend, | right?"
+    },
+    {
+      "text": "But your friend's account was already hacked,",
+      "caps": "But your friend's | account was *already | *hacked,"
+    },
+    {
+      "text": "and that code was for your WhatsApp.",
+      "caps": "and that code | was for *your | WhatsApp."
+    },
+    {
+      "text": "Now the scammer is in, and you're locked out.",
+      "caps": "Now the *scammer is in, | and you're *locked out."
+    },
+    {
+      "text": "Then they message your contacts, asking for money.",
+      "caps": "Then they message | your *contacts, | asking for *money."
+    },
+    {
+      "text": "So never share that code, with anyone.",
+      "caps": "So *never | share that code, | with *anyone."
+    },
+    {
+      "text": "Turn on two-step verification in your settings,",
+      "caps": "Turn on | *two-step | *verification | in your settings,"
+    },
+    {
+      "text": "and if a friend asks for something odd, call them.",
+      "caps": "and if a friend | asks for something *odd, | *call them."
+    },
+    {
+      "text": "Would you have sent it? Comment yes or no.",
+      "caps": "Would you have *sent it? | *Comment | yes or *no."
+    },
+    {
+      "text": "Follow for more.",
+      "caps": "*Follow for more.",
+      "gap": 0.3
+    }
+  ]
+}
