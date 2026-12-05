@@ -191,7 +191,14 @@ Per channel:
 - **Instagram news:** image asset (altText = the headline), `metadata.instagram: {type: "post", shouldShareToFeed: true}`.
 - **Instagram reel:** video asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
 - **Facebook news:** image asset, `metadata.facebook: {type: "post"}`. **Facebook reel:** video, `{type: "reel"}`.
-- **TikTok (reels only, no news):** video asset, `metadata.tiktok: {title: <hook, under 90 chars>, isAiGenerated: true}`;
+- **TikTok news (since 6 Dec, Vikash's request):** every news PNG also goes to TikTok as a photo post (image asset),
+  `schedulingType: "notification"` (NOT automatic), same slot as Instagram, saved as a draft like everything else.
+  Reason: TikTok's API can't attach a trending sound, so at the slot Buffer pings Vikash's phone, he opens it in TikTok,
+  picks a trending sound and posts (about 30 s each). Caption: the headline in one short line + "Follow for daily cyber
+  news 🛡️" + 4-5 hashtags incl. #cybernews #technews #scamalert. `metadata.tiktok: {title: <short headline, under 90
+  chars>}` (no AI label: the news cards are drawn by code). If Buffer refuses an image post for TikTok, put the card in
+  the manual-posting sheet instead and say so in the summary.
+- **TikTok reels:** video asset, `metadata.tiktok: {title: <hook, under 90 chars>, isAiGenerated: true}`;
   caption = hook line + comment/send prompt + 5-8 hashtags incl. #techtok #learnontiktok. If no TikTok channel is
   connected yet, put the TikTok caption in the manual-posting sheet instead.
 - **AI label, always:** every reel uses an AI voice (ElevenLabs) and generated 3D visuals, and Meta requires a label
