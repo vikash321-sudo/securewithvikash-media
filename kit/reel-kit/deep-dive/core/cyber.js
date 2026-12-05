@@ -49,8 +49,8 @@ function building(w, h, d, x, z, ry, sign) {
 
 // ═════════ CAMPUS QUAD (bright midday sun) ═════════
 export function campus(E, { sticks = 60 } = {}) {
-  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.45;
-  scene.background = skyTex(); scene.fog = new THREE.Fog('#CFE3F2', 22, 60);
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.3;
+  scene.background = skyTex(); scene.fog = new THREE.Fog('#BFD8EE', 35, 90);
   const ground = sh(new THREE.Mesh(new THREE.PlaneGeometry(90, 90), std('#ffffff', 0.95, { map: grassTex() }))); ground.rotation.x = -Math.PI / 2; scene.add(ground);
   const pv = std('#ffffff', 0.8, { map: pavingTex() });
   const p1 = sh(new THREE.Mesh(new THREE.PlaneGeometry(3, 60), pv)); p1.rotation.x = -Math.PI / 2; p1.position.y = 0.005; scene.add(p1);

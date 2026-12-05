@@ -37,8 +37,8 @@ export function buildShots(E) {
   let BL = () => {}; const S = [], CUES = [], add = (o) => { const f = o.draw; o.draw = (lt, d, t, blit) => { BL = blit; f(lt, d, t); }; S.push(o); return o; }, cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
   const cut = (i) => (i === 0 ? 0 : L(i) - 0.08);
   const cam = camera(32);
-  const OUT = { exposure: 1.12, aperture: 0.0025, maxblur: 0.01, bloom: 0.18, bloomThreshold: 0.9, vignette: 0.25, warm: 0.02 };
-  const IN = { exposure: 1.12, aperture: 0.003, maxblur: 0.012, bloom: 0.25, bloomThreshold: 0.85, vignette: 0.28, warm: 0.03 };
+  const OUT = { exposure: 0.9, aperture: 0.0025, maxblur: 0.01, bloom: 0.1, bloomThreshold: 0.95, vignette: 0.25, warm: 0.02 };
+  const IN = { exposure: 0.92, aperture: 0.003, maxblur: 0.012, bloom: 0.15, bloomThreshold: 0.85, vignette: 0.28, warm: 0.03 };
 
   // ── worlds ──
   const C = CY.campus(E, { sticks: 60 }), R = CY.studyRoom(E), X = SETS.xrayStage(E);

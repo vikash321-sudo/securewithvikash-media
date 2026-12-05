@@ -71,7 +71,7 @@ outlets, photos of real people (no faces, no public figures), or a company's log
 sites are unreachable or nothing fits well, use a BRIGHT 3D still instead (never the old dark Night File look):
 a Deep Dive project with `SKILL/reel-kit/deep-dive/core/*` (study room + live laptop screen showing the email /
 sign-in page / alert, campus, etc.), rendered with `QS='&res=0.85&aa=1&shadow=2048&nocap=1'` (add the `nocap` check
-to main.js's `drawCaption` call) and `exposure: 1.15`; keep the subject between y 360 and 1160 and use `crop_y: 360`.
+to main.js's `drawCaption` call) and `exposure: 0.95`; keep the subject between y 360 and 1160 and use `crop_y: 360`.
 **Compose (Vikash's chosen layout, 5 Dec):** write `posts.json` like `SKILL/references/example-posts.json`: id, image,
 crop_y, **tag** = the sub-category in a red chip (DATA BREACH / PHISHING / RANSOMWARE / SCAM ALERT / ANDROID / AI),
 **place** (white chip: UK, AUSTRALIA, USA, WORLDWIDE; omit if unclear), **stat** + **stat_label** = the story's one big
@@ -135,8 +135,9 @@ night scenes. Show **people acting the story** (the student finds the stick, pic
 it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
 invisible part (malware, data leaving, a fake login) is shown as the Deep Dive "x-ray": the device turns into cyan
 glass with a red glowing threat inside, then back to the real world. Red = danger, green = safe. Camera always moves;
-new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe). Keep it bright: pass `exposure: 1.12` in every
-render look (`OUT`/`IN` in the example) so the final grade never makes scenes look grey.
+new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe). Lighting (Vikash, 5 Dec): bright and clearly
+visible but NOT washed out ("like a flashlight"): use the example's looks as they are (outdoor `exposure: 0.9`,
+bloom 0.1; indoor `exposure: 0.92`, bloom 0.15), and keep the sky blue and the ground textured, never white haze.
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh deep-dive <name>`, then copy `SKILL/reel-kit/deep-dive/core/*.js`
 into `src/core/` (`cyber.js`: `campus(E)` sunny quad with paths, brick buildings, trees, benches, lamp posts and
 scattered sticks; `studyRoom(E)` bright room with a desk, window, shelves and a live `laptop()` (canvas screen via
