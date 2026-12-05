@@ -1,6 +1,6 @@
 ---
 name: securewithvikash-daily
-description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 Night File 3D reels) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
+description: Make and queue the daily SecureWithVikash content pack (4-5 verified cyber news posts + 2 bright Deep Dive 3D reels) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
 ---
 
 # SecureWithVikash daily content pack
@@ -11,14 +11,15 @@ people, not experts). Every day this skill produces:
 | item | how many | format | goes to |
 |---|---|---|---|
 | News posts | 4-5 | 1080x1350 PNG (news template) | Instagram feed post, Facebook post |
-| Reels | 2 | 1080x1920 MP4, Night File 3D, 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
+| Reels | 2 | 1080x1920 MP4, Deep Dive 3D (bright, people acting the story), 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 Everything lands in **Buffer as drafts**. Vikash reviews them in the Buffer app and taps "Add to queue".
 **Never publish or schedule live yourself**: always `saveToDraft: true`, never `mode: shareNow`. Publishing under his
 name needs his tap on the day, and a scheduled run cannot give that.
 
-`SKILL` = this folder. The reel engine is the **faceless-shorts** skill (Night File 3D style). Read its SKILL.md and
-`styles/night-file/STYLE.md` before making a reel.
+`SKILL` = this folder. The reel engine is the **faceless-shorts** skill, **Deep Dive 3D style** (since 5 Dec 2026;
+Night File is retired for reels). Read its SKILL.md and `styles/deep-dive/STYLE.md` before making a reel. The news
+stills (section 1) still use the Night File stills project.
 
 ## 0. Setup (every run starts from a clean machine)
 1. `bash <faceless-shorts>/scripts/setup.sh`. Whisper's model download is blocked on the cloud machine, so it
@@ -128,12 +129,23 @@ Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a 
 voice from the faceless-shorts skill with a British male voice (`bm_george`, else `bm_lewis`), via
 `SKILL/scripts/voice.py <proj>`, then time it with vo_lines.py as usual. If Kokoro cannot be installed either, skip the
 reel. Either way, say clearly in the summary which voice each reel used.
-**Build:** `bash <faceless-shorts>/scripts/new_video.sh night-file <name>`, then copy `SKILL/reel-kit/core/*.js` over
-`src/core/` (adds the desk room, server room, car park with a USB stick (hide it with `hideMain`), cyber inserts: payMachine, qrPattern, phoneWith, usbStick, stamp, pwField, emailCard, loginCard, pwCard, phone,
-dumpSheet, searchCard, commentCard, followCard; and the `{word}` caption anchor). Use the example reels in
-`SKILL/reel-kit/examples/` (password heist, email leaked, USB stick, QR parking scam) as the model for shots and script.json. Red = the hacker (glows red); "you" = dark witness.
-4:5-safe layout always: captions at y 1450 (already set in kit.js), top text at y ≥ 330, nothing important below
-y 1520 or above y 230. Last shot: `K.followCard` with @SecureWithVikash.
+**Look (Vikash's rule, 5 Dec):** bright, pleasant, real-looking. Daylight or warm indoor light, never dark/grey
+night scenes. Show **people acting the story** (the student finds the stick, picks it up, plugs it into a laptop, hands
+it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
+invisible part (malware, data leaving, a fake login) is shown as the Deep Dive "x-ray": the device turns into cyan
+glass with a red glowing threat inside, then back to the real world. Red = danger, green = safe. Camera always moves;
+new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe).
+**Build:** `bash <faceless-shorts>/scripts/new_video.sh deep-dive <name>`, then copy `SKILL/reel-kit/deep-dive/core/*.js`
+into `src/core/` (`cyber.js`: `campus(E)` sunny quad with paths, brick buildings, trees, benches, lamp posts and
+scattered sticks; `studyRoom(E)` bright room with a desk, window, shelves and a live `laptop()` (canvas screen via
+`.draw(fn)`, keys via `.press(set)`, `.portPos()`); `usbStick()`, `backpack()`, `xrayUsb(xmat)`; `captions.js` = y 1450).
+Use `SKILL/reel-kit/deep-dive/example/shots-usb-campus.js` as the model: it wraps `add()` so `out()/inside()` call
+`blit()` after every render (without blit the frame is black), seats a `Human` at a desk, holds props in a hand
+(`hero.arm.R.el.add(stick)` at `[0, -0.37, 0.05]`), walks people (`walkPose`), draws laptop screens (explorer, photos,
+red "compromised", self-typing terminal) and puts the stick on screen above the caption zone. New topics need new
+sets: build them in `cyber.js` the same way (sdf clay props, canvas textures, `lightRig` with a warm sun) and keep
+them; commit new sets back to `SKILL/reel-kit/deep-dive/core/` so the library grows. Last shot: wide, the hero walks
+away, pill `@SecureWithVikash`.
 **Render:** `node tools/capture.mjs check` → `cues` → `py tools/mix.py .` → QA sheet (`sheet review/all.jpg 1 8` with
 `SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'`) and fix everything the faceless-shorts QA list catches → final video with the **high-quality renderer** (`SKILL/reel-kit/tools/render_hq.sh`: res 0.85, anti-aliasing,
 2048 shadows, the SecureWithVikash colour grade). `bash render_hq.sh <proj> count` gives the number of 12 s segments;
