@@ -10,7 +10,7 @@ people, not experts). Every day this skill produces:
 
 | item | how many | format | goes to |
 |---|---|---|---|
-| News carousel | 1 | 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | Instagram carousel, Facebook multi-photo, TikTok photo post |
+| Cyber incident of the day | 1 | carousel, 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | Instagram carousel, Facebook multi-photo, TikTok photo post |
 | Reels | 2 | 1080x1920 MP4, bright Deep Dive 3D (people acting the story), 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 **Strategy (agreed with Vikash, 5 Dec 2026; test runs for at least 30 days, do NOT change the visual style):**
@@ -59,9 +59,13 @@ doing well ("viral cybersecurity tiktok this week", "scam warning tiktok trend")
 (a) new to the log, (b) relevant to ordinary people in the UK, (c) scary-but-true with a simple fix. The weekday theme
 is the tie-breaker. Put 3 short lines of what you found (with links) in the final summary under "Trends today".
 
-## 1. News carousel (ONE a day, since 6 Dec)
-Pick the single most useful story of the day for ordinary UK people (a live scam warning beats a breach; a breach
-of a popular service beats an exploit). **Find:** WebSearch the last 24-48 h of cyber news. Prefer, in order: UK stories (NCSC, UK gov, UK companies,
+## 1. CYBER INCIDENT OF THE DAY (one carousel, 18:00, since 6 Dec; Vikash's final format, locked)
+One real incident of the last 24-48 h, explained in full in one carousel, so a normal person understands it and
+knows what to do. Pick the single most useful one for ordinary UK people (a live scam campaign beats a breach; a
+breach of a popular service beats an exploit). Cover tag = the category as before; add the series line
+"CYBER INCIDENT OF THE DAY" (put it in the cover's `tag`, e.g. "INCIDENT OF THE DAY · DATA BREACH"). Explainer
+slides, in this order: **What happened** · **How they got in** (awareness level only) · **Who's affected / what was
+taken** · **What you should do now**, then the follow slide. Caption line 1: "🚨 Cyber incident of the day: …". **Find:** WebSearch the last 24-48 h of cyber news. Prefer, in order: UK stories (NCSC, UK gov, UK companies,
 councils, NHS), things ordinary people can act on (app/phone updates, scams, breaches of popular services), then big
 global incidents. Skip vendor marketing, tiny CVEs, and anything only experts care about.
 **Verify:** fetch at least one reliable article per story (BBC, The Register, BleepingComputer, SecurityWeek, The
@@ -110,11 +114,15 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   Top pill every shot: `DAY N/30 · SECURE YOURSELF`. The tool's name may be said and shown (the series is a public
   checklist), but the link goes by comment-to-DM / bio, never in the caption. Add the day's tool to the top of
   `toolkit/README.md` (date, linked name, one line). Caption line 1: "Day N/30 of securing yourself: <title>".
+  Not every day is a tool (Vikash, 5 Dec): a day can be a short guide, a to-do or a setting; show it being done.
+  The DM for keyword DAY always sends the full 30-day guide + printable PDF (`toolkit/secure-yourself-30-days.md`,
+  `toolkit/Secure-Yourself-in-30-Days.pdf`), so viewers can catch up on missed days.
   When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
 - **Reel 2 (20:00) = SCAM ALERT / STORY** (the scam or hack of the day, picked by the morning trend research;
   top pill `SCAM ALERT`).
 - **CTA for both:** if `kit/config.json` has `"dm_keyword_live": true`: "Follow me, then comment **TOOL** and I'll DM
-  you the link" (series: keyword **DAY**, which sends the tool link + the 30-day checklist) / the story's keyword.
+  you the link" (series: keyword **DAY** → the 30-day guide + PDF; Scam Alert: keyword **HACKED** → the free
+  10-minute check PDF).
   Otherwise: "Free link in my bio — follow and do Day <N+1> with me tomorrow".
 - **Visual identity (fixed):** bright 3D people acting the story, a series pill at the top (`DAY N/30 · SECURE
   YOURSELF` or `SCAM ALERT`), numbers as pills, captions at y 1450 with 1-2 highlighted words.

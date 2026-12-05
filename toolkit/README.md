@@ -10,3 +10,6 @@ Free, safe, official tools from our videos. Newest first. No sign-up needed here
 Follow **@SecureWithVikash** on Instagram, Facebook, TikTok and YouTube for a new tool every day.
 
 *Not affiliated with any company named here. Every link goes to the tool's official site.*
+
+## ⭐ Secure Yourself in 30 Days
+One small step a day: [the 30-day guide](secure-yourself-30-days.md) · [printable PDF checklist](Secure-Yourself-in-30-Days.pdf)
