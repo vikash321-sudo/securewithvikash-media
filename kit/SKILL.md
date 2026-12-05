@@ -79,6 +79,13 @@ number on a yellow sticker over the photo ("14M" / "RECORDS", "326" / "ACCOUNTS"
 story has no number), **credit** for licensed photos, date "5 DEC 2026", headline. Run
 `python3 SKILL/scripts/make_post.py posts.json out/`. No "what to do" box (Vikash removed it); the action goes in
 the headline's last sentence or the caption. (make_post2.py is an unused draft; don't use it.)
+**Carousel (since 6 Dec, Vikash's request): every news post is a 4-5 slide carousel**, not one image. Add `"slides"` to
+each post (2-3 explainer slides, each a title + 2-3 short points, `*red*` for the key words; usual titles: "What
+happened", "What was taken" / "Who's affected", "Why it matters", "What to do"), then run
+`python3 SKILL/scripts/make_carousel.py posts.json out/` → `<id>-1.png` (the cover, = make_post.py) … `<id>-N.png`
+(the follow slide). Every point must be true to the sources (no guessed details); one idea per point, max ~20 words.
+Upload all slides; in Buffer put them in order as several image assets on the SAME post: Instagram
+(`type: "post"`, a carousel), Facebook (multi-photo post), TikTok (photo post, notification mode).
 **QA:** open every PNG and check: headline spelled right and true to the source, nothing overlaps (label, handle,
 brand mark, sticker, credit), the image matches the story, the sticker number matches the headline.
 
