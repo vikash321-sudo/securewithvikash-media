@@ -2,7 +2,9 @@
 
   python3 make_post.py posts.json out_dir/
 
-posts.json: [{ "id": "01-uk-ransom-ban", "image": "path.jpg", "crop_y": 460, "tag": "UK",
+posts.json: [{ "id": "01-uk-ransom-ban", "image": "path.jpg", "crop_y": 460, "tag": "RANSOMWARE" (red chip),
+               "place": "UK" (optional white chip), "stat": "14M", "stat_label": "RECORDS" (optional yellow sticker),
+               "credit": "Photo: Name, CC BY 2.0" (required for licensed photos),
                "headline": "...", "date": "3 DEC 2026", "label": "CYBER NEWS" }]
 Layout: story image on top (1080x880, fades to white), shield mark + SECURE WITH VIKASH, red rule,
 centred headline (auto-sized), red label + date, handle at the bottom.
@@ -49,12 +51,21 @@ def make(p, out):
     for y in range(470, IMG_H): fd.line([(0, y), (W, y)], fill=int(255 * min(1, (y - 470) / 330) ** 1.35))
     im.paste(Image.new('RGB', (W, IMG_H), 'white'), (0, 0), fade)
     d = ImageDraw.Draw(im)
-    if p.get('credit'):   # licensed photo credit, small, bottom-right of the photo
-        d.text((W - 24, 120), p['credit'], font=F('Regular', 20), fill=(235, 235, 235), anchor='ra', stroke_width=2, stroke_fill=(0, 0, 0))
+    if p.get('credit'):   # licensed photo credit, small, lower-left of the photo
+        d.text((26, 460), p['credit'], font=F('Regular', 20), fill=(240, 240, 240), anchor='ls', stroke_width=2, stroke_fill=(0, 0, 0))
     # country / topic tag, top-left
     if p.get('tag'):
         f = F('Bold', 34); tw = d.textlength(p['tag'], font=f)
-        d.rounded_rectangle([44, 44, 44 + tw + 48, 106], radius=12, fill=(10, 12, 17)); d.text((44 + 24, 75), p['tag'], font=f, fill='white', anchor='lm')
+        d.rounded_rectangle([44, 44, 44 + tw + 48, 106], radius=12, fill=RED); d.text((44 + 24, 75), p['tag'], font=f, fill='white', anchor='lm')
+    if p.get('place'):    # where it happened, top-right (white chip)
+        f = F('Bold', 30); tw = d.textlength(p['place'], font=f)
+        d.rounded_rectangle([W - 44 - tw - 44, 47, W - 44, 103], radius=12, fill='white'); d.text((W - 44 - tw / 2 - 22, 75), p['place'], font=f, fill=INK, anchor='mm')
+    if p.get('stat'):     # the big number sticker (yellow), right side of the photo
+        cx, cy2, r = W - 185, 560, 135
+        d.ellipse([cx - r + 6, cy2 - r + 10, cx + r + 6, cy2 + r + 10], fill=(0, 0, 0, 60))
+        d.ellipse([cx - r, cy2 - r, cx + r, cy2 + r], fill=(255, 212, 59), outline='white', width=9)
+        d.text((cx, cy2 - 16), p['stat'], font=F('Bold', 96 if len(p['stat']) <= 3 else 78), fill=INK, anchor='mm')
+        d.text((cx, cy2 + 60), p.get('stat_label', ''), font=F('Bold', 27), fill=INK, anchor='mm')
     # brand mark
     fb = F('Bold', 40); name = 'SECURE WITH VIKASH'; nw = d.textlength(name, font=fb); x0 = (W - (nw + 78)) / 2
     shield(d, x0 + 30, 826, 1.05); d.text((x0 + 78, 828), name, font=fb, fill=RED, anchor='lm')

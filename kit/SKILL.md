@@ -60,26 +60,27 @@ Record, Reuters, official .gov.uk/ncsc.gov.uk, the company's own statement). Ran
 "massive"), facts only, a number if there is one. End with an action when there is one ("Update your phone").
 **Make the image.** First choice: a REAL, LICENSED photo of the place, building, object or scene in the story
 (e.g. the company's HQ building, a hospital/council building, a pay machine, a server room, a phone). Search
-Openverse (`https://api.openverse.org/v1/images/?q=<query>&license_type=commercial&page_size=20`) and Wikimedia
-Commons; use only CC0, Public Domain, CC BY or CC BY-SA (commercial use allowed), at least 1080 px wide, and keep its
-author + licence. Put the credit on the image (`"credit": "Photo: <author> / <licence>"` in posts.json) and in the
+Openverse (`https://api.openverse.org/v1/images/?q=<query>&license_type=commercial&page_size=20`; it covers Flickr and
+Wikimedia Commons). **Download through Openverse's proxy**, `https://api.openverse.org/v1/images/<id>/thumb/?full_size=true&compressed=false`
+(Flickr and upload.wikimedia.org refuse direct downloads from this workspace). Use only CC0, Public Domain, CC BY or
+CC BY-SA, at least 1000 px wide, colour, recent-looking, bright; keep its author + licence. A company's store front or
+building with its sign is fine (it shows the real place); a bare logo is not. Landscape photos: centre-crop to
+1080x880 first and use `crop_y: 0`. Put the credit on the image (`"credit": "Photo: <author> / <licence>"` in posts.json) and in the
 caption. NEVER: news-agency/press photos (Getty, Reuters, AP, PA, AFP, newspaper photos), screenshots of other
 outlets, photos of real people (no faces, no public figures), or a company's logo as the main image. If those
-sites are unreachable or nothing fits well, use our 3D style below (it is always a safe, on-brand fallback).
-3D stills:
-copy the faceless-shorts Night File example into a stills project, replace `src/core/{kit,sets3d,captions}.js` with
-`SKILL/reel-kit/core/*`, and write one still per story in `src/shots.js` following
-`SKILL/reel-kit/examples/news-stills.shots.js` (fake 1-second timing per story: lines.json + empty words.json).
-Scene library: red server room (breach/ransomware) · red hacker at his monitor (attack) · "you" at a laptop with a
-custom screen message (outage, scam page, login) · phone with a custom screen (app/OS update, SMS scam, 2FA) · case
-wall with labelled polaroids (many victims) · a 2D card/note with a stamp (ransom note, letter, email).
-Keep the important part between y 460 and 1340 (that band is cropped). Render with
-`SOFTWARE_GL=1 QS='&res=1&aa=0&shadow=2048' node tools/capture.mjs frames review/s "0.5,1.5,..."`.
-**Compose:** write `posts.json` like `SKILL/references/example-posts.json` (id, image, crop_y 460, tag e.g. UK /
-DATA BREACH / ANDROID / SCAM ALERT, date "4 DEC 2026", headline) and run
-`python3 SKILL/scripts/make_post.py posts.json out/`.
+sites are unreachable or nothing fits well, use a BRIGHT 3D still instead (never the old dark Night File look):
+a Deep Dive project with `SKILL/reel-kit/deep-dive/core/*` (study room + live laptop screen showing the email /
+sign-in page / alert, campus, etc.), rendered with `QS='&res=0.85&aa=1&shadow=2048&nocap=1'` (add the `nocap` check
+to main.js's `drawCaption` call) and `exposure: 1.15`; keep the subject between y 360 and 1160 and use `crop_y: 360`.
+**Compose (Vikash's chosen layout, 5 Dec):** write `posts.json` like `SKILL/references/example-posts.json`: id, image,
+crop_y, **tag** = the sub-category in a red chip (DATA BREACH / PHISHING / RANSOMWARE / SCAM ALERT / ANDROID / AI),
+**place** (white chip: UK, AUSTRALIA, USA, WORLDWIDE; omit if unclear), **stat** + **stat_label** = the story's one big
+number on a yellow sticker over the photo ("14M" / "RECORDS", "326" / "ACCOUNTS", "85" / "FLAWS FIXED"; omit if the
+story has no number), **credit** for licensed photos, date "5 DEC 2026", headline. Run
+`python3 SKILL/scripts/make_post.py posts.json out/`. No "what to do" box (Vikash removed it); the action goes in
+the headline's last sentence or the caption. (make_post2.py is an unused draft; don't use it.)
 **QA:** open every PNG and check: headline spelled right and true to the source, nothing overlaps (label, handle,
-brand mark), the image matches the story.
+brand mark, sticker, credit), the image matches the story, the sticker number matches the headline.
 
 ## 2. Reels (2, for tomorrow)
 **Retention formula (read before writing; this is what decides reach).** Instagram ranks Reels mainly on watch time,
