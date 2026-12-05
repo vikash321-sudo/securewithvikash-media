@@ -1,0 +1,268 @@
+{
+ "day": 1,
+ "series": "Tool Drop #01",
+ "music": "cyber",
+ "lines": [
+  {
+   "text": "Your email has probably already been leaked,",
+   "scene": {
+    "headline": "Your *email* is probably | _already leaked_",
+    "banner": "And you don't even know it",
+    "visual": {
+     "type": "icons",
+     "items": [
+      [
+       "📧",
+       "EMAIL"
+      ],
+      [
+       "🔑",
+       "PASSWORD",
+       [
+        255,
+        46,
+        63
+       ]
+      ],
+      [
+       "🕵️",
+       "HACKERS",
+       [
+        255,
+        46,
+        63
+       ]
+      ]
+     ]
+    },
+    "fox": "shock",
+    "id": "s00"
+   }
+  },
+  {
+   "text": "and you don't even know it."
+  },
+  {
+   "text": "Every time a website gets hacked,",
+   "scene": {
+    "headline": "One website | gets *hacked*",
+    "visual": {
+     "type": "icons",
+     "items": [
+      [
+       "🌐",
+       "WEBSITE"
+      ],
+      [
+       "💥",
+       "HACKED",
+       [
+        255,
+        46,
+        63
+       ]
+      ],
+      [
+       "📄",
+       "EMAILS + PASSWORDS"
+      ]
+     ]
+    },
+    "fox": "think",
+    "id": "s02"
+   }
+  },
+  {
+   "text": "its list of emails and passwords ends up online,",
+   "scene": {
+    "headline": "Your *password* | ends up _online_",
+    "visual": {
+     "type": "icons",
+     "items": [
+      [
+       "📄",
+       "EMAIL LIST"
+      ],
+      [
+       "🔓",
+       "PASSWORDS",
+       [
+        255,
+        46,
+        63
+       ]
+      ]
+     ]
+    },
+    "fox": "shock",
+    "id": "s03"
+   }
+  },
+  {
+   "text": "where hackers buy, sell and swap them.",
+   "scene": {
+    "headline": "Hackers *buy, sell* | and _swap_ them",
+    "visual": {
+     "type": "stat",
+     "value": "£££",
+     "label": "Your login has a price"
+    },
+    "fox": "facepalm",
+    "id": "s04"
+   }
+  },
+  {
+   "text": "But one free website tracks these leaks,",
+   "scene": {
+    "headline": "This *free* website | tracks the leaks",
+    "visual": {
+     "type": "icons",
+     "items": [
+      [
+       "🔍",
+       "TRACKS LEAKS"
+      ],
+      [
+       "🆓",
+       "100% FREE",
+       [
+        255,
+        214,
+        10
+       ]
+      ]
+     ]
+    },
+    "fox": "point_up",
+    "id": "s05"
+   }
+  },
+  {
+   "text": "and it has logged over fifteen billion hacked accounts.",
+   "scene": {
+    "headline": "*15 billion* | hacked accounts",
+    "visual": {
+     "type": "stat",
+     "value": "15B+",
+     "label": "logged and searchable"
+    },
+    "fox": "shock",
+    "fox_side": "left",
+    "id": "s06"
+   }
+  },
+  {
+   "text": "It's called Have I Been Pwned.",
+   "scene": {
+    "headline": "Have I Been _Pwned?_",
+    "sub": "haveibeenpwned.com",
+    "visual": {
+     "type": "card",
+     "title": "Has your email leaked?",
+     "field": "you@email.com",
+     "result": "Oh no — pwned!",
+     "ok": false
+    },
+    "fox": "laptop",
+    "fox_side": "left",
+    "id": "s07"
+   }
+  },
+  {
+   "text": "That's P, W, N, E, D."
+  },
+  {
+   "text": "Type in your email.",
+   "scene": {
+    "headline": "Just type | your _email_",
+    "visual": {
+     "type": "card",
+     "title": "Has your email leaked?",
+     "field": "you@email.com",
+     "result": "Check",
+     "ok": true
+    },
+    "fox": "laptop",
+    "fox_side": "left",
+    "id": "s09"
+   }
+  },
+  {
+   "text": "If it says \"pwned\", your details were in a breach.",
+   "scene": {
+    "headline": "Says *pwned?* | you were _in a breach_",
+    "visual": {
+     "type": "card",
+     "title": "Has your email leaked?",
+     "field": "you@email.com",
+     "result": "Oh no — pwned!",
+     "ok": false
+    },
+    "fox": "facepalm",
+    "id": "s10"
+   }
+  },
+  {
+   "text": "So change that password on every site that uses it,",
+   "scene": {
+    "headline": "Change it | *everywhere*",
+    "visual": {
+     "type": "icons",
+     "items": [
+      [
+       "🛒",
+       "SHOPPING"
+      ],
+      [
+       "📱",
+       "SOCIAL"
+      ],
+      [
+       "🏦",
+       "BANK"
+      ]
+     ]
+    },
+    "fox": "point_up",
+    "id": "s11"
+   }
+  },
+  {
+   "text": "and turn on two-factor login.",
+   "scene": {
+    "headline": "Turn on | _two-factor_ login",
+    "visual": {
+     "type": "phone",
+     "from": "Your bank",
+     "text": "Your login code is 482 913. Never share it."
+    },
+    "fox": "thumbs",
+    "id": "s12"
+   }
+  },
+  {
+   "text": "Comment \"pwned\" or \"safe\" and tell me what you got.",
+   "scene": {
+    "headline": "Comment _PWNED_ | or _SAFE_",
+    "visual": {
+     "type": "comment",
+     "user": "you",
+     "text": "SAFE",
+     "reply": "Nice one!"
+    },
+    "fox": "point_you",
+    "id": "s13"
+   }
+  },
+  {
+   "text": "Follow for more.",
+   "scene": {
+    "headline": "*Follow* for a | _free tool_ every day",
+    "banner": "@SecureWithVikash",
+    "fox": "thumbs",
+    "fox_h": 900,
+    "id": "s14"
+   }
+  }
+ ]
+}
