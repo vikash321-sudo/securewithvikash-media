@@ -130,6 +130,13 @@ Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a 
 voice from the faceless-shorts skill with a British male voice (`bm_george`, else `bm_lewis`), via
 `SKILL/scripts/voice.py <proj>`, then time it with vo_lines.py as usual. If Kokoro cannot be installed either, skip the
 reel. Either way, say clearly in the summary which voice each reel used.
+**Show, don't just tell (Vikash's rule, 5 Dec): the visuals must explain the story on their own.** Mute test:
+with the sound off, a viewer should still understand what happened from the pictures alone. Every line of the script
+gets a picture of exactly that action or fact (the stick is picked up, the file opens, the screen turns red, the keys
+type by themselves, the stick is handed in), every number appears on screen as a pill or counter, every "how it
+works" step is shown (x-ray into the device, data moving, a fake page next to the real one). Never a generic shot
+under a specific line, never a shot that only "sets the mood". When planning, write the shot list as "line → what we
+SEE happen" and reject any line whose picture doesn't show its meaning.
 **Look (Vikash's rule, 5 Dec):** bright, pleasant, real-looking. Daylight or warm indoor light, never dark/grey
 night scenes. Show **people acting the story** (the student finds the stick, picks it up, plugs it into a laptop, hands
 it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
