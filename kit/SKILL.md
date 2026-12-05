@@ -96,7 +96,8 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
 - **Pace:** a new shot or a big camera move every 2-3 s (8-12 visual changes in 30 s). If a shot runs past 3 s,
   add a push-in, a whip or an insert. Put a whoosh or thud cue on every cut.
 - **Middle:** 2-3 escalating beats ("and it gets worse…"), then ONE clear fix the viewer can do in 30 s.
-- **Ending (last 4 s):** a send prompt ("Send this to someone who…") AND the comment prompt. If
+- **Ending (last 4 s):** always ask for a **follow** (never "subscribe"; one video goes to every platform): end with
+  "Follow for more" and the @SecureWithVikash pill. Before it, a send prompt ("Send this to someone who…") AND the comment prompt. If
   `kit/config.json` has `"dm_keyword_live": true`, the comment prompt is the keyword: *"Comment HACKED and I'll send
   you the free 10-minute check"* (keywords and links are in `toolkit/README.md`); otherwise use an easy YES/NO or
   one-word question. Cut the last frame so it loops cleanly into the first.
@@ -137,8 +138,10 @@ type by themselves, the stick is handed in), every number appears on screen as a
 works" step is shown (x-ray into the device, data moving, a fake page next to the real one). Never a generic shot
 under a specific line, never a shot that only "sets the mood". When planning, write the shot list as "line → what we
 SEE happen" and reject any line whose picture doesn't show its meaning.
-**Look (Vikash's rule, 5 Dec):** bright, pleasant, real-looking. Daylight or warm indoor light, never dark/grey
-night scenes. Show **people acting the story** (the student finds the stick, picks it up, plugs it into a laptop, hands
+**Look (Vikash's rule, 5 Dec):** the lighting follows the story. Default: bright, pleasant, real-looking daylight or
+warm indoor light. When the story needs it (a break-in at night, a scammer's room, a power cut, a tense moment), a
+scene can go darker or moody, as long as everything stays clearly visible and it suits that moment; never dark just
+for "cyber" style. Show **people acting the story** (the student finds the stick, picks it up, plugs it into a laptop, hands
 it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
 invisible part (malware, data leaving, a fake login) is shown as the Deep Dive "x-ray": the device turns into cyan
 glass with a red glowing threat inside, then back to the real world. Red = danger, green = safe. Camera always moves;
