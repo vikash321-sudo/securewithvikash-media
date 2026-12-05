@@ -1,0 +1,41 @@
+# Secure Yourself in 30 Days (Season 1)
+
+Reel 1 every day, 12:00, from Mon 7 Dec 2026 (Day 1). In order: each day builds on the one before, so the 30 days
+together are a complete personal security checklist for an ordinary person in the UK. One action, under 5 minutes,
+one free official tool (or a built-in setting). Every claim and step must be checked against the tool's own help page
+or NCSC / Get Safe Online on the day; settings menus change, so describe the path from the current help page.
+
+Mark a day posted by filling in its date. Never skip or repeat a day. Keyword for comment-to-DM: **DAY**.
+
+| day | title (the hook idea) | action | tool / where | posted |
+|---|---|---|---|---|
+| 1 | Your email is the master key | Turn on 2-step verification on your main email | Google Security Checkup / Microsoft account security | |
+| 2 | Has your email already leaked? | Check your email for breaches | Have I Been Pwned | |
+| 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | |
+| 4 | Are your saved passwords leaked or reused? | Run a password check and fix the red ones | Google Password Checkup / iPhone Passwords app | |
+| 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | |
+| 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | |
+| 7 | Stop WhatsApp takeovers | Turn on WhatsApp two-step verification PIN | WhatsApp settings | |
+| 8 | That parcel text is fake | Spot scam texts and forward them | 7726 (free) | |
+| 9 | Spot a phishing email in 5 seconds | Check sender, link, urgency; report it | report@phishing.gov.uk | |
+| 10 | Not sure about a link? Check it first | Scan a suspicious link safely | VirusTotal / urlscan.io | |
+| 11 | Who is on your Wi-Fi? | Scan your home network for unknown devices | Fing | |
+| 12 | Your router still has the default password | Change router admin + Wi-Fi password | router settings, NCSC guidance | |
+| 13 | Lose your phone, keep your photos | Turn on automatic backup | iCloud / Google One built-in | |
+| 14 | Remove your number and address from Google | Request removal of personal info | Google "Results about you" | |
+| 15 | Who can see your Instagram and Facebook? | Run the privacy checkup | Meta Privacy Center / Privacy Checkup | |
+| 16 | Your photos show where you live | Check and strip location data | Jimpl / phone camera location setting | |
+| 17 | Find (or wipe) a lost phone | Turn on Find My / Find My Device | built-in | |
+| 18 | Block dangerous websites for the whole house | Switch to a safe DNS | Quad9 | |
+| 19 | The bank will never ask you this | Know the "bank never asks" rules; save 159 | Stop Scams UK 159 | |
+| 20 | AI can clone your voice | Set a family safe word | (no tool; NCSC / Which? advice) | |
+| 21 | Apps that spy on you | Review app permissions (location, mic, contacts) | phone settings | |
+| 22 | Never give your real email again | Use email aliases for sign-ups | Firefox Relay | |
+| 23 | How much does your browser leak? | Test your browser's tracking protection | EFF Cover Your Tracks | |
+| 24 | Stop SIM-swap fraud | Add a password / PIN to your mobile account | your mobile network | |
+| 25 | Old accounts are open doors | Delete accounts you don't use | JustDeleteMe | |
+| 26 | Private chats should be private | Use end-to-end encrypted messaging | Signal | |
+| 27 | What did you just agree to? | Check an app's terms in plain English | ToS;DR | |
+| 28 | A stolen laptop shouldn't mean stolen files | Turn on disk encryption | BitLocker / FileVault | |
+| 29 | Is this shop real? | Check a website before you buy | Get Safe Online "Check a website" | |
+| 30 | You did it: your security plan | Recap the 30 days + make a personal plan | NCSC Cyber Aware action plan | |

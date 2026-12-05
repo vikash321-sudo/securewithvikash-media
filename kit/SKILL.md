@@ -1,6 +1,6 @@
 ---
 name: securewithvikash-daily
-description: Make and queue the daily SecureWithVikash content pack (2 fox-mascot poster reels + 1 verified scam/cyber news carousel) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
+description: Make and queue the daily SecureWithVikash content pack (2 bright Deep Dive 3D reels: the Secure Yourself 30-day series + a scam alert, and 1 verified news carousel) as Buffer drafts for Instagram, Facebook and TikTok. Use for the daily scheduled run, or when Vikash says "make today's content", "make today's news" or "make a reel for SecureWithVikash".
 ---
 
 # SecureWithVikash daily content pack
@@ -11,7 +11,7 @@ people, not experts). Every day this skill produces:
 | item | how many | format | goes to |
 |---|---|---|---|
 | News carousel | 1 | 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | Instagram carousel, Facebook multi-photo, TikTok photo post |
-| Reels | 2 | 1080x1920 MP4, **Fox poster style** (fox_reel.py), 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
+| Reels | 2 | 1080x1920 MP4, bright Deep Dive 3D (people acting the story), 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 **Strategy (agreed with Vikash, 5 Dec 2026; test runs for at least 30 days, do NOT change the visual style):**
 niche = **stopping everyday scams in the UK** (Royal Mail / HMRC / bank / WhatsApp "Hi Mum" / parcel / fake shop /
@@ -25,9 +25,11 @@ Everything lands in **Buffer as drafts**. Vikash reviews them in the Buffer app 
 **Never publish or schedule live yourself**: always `saveToDraft: true`, never `mode: shareNow`. Publishing under his
 name needs his tap on the day, and a scheduled run cannot give that.
 
-`SKILL` = this folder. The reel engine is **`SKILL/scripts/fox_reel.py` + `SKILL/scripts/poster.py`** (the Fox
-poster style, since 6 Dec 2026). The Deep Dive 3D reels are RETIRED (Vikash: "3D is not engaging"); don't build 3D
-reels or 3D avatars. Only the bright-3D news-still fallback in section 1 may still use the Deep Dive kit.
+`SKILL` = this folder. The reel engine is the **faceless-shorts** skill, **bright Deep Dive 3D style** (Vikash's
+choice, confirmed again 5 Dec 2026 after trying a mascot poster style; the soft-bright lighting he approved that
+morning). Read its SKILL.md and `styles/deep-dive/STYLE.md` before making a reel. **The look is LOCKED for 30 days
+from 7 Dec 2026**: improve hooks, scripts, pacing and the mute test, not the style. The fox poster engine
+(`scripts/poster.py`, `fox_reel.py`, `assets/fox/`) is parked: don't use it unless Vikash asks.
 
 ## 0. Setup (every run starts from a clean machine)
 1. `bash <faceless-shorts>/scripts/setup.sh`. Whisper's model download is blocked on the cloud machine, so it
@@ -100,19 +102,22 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
 
 ## 2. Reels (2, for tomorrow)
 **The two daily reels have different jobs (Vikash, 5 Dec; modelled on @contentlab.cc and @yash.starky):**
-- **Reel 1 (12:00) = TOOL DROP #N** (series number from log/posted.json). One free, official tool from
-  `SKILL/tools-backlog.md` (or a new find from the trend research that meets its rules). Shape: hook that makes it
-  personal ("Type your email here. If it goes red, your password is already out there.") → SHOW the tool working on
-  screen (a `card` poster drawn like the real page, then the result going red/green)
-  → why it matters for YOU → the CTA. The tool's name and link are NOT shown on screen and NOT in the caption: the
-  viewer has to comment to get it. Top pill: `TOOL DROP #N`. Also add the tool to the top of `toolkit/README.md`
-  (date, linked name, one line) and mark it used in the backlog.
-- **Reel 2 (20:00) = STORY / EXPLAINER** (the scam or hack of the day, as before).
+- **Reel 1 (12:00) = SECURE YOURSELF IN 30 DAYS, Day N/30** (Vikash's series, from Mon 7 Dec 2026 = Day 1).
+  Take the next unposted day from `SKILL/series-secure-yourself.md` (in order; never skip, never repeat; mark it
+  posted there). Each day = ONE action the viewer can do today in under 5 minutes + the free official tool for it.
+  Shape: hook (why this matters to YOU, true and specific) → SHOW the danger in 3D (people acting it) → SHOW the
+  fix being done on a phone/laptop screen, step by step → "That's Day N. Tomorrow: <next day's title>" → CTA.
+  Top pill every shot: `DAY N/30 · SECURE YOURSELF`. The tool's name may be said and shown (the series is a public
+  checklist), but the link goes by comment-to-DM / bio, never in the caption. Add the day's tool to the top of
+  `toolkit/README.md` (date, linked name, one line). Caption line 1: "Day N/30 of securing yourself: <title>".
+  When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
+- **Reel 2 (20:00) = SCAM ALERT / STORY** (the scam or hack of the day, picked by the morning trend research;
+  top pill `SCAM ALERT`).
 - **CTA for both:** if `kit/config.json` has `"dm_keyword_live": true`: "Follow me, then comment **TOOL** and I'll DM
-  you the link" (Tool Drop) / the story's keyword. Otherwise: "Free link in my bio — follow for a new tool every day".
-- **Visual identity (fixed):** the hacker fox in a bottom corner of every poster, a yellow DAY pill + series label
-  ("Tool Drop #N" / "Scam Alert #N") at the top, a huge headline with red danger words and yellow key words, one
-  clear visual in the middle. Don't redesign it; improve the writing.
+  you the link" (series: keyword **DAY**, which sends the tool link + the 30-day checklist) / the story's keyword.
+  Otherwise: "Free link in my bio — follow and do Day <N+1> with me tomorrow".
+- **Visual identity (fixed):** bright 3D people acting the story, a series pill at the top (`DAY N/30 · SECURE
+  YOURSELF` or `SCAM ALERT`), numbers as pills, captions at y 1450 with 1-2 highlighted words.
 
 **Retention formula (read before writing; this is what decides reach).** Instagram ranks Reels mainly on watch time,
 then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Shorts judge the first 2-3 seconds.
@@ -163,39 +168,39 @@ voice from the faceless-shorts skill with a British male voice (`bm_george`, els
 `SKILL/scripts/voice.py <proj>`, then time it with vo_lines.py as usual. If Kokoro cannot be installed either, skip the
 reel. Either way, say clearly in the summary which voice each reel used.
 **Show, don't just tell (Vikash's rule, 5 Dec): the visuals must explain the story on their own.** Mute test:
-with the sound off, a viewer should still understand the reel from the posters alone. Each poster's headline is the
-line being said (shortened), and its visual shows exactly that thing: the scam text itself on a phone, the fake page
-as a card, the number as a big stat, the fix as numbered steps.
-
-**Fox poster style (the reel look since 6 Dec 2026; don't change it during the 30-day test).**
-Write `<proj>/script.json`:
-```json
-{"day": 7, "series": "Scam Alert #04", "music": "cyber",
- "lines": [{"text": "If you get this text, don't click it.", "scene": {"headline": "Got *this* text? | _Don't click_", "visual": {"type": "phone", "from": "Royal Mail", "text": "Your parcel is on hold. Pay £1.45:", "link": "royal-mai1.co/pay", "stamp": "SCAM"}, "fox": "shock"}},
-           {"text": "It's not Royal Mail.", "scene": {...}}, ...]}
-```
-- Full worked example (the Have I Been Pwned test reel, 13 posters): `SKILL/references/example-fox-reel-script.json`.
-- `day` = days since the series started (log/posted.json); `series` = "Tool Drop #N" for reel 1, "Scam Alert #N" for reel 2.
-- **A new poster ("scene") every 1-2 lines, never longer than ~3.5 s** (fox_reel.py prints a WARNING if one is): 9-13
-  posters in a 35 s reel. A line without "scene" keeps the previous poster.
-- Headline: 2-6 words per line, `|` for a line break, `*red*` = danger words, `_yellow_` = key words. Banner (red
-  ribbon) and sub (small white line) are optional, one per poster at most.
-- Visual types (see `poster.py`): `icons` (2-3 emoji tiles with labels; tile colour [255,46,63] = red), `phone`
-  (an SMS/WhatsApp with optional link and SCAM stamp; make it look like the real UK scam), `card` (a website/tool UI:
-  title, field, result, ok true=green/false=red), `stat` (a big number + label, from the source), `steps` (2-3 short
-  fix steps), `comment` (an Instagram comment + our reply: the CTA poster), `photo` (a licensed photo, credit).
-  Never draw a real bank's or company's logo; names in plain text are fine.
-- Fox poses (`SKILL/assets/fox/`): `shock` (hook / bad news), `think`, `point_up` (pointing at the visual above),
-  `point_side`, `phone`, `laptop` (tool demos), `facepalm` (victim mistakes), `thumbs` (the fix), `cross` (calm
-  expert), `point_you` (CTA: "you"/"follow"). `fox_side: "left"` flips him to the other corner; vary the pose every
-  poster and don't repeat the same one twice in a row. The first poster's fox is the most expressive one.
-- Last poster: `fox: "point_you"` or `"thumbs"`, headline asking to follow, banner = the comment prompt.
-**Render:** put the voice at `<proj>/data/narration.wav`, then `python3 SKILL/scripts/fox_reel.py <proj>` (~1-2 min:
-times the lines with vo_lines.py, builds the posters, adds whooshes/pops and the cyber music, writes
-`renders/final.mp4` + `renders/cover.jpg`). If the line table looks wrong (a line starting before its words),
-fix with `--retime` after editing, but never generate the voice twice. QA: grab 9 frames
-(`ffmpeg -ss <t> -i renders/final.mp4 -frames:v 1`) into a contact sheet and look at it: nothing overlaps the fox's
-face, every headline is readable, spelling is right, numbers match the sources.
+with the sound off, a viewer should still understand what happened from the pictures alone. Every line of the script
+gets a picture of exactly that action or fact (the stick is picked up, the file opens, the screen turns red, the keys
+type by themselves, the stick is handed in), every number appears on screen as a pill or counter, every "how it
+works" step is shown (x-ray into the device, data moving, a fake page next to the real one). Never a generic shot
+under a specific line, never a shot that only "sets the mood". When planning, write the shot list as "line → what we
+SEE happen" and reject any line whose picture doesn't show its meaning.
+**Look (Vikash's rule, 5 Dec):** the lighting follows the story. Default: bright, pleasant, real-looking daylight or
+warm indoor light. When the story needs it (a break-in at night, a scammer's room, a power cut, a tense moment), a
+scene can go darker or moody, as long as everything stays clearly visible and it suits that moment; never dark just
+for "cyber" style. Show **people acting the story** (the student finds the stick, picks it up, plugs it into a laptop, hands
+it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
+invisible part (malware, data leaving, a fake login) is shown as the Deep Dive "x-ray": the device turns into cyan
+glass with a red glowing threat inside, then back to the real world. Red = danger, green = safe. Camera always moves;
+new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe). Lighting (Vikash, 5 Dec): bright and clearly
+visible but NOT washed out ("like a flashlight"): use the example's looks as they are (outdoor `exposure: 0.9`,
+bloom 0.1; indoor `exposure: 0.92`, bloom 0.15), and keep the sky blue and the ground textured, never white haze.
+**Build:** `bash <faceless-shorts>/scripts/new_video.sh deep-dive <name>`, then copy `SKILL/reel-kit/deep-dive/core/*.js`
+into `src/core/` (`cyber.js`: `campus(E)` sunny quad with paths, brick buildings, trees, benches, lamp posts and
+scattered sticks; `studyRoom(E)` bright room with a desk, window, shelves and a live `laptop()` (canvas screen via
+`.draw(fn)`, keys via `.press(set)`, `.portPos()`); `usbStick()`, `backpack()`, `xrayUsb(xmat)`; `captions.js` = y 1450).
+Use `SKILL/reel-kit/deep-dive/example/shots-usb-campus.js` as the model: it wraps `add()` so `out()/inside()` call
+`blit()` after every render (without blit the frame is black), seats a `Human` at a desk, holds props in a hand
+(`hero.arm.R.el.add(stick)` at `[0, -0.37, 0.05]`), walks people (`walkPose`), draws laptop screens (explorer, photos,
+red "compromised", self-typing terminal) and puts the stick on screen above the caption zone. New topics need new
+sets: build them in `cyber.js` the same way (sdf clay props, canvas textures, `lightRig` with a warm sun) and keep
+them; commit new sets back to `SKILL/reel-kit/deep-dive/core/` so the library grows. Last shot: wide, the hero walks
+away, pill `@SecureWithVikash`.
+**Render:** `node tools/capture.mjs check` → `cues` → `py tools/mix.py .` → QA sheet (`sheet review/all.jpg 1 8` with
+`SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'`) and fix everything the faceless-shorts QA list catches → final video with the **high-quality renderer** (`SKILL/reel-kit/tools/render_hq.sh`: res 0.85, anti-aliasing,
+2048 shadows, the SecureWithVikash colour grade). `bash render_hq.sh <proj> count` gives the number of 12 s segments;
+render them **two at a time in parallel** in one foreground command with a 600000 ms timeout
+(`bash render_hq.sh <proj> seg 0 & bash render_hq.sh <proj> seg 1 & wait`, ~6 min per pair), then
+`bash render_hq.sh <proj> final renders/final.mp4`. About 20 min per reel. Look at a final contact sheet of the MP4 before using it.
 
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
@@ -211,7 +216,7 @@ the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime
 
 | slot (UK) | item |
 |---|---|
-| 12:00 | reel 1 (tomorrow): Tool Drop |
+| 12:00 | reel 1 (tomorrow): Secure Yourself, Day N/30 |
 | 18:00 | news carousel (today) |
 | 20:00 | reel 2 (tomorrow): Scam Alert / story |
 
@@ -229,7 +234,7 @@ Per channel:
 - **TikTok reels:** video asset, `metadata.tiktok: {title: <hook, under 90 chars>, isAiGenerated: true}`;
   caption = hook line + comment/send prompt + 5-8 hashtags incl. #techtok #learnontiktok. If no TikTok channel is
   connected yet, put the TikTok caption in the manual-posting sheet instead.
-- **AI label, always:** every reel uses an AI voice (ElevenLabs) and an AI-generated mascot, and Meta requires a label
+- **AI label, always:** every reel uses an AI voice (ElevenLabs) and generated 3D visuals, and Meta requires a label
   for realistic AI audio. Instagram reels: `metadata.instagram.isAiGenerated: true`. TikTok: `isAiGenerated: true`.
   Facebook (Buffer has no AI switch for it): end the caption with the line `🤖 AI voice and AI-generated visuals.`
   and tell Vikash in the summary to tick "AI info" if Facebook asks. YouTube (manual): the sheet reminds him to set
