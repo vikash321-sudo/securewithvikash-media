@@ -1,8 +1,7 @@
 {
- "dm_keyword_live": false,
+ "dm_keyword_live": true,
  "dm_keywords": {
-  "DAY": "https://github.com/vikash321-sudo/securewithvikash-media/blob/main/toolkit/secure-yourself-30-days.md",
-  "HACKED": "https://github.com/vikash321-sudo/securewithvikash-media/blob/main/toolkit/Am-I-Hacked-10-minute-check.pdf",
-  "TOOL": "https://github.com/vikash321-sudo/securewithvikash-media/tree/main/toolkit"
- }
+  "PWNED": "https://haveibeenpwned.com (Have I Been Pwned reel)"
+ },
+ "dm_tool": "LinktoDM (free plan): each reel = a new 'Comments on a post' automation, Any post or reel, the reel's keyword, One DM per user, manual public replies, Opener message step, then Text with button. Ask to Follow is Pro (not used)."
 }

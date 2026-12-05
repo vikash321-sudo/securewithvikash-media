@@ -5,11 +5,10 @@ together are a complete personal security checklist for an ordinary person in th
 one free official tool (or a built-in setting). Every claim and step must be checked against the tool's own help page
 or NCSC / Get Safe Online on the day; settings menus change, so describe the path from the current help page.
 
-Not every day needs a tool: a day can be a short guide, a to-do or a setting (Vikash, 5 Dec). The viewer-facing
-version with all 30 days is `toolkit/secure-yourself-30-days.md` + the PDF (sent by the DAY keyword); keep it in step
-if a day changes.
+Not every day needs a tool: a day can be a short guide, a to-do or a setting (Vikash, 5 Dec). The full 30-day list in
+`toolkit/secure-yourself-30-days.md` stays on GitHub only; it is NOT sent by DM.
 
-Mark a day posted by filling in its date. Never skip or repeat a day. Keyword for comment-to-DM: **DAY**.
+Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to-DM: each day gets its OWN keyword and sends only that day's tool or guide (see kit/SKILL.md).
 
 | day | title (the hook idea) | action | tool / where | posted |
 |---|---|---|---|---|

@@ -115,15 +115,23 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   checklist), but the link goes by comment-to-DM / bio, never in the caption. Add the day's tool to the top of
   `toolkit/README.md` (date, linked name, one line). Caption line 1: "Day N/30 of securing yourself: <title>".
   Not every day is a tool (Vikash, 5 Dec): a day can be a short guide, a to-do or a setting; show it being done.
-  The DM for keyword DAY always sends the full 30-day guide + printable PDF (`toolkit/secure-yourself-30-days.md`,
-  `toolkit/Secure-Yourself-in-30-Days.pdf`), so viewers can catch up on missed days.
+  Each video's DM sends ONLY that video's thing (the day's tool link, or a one-page guide made for that day), never
+  the whole 30-day plan.
   When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
 - **Reel 2 (20:00) = SCAM ALERT / STORY** (the scam or hack of the day, picked by the morning trend research;
   top pill `SCAM ALERT`).
-- **CTA for both:** if `kit/config.json` has `"dm_keyword_live": true`: "Follow me, then comment **TOOL** and I'll DM
-  you the link" (series: keyword **DAY** → the 30-day guide + PDF; Scam Alert: keyword **HACKED** → the free
-  10-minute check PDF).
-  Otherwise: "Free link in my bio — follow and do Day <N+1> with me tomorrow".
+- **CTA + comment-to-DM, one per video (Vikash, 5 Dec; LinktoDM is live on Instagram):** every reel has its OWN
+  keyword: one short, memorable word tied to that video (e.g. PWNED, BACKUP, SAFEWORD, PARCEL), said in the voice-over
+  ("Comment PWNED and I'll send you the link") and shown big on screen in the last shot. Never reuse a keyword from
+  the last 60 days (check `log/posted.json` field `dm_keyword` and `kit/dm-keywords.md`). The DM sends ONLY that
+  video's deliverable: the official tool link, or, when the video is a guide / to-do, a one-page guide made the same
+  morning (`toolkit/guides/<date>-<slug>.md` + PDF via google-chrome --print-to-pdf, same style as
+  `toolkit/am-i-hacked.html`). Write the setup into `media/<reel date>/dm-setup.md` (one block per reel: keyword(s),
+  3 public replies, DM text under 600 characters ending "Follow @securewithvikash…", button label under 20
+  characters, button link) and append the keyword to `kit/dm-keywords.md`. You can't log in to LinktoDM from the
+  scheduled run: in the morning message, tell Vikash the keywords and the dm-setup link, and that they must be live
+  in LinktoDM before the reel's slot (he sets them up, or asks Claude in chat to do it on his laptop).
+  If `kit/config.json` has `"dm_keyword_live": false`, say "Free link in my bio" instead and skip dm-setup.md.
 - **Visual identity (fixed):** bright 3D people acting the story, a series pill at the top (`DAY N/30 · SECURE
   YOURSELF` or `SCAM ALERT`), numbers as pills, captions at y 1450 with 1-2 highlighted words.
 
