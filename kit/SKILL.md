@@ -118,8 +118,10 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   Each video's DM sends ONLY that video's thing (the day's tool link, or a one-page guide made for that day), never
   the whole 30-day plan.
   When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
-- **Reel 2 (20:00) = SCAM ALERT / STORY** (the scam or hack of the day, picked by the morning trend research;
-  top pill `SCAM ALERT`).
+- **Reel 2 (20:00) = FREE CHOICE (Vikash, 5 Dec: "can be anything, up to you")**: the strongest topic of the
+  morning's trend research. Default is a SCAM ALERT that helps people protect themselves (top pill `SCAM ALERT`); it
+  can also be a viral cyber story, a myth vs fact, a "what would you do" or an awareness OSINT tool (safe, legal,
+  official only; never people-search or face-search). Pick whatever is most likely to be sent to a friend.
 - **CTA + comment-to-DM, one per video (Vikash, 5 Dec; LinktoDM is live on Instagram):** every reel has its OWN
   keyword: one short, memorable word tied to that video (e.g. PWNED, BACKUP, SAFEWORD, PARCEL), said in the voice-over
   ("Comment PWNED and I'll send you the link") and shown big on screen in the last shot. Never reuse a keyword from
