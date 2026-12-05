@@ -85,5 +85,67 @@
       "Action Fraud press release, 27 Mar 2023 (WhatsApp account takeover scam)",
       "Action Fraud, actionfraud.police.uk/whatsappscam"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "news",
+    "id": "01-woolworths-data-breach",
+    "topic": "Woolworths (Australia) customer/loyalty database breach",
+    "headline": "Woolworths says hackers accessed database of ~14M customer records; cards/passwords not affected",
+    "sources": [
+      "Cyber Security News 4 Dec 2026, citing Reuters/ASX disclosure"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "news",
+    "id": "02-microsoft-365-code-phishing",
+    "topic": "Microsoft 365 device-code phishing (Huntress)",
+    "headline": "Scammers got into 326 M365 accounts at 305 orgs in November via device-code phishing",
+    "sources": [
+      "The Register 4 Dec 2026 (Huntress research)"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "news",
+    "id": "03-seva-laundering-takedown",
+    "topic": "SEVA money laundering service takedown (Conti, Trickbot clients)",
+    "headline": "Police shut down SEVA laundering service, 4 arrests",
+    "sources": [
+      "The Register 4 Dec 2026 / BKA"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "news",
+    "id": "04-jagex-runescape-breach",
+    "topic": "Jagex/RuneScape breach: emails, hashed passwords, authenticator data",
+    "headline": "Jagex says hackers may have accessed RuneScape players' emails, hashed passwords and authenticator data",
+    "sources": [
+      "BleepingComputer 30 Nov 2026",
+      "Help Net Security 30 Nov 2026"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "reel",
+    "id": "reel-fake-christmas-shop",
+    "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
+    "headline": "Is that Christmas bargain shop real?",
+    "sources": [
+      "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
+      "Which? Dec 2023 (80-90% off bait)"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "reel",
+    "id": "reel-gift-card-scam",
+    "topic": "gift card payment scams: fake tax office/bank callers, hacked friend accounts, code on the back",
+    "headline": "Why scammers want gift cards",
+    "sources": [
+      "Which?, Be aware of gift card scams this Christmas, 19 Dec 2023"
+    ]
   }
 ]
