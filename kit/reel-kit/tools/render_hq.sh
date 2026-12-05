@@ -8,7 +8,7 @@ P=$1; MODE=$2; cd "$P"
 SEG=12
 DUR=$(python3 -c "import json;print(json.load(open('data/cues.json'))['duration'])")
 N=$(python3 -c "import math;print(math.ceil($DUR/$SEG))")
-GRADE="curves=all='0/0 0.06/0.04 0.35/0.40 0.75/0.84 1/1',eq=saturation=1.2,colorbalance=rs=-0.05:bs=0.07:rm=0.02:bm=-0.01,unsharp=5:5:0.5,vignette=PI/6"
+GRADE="curves=all='0/0 0.06/0.05 0.35/0.43 0.75/0.87 1/1',eq=saturation=1.15:brightness=0.02,colorbalance=rs=-0.03:bs=0.04,unsharp=5:5:0.5,vignette=PI/8"
 case $MODE in
   count) echo $N ;;
   seg) i=$3; a=$(python3 -c "print($i*$SEG)"); b=$(python3 -c "print(min(($i+1)*$SEG,$DUR))")

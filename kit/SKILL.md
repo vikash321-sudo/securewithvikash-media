@@ -134,7 +134,8 @@ night scenes. Show **people acting the story** (the student finds the stick, pic
 it in), in real places: campus, office, kitchen, high street, café, bus stop, car park by day, living room. The
 invisible part (malware, data leaving, a fake login) is shown as the Deep Dive "x-ray": the device turns into cyan
 glass with a red glowing threat inside, then back to the real world. Red = danger, green = safe. Camera always moves;
-new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe).
+new shot every 1.5-3 s; numbers as pills at y 330; captions at y 1450 (4:5-safe). Keep it bright: pass `exposure: 1.12` in every
+render look (`OUT`/`IN` in the example) so the final grade never makes scenes look grey.
 **Build:** `bash <faceless-shorts>/scripts/new_video.sh deep-dive <name>`, then copy `SKILL/reel-kit/deep-dive/core/*.js`
 into `src/core/` (`cyber.js`: `campus(E)` sunny quad with paths, brick buildings, trees, benches, lamp posts and
 scattered sticks; `studyRoom(E)` bright room with a desk, window, shelves and a live `laptop()` (canvas screen via
