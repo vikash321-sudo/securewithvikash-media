@@ -90,6 +90,21 @@ Upload all slides; in Buffer put them in order as several image assets on the SA
 brand mark, sticker, credit), the image matches the story, the sticker number matches the headline.
 
 ## 2. Reels (2, for tomorrow)
+**The two daily reels have different jobs (Vikash, 5 Dec; modelled on @contentlab.cc and @yash.starky):**
+- **Reel 1 (12:00) = TOOL DROP #N** (series number from log/posted.json). One free, official tool from
+  `SKILL/tools-backlog.md` (or a new find from the trend research that meets its rules). Shape: hook that makes it
+  personal ("Type your email here. If it goes red, your password is already out there.") → SHOW the tool working on
+  screen (a laptop/phone in our 3D world with the real-looking page drawn on its screen, or a clean glowing UI card)
+  → why it matters for YOU → the CTA. The tool's name and link are NOT shown on screen and NOT in the caption: the
+  viewer has to comment to get it. Top pill: `TOOL DROP #N`. Also add the tool to the top of `toolkit/README.md`
+  (date, linked name, one line) and mark it used in the backlog.
+- **Reel 2 (20:00) = STORY / EXPLAINER** (the scam or hack of the day, as before).
+- **CTA for both:** if `kit/config.json` has `"dm_keyword_live": true`: "Follow me, then comment **TOOL** and I'll DM
+  you the link" (Tool Drop) / the story's keyword. Otherwise: "Free link in my bio — follow for a new tool every day".
+- **Visual identity to build up over time** (what the two reference accounts do): the same presenter character at
+  the bottom of every reel, one glowing UI graphic as the hero image, a numbered series label at the top, captions
+  with 1-2 highlighted words. Improve one thing per day; note what changed in the summary.
+
 **Retention formula (read before writing; this is what decides reach).** Instagram ranks Reels mainly on watch time,
 then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Shorts judge the first 2-3 seconds.
 - **Hook (0-2 s):** one line, said over a moving shot, no intro, no "today I'll show you". Speak to "you", promise
