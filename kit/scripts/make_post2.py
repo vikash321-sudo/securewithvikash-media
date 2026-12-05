@@ -58,6 +58,7 @@ def make(p, out):
     for y in range(IMG_H - 220, IMG_H): fd.line([(0, y), (W, y)], fill=int(255 * ((y - (IMG_H - 220)) / 220) ** 1.6))
     im.paste(Image.new('RGB', (W, IMG_H), 'white'), (0, 0), fade)
     d = ImageDraw.Draw(im)
+    if p.get('credit'): d.text((24, IMG_H - 236), p['credit'], font=F('Regular', 19), fill=(240, 240, 240), anchor='ls', stroke_width=2, stroke_fill=(0, 0, 0))
     chip(d, 40, 40, p.get('tag', 'CYBER NEWS'), RED)
     if p.get('place'): chip(d, W - 40, 40, p['place'], (255, 255, 255), INK, right=True)
     if p.get('stat'):                                                   # big number sticker
