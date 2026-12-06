@@ -155,6 +155,24 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
   `kit/config.json` has `"dm_keyword_live": true`, the comment prompt is the keyword: *"Comment HACKED and I'll send
   you the free 10-minute check"* (keywords and links are in `toolkit/README.md`); otherwise use an easy YES/NO or
   one-word question. Cut the last frame so it loops cleanly into the first.
+- **Suspense, not a list (Vikash, 6 Dec: "it sounds like someone just reading a script, no suspense and no gap").**
+  Write every reel as a tiny STORY, not facts in a row:
+  1. **Open loop in the first 5 s:** promise a payoff and hold it back ("…and one tiny detail gives it away. I'll
+     show you at the end."). Pay it off just before the CTA, never earlier.
+  2. **A person and a moment:** "Sarah's phone buzzes at 11pm…" beats "Scammers send texts". Second person ("you")
+     for the hook, a named character for the story.
+  3. **Escalation with a turn:** normal → something feels off → the twist ("But it wasn't her bank.").
+  4. **Gaps:** 2-3 real silences per reel. Put `[pause]` (or `[long pause]` once) in the ElevenLabs text right before
+     each reveal, AND a `{"type": "drop", "dur": 0.8}` cue in data/cues.json at that moment, so the music cuts out and
+     comes back with a hit on the reveal. Hold the visual still (or push in slowly) during the gap.
+  5. **Vary the voice (eleven_v4 audio tags, a tag holds until the next one):** `[curious]` or `[cautiously]` for the
+     set-up, `[whispers]` or `[softly]` for the secret/twist line, `[dramatically]` for the reveal, `[warmly]` for
+     the fix and CTA. 3-5 tags per reel, not on every line. Short sentences. Fragments are fine. "Then… nothing."
+  6. **Pace changes:** fast, punchy hook and escalation; SLOW on the reveal (ellipses, short words); brisk fix.
+  Read the script out loud in your head before generating: if any 3 lines in a row sound the same, rewrite one.
+  Example: "[curious] Your phone buzzes. A parcel, held at the depot. [cautiously] You tap the link… it looks
+  exactly like Royal Mail. [pause] [whispers] But look at the address bar. [dramatically] royal-mail-redelivery-
+  dot-info. [warmly] Real Royal Mail never texts you a payment link."
 - **Length:** 28-40 s. (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
   switch one reel a day to 61-70 s once we are close to 10k AND the ElevenLabs plan has room. Not yet.)
 - **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice, adds a hit on frame 1 and a

@@ -9,6 +9,8 @@ track, any format ffmpeg reads). The music ducks under the voice.
 
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
 Cue types: whoosh slide pop plop gulp boing bubbles sizzle sparkle thud slam tock zip alarm  (+ gain, dur)
+  drop = the music cuts to silence for `dur` s (default 0.8) and comes back with a hit (`hit`: false to skip): put it
+  on the pause right before a reveal.
 """
 import json, subprocess, sys
 from pathlib import Path
@@ -193,11 +195,24 @@ if mus and mus != 'none':
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
+    for c in cj['cues']:                                                          # "drop": music cuts out (suspense gap)
+        if c['type'] != 'drop': continue
+        i0 = int(c['t'] * SR); i1 = min(N, int((c['t'] + c.get('dur', 0.8)) * SR)); f = int(0.04 * SR)
+        menv = np.ones(N); menv[i0:i1] = 0.0
+        if i0 - f > 0: menv[i0 - f:i0] = np.linspace(1, 0, f)
+        if i1 + f < N: menv[i1:i1 + f] = np.linspace(0, 1, f)
+        m *= menv[:, None]
     mix += m
 # effects
 if mus == 'cyber':                                                           # hook hit on frame 1
     hit = slam(); hit = lp(hit, 5000) / (np.abs(hit).max() + 1e-9) * db(-14); mix[:len(hit)] += np.stack([hit, hit], 1)[:N]
 for c in cj['cues']:
+    if c['type'] == 'drop':                                                       # the music comes back with a hit
+        if c.get('hit', True):
+            hit = slam(); hit = lp(hit, 5000) / (np.abs(hit).max() + 1e-9) * db(-15)
+            i = int((c['t'] + c.get('dur', 0.8)) * SR); n = min(len(hit), N - i)
+            if n > 0: mix[i:i + n] += np.stack([hit[:n], hit[:n]], 1)
+        continue
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
     x = fn(**({'d': c['dur']} if c.get('dur') else {}))
