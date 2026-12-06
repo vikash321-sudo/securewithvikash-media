@@ -139,3 +139,42 @@ export function xrayUsb(xmat) {
   const red = new THREE.PointLight('#FF3344', 2.5, 1.2, 2); red.position.copy(virus.position); g.add(red);
   return { group: g, virus, red };
 }
+
+// ═════════ HOUSE FRONT (sunny street: brick terrace, front door, path, pavement) ═════════
+export function houseFront(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.3;
+  scene.background = skyTex(); scene.fog = new THREE.Fog('#BFD8EE', 30, 80);
+  const ground = sh(new THREE.Mesh(new THREE.PlaneGeometry(80, 80), std('#ffffff', 0.95, { map: grassTex() }))); ground.rotation.x = -Math.PI / 2; scene.add(ground);
+  const pv = std('#ffffff', 0.8, { map: pavingTex() }); pv.map.repeat.set(1, 4);
+  const path = sh(new THREE.Mesh(new THREE.PlaneGeometry(1.4, 6), pv)); path.rotation.x = -Math.PI / 2; path.position.set(0, 0.005, 2.0); scene.add(path);
+  const pv2 = std('#ffffff', 0.8, { map: pavingTex() }); pv2.map.repeat.set(16, 1);
+  const walk = sh(new THREE.Mesh(new THREE.PlaneGeometry(60, 2.2), pv2)); walk.rotation.x = -Math.PI / 2; walk.position.set(0, 0.006, 6.0); scene.add(walk);
+  const road = sh(new THREE.Mesh(new THREE.PlaneGeometry(60, 6), std('#5A5F66', 0.9))); road.rotation.x = -Math.PI / 2; road.position.set(0, 0.004, 10.1); scene.add(road);
+  scene.add(building(10, 6.6, 6, 0, -3.95, 0, null));
+  scene.add(building(10, 6.6, 6, -10.4, -3.95, 0, null)); scene.add(building(10, 6.6, 6, 10.4, -3.95, 0, null));
+  // door number + step + low hedge
+  const t = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#F4F1EA'; g.fillRect(0, 0, w, h); g.fillStyle = '#1F2A44'; g.font = '900 170px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('12', w / 2, h / 2 + 6); });
+  const num = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshStandardMaterial({ map: t })); num.position.set(1.35, 1.9, -0.88); scene.add(num);
+  scene.add(box(2.4, 0.12, 0.6, std('#D8D2C6', 0.7), 0, 0.06, -0.65));
+  const hedge = std('#4F8F45', 0.8); for (const x of [-3, 3]) scene.add(box(4, 0.7, 0.5, hedge, x, 0.35, 4.6));
+  [[-6, 7.5, 1.0], [7, 7.6, 1.1]].forEach(([x, z, s], i) => scene.add(tree(x, z, s, 40 + i * 9)));
+  const L = lightRig(scene, { key: '#FFF1D6', keyI: 4.4, keyPos: [5, 10, 9], target: [0, 1, 0], rimCol: '#D7E8FF', rimI: 0.9, sky: '#CFE6FF', ground: '#7FA066', hemiI: 1.2, shadowBox: 7 });
+  L.key.shadow.camera.far = 40;
+  return { scene, lights: L, door: V(0, 1.2, -0.9) };
+}
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+/** a smartphone with a live canvas screen (360x740). Pivot at its centre, screen faces +z. draw(fn): fn(g, w, h) */
+export function phone3d() {
+  const g = new THREE.Group();
+  g.add(sh(new THREE.Mesh(mesh((p) => rbox(p, [0, 0, 0], [0.036, 0.074, 0.004], 0.006), [[-0.045, -0.085, -0.01], [0.045, 0.085, 0.01]], 0.002), std('#1E2229', 0.35))));
+  const c = document.createElement('canvas'); c.width = 360; c.height = 740; const sg = c.getContext('2d'); const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.066, 0.136), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); scr.position.z = 0.0042; g.add(scr);
+  return { group: g, draw(fn) { sg.setTransform(1, 0, 0, 1, 0, 0); fn(sg, c.width, c.height); tex.needsUpdate = true; } };
+}
+/** an envelope stuffed with cash (pivot at centre) */
+export function cashEnvelope() {
+  const g = new THREE.Group(); g.add(box(0.22, 0.012, 0.11, std('#F2E6CC', 0.7)));
+  for (let i = 0; i < 3; i++) g.add(box(0.16, 0.012, 0.075, std('#6DAE6A', 0.6), -0.02 + i * 0.012, 0.012 + i * 0.008, 0));
+  return g;
+}

@@ -1,0 +1,72 @@
+{
+ "title": "The fake police call (courier fraud)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.1,
+ "lead": 0.4,
+ "outro": 1.6,
+ "gap": 0.32,
+ "music": "cyber",
+ "sources": [
+  "Northamptonshire Police via Northampton Chronicle (June 2026): cold callers claiming to be police told a woman her bank accounts were compromised due to cloned cards; a 'courier' collected cash and jewellery 'for safekeeping'. 'Officers will never ask you to withdraw cash, reveal your PIN, or hand over valuables to a courier'; warning sign: 'Instructions to keep the situation secret'; report on 101.",
+  "Dyfed-Powys Police via Shropshire Star (5 Mar 2026): callers say 'an arrest has been made and your personal and card details have been found in their possession'; criminals 'do not disconnect the call', so 'use an alternative phone'. Police will never ask you to withdraw cash or send a courier to collect cash or cards. Call 101.",
+  "TechTimes UK (23 Oct 2026): Merseyside Police warned callers appeared to use the force's genuine switchboard number (caller ID spoofing); Hertfordshire advice to wait before calling back."
+ ],
+ "lines": [
+  {
+   "text": "Your phone rings. \"This is the police. Your bank card has been cloned.\"",
+   "caps": "Your phone *rings. | \"This is the *police. | Your bank card | has been *cloned.\""
+  },
+  {
+   "text": "The number on the screen even looks real.",
+   "caps": "The number | on the screen | even looks *real."
+  },
+  {
+   "text": "They say they've arrested someone with your details,",
+   "caps": "They say they've *arrested someone | with your *details,"
+  },
+  {
+   "text": "and they need your help to catch them.",
+   "caps": "and they need | your *help | to catch them."
+  },
+  {
+   "text": "Take your cash out of the bank, keep it secret,",
+   "caps": "Take your *cash out | of the bank, | keep it *secret,"
+  },
+  {
+   "text": "and a courier will collect it, for safekeeping.",
+   "caps": "and a *courier | will collect it, | for *safekeeping."
+  },
+  {
+   "text": "Then the courier knocks, and your money is gone.",
+   "caps": "Then the courier *knocks, | and your money | is *gone."
+  },
+  {
+   "text": "It's called courier fraud.",
+   "caps": "It's called | *courier fraud."
+  },
+  {
+   "text": "Real police will never ask you to withdraw cash, hand over your card, or send a courier.",
+   "caps": "Real police will *never | ask you to *withdraw cash, | hand over your *card, | or send a *courier."
+  },
+  {
+   "text": "So hang up, and call 101 from a different phone,",
+   "caps": "So *hang up, | and call *101 | from a *different phone,"
+  },
+  {
+   "text": "because scammers can keep your line open.",
+   "caps": "because scammers | can keep your line *open."
+  },
+  {
+   "text": "Send this to your mum, your dad, your nan.",
+   "caps": "*Send this | to your *mum, | your *dad, | your *nan."
+  },
+  {
+   "text": "Comment POLICE and I'll send you the warning signs.",
+   "caps": "Comment *POLICE | and I'll send you | the warning *signs."
+  },
+  {
+   "text": "Follow for more.",
+   "caps": "*Follow for more."
+  }
+ ]
+}

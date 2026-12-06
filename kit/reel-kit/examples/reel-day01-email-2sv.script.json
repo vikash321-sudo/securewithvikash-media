@@ -1,0 +1,73 @@
+{
+ "title": "Day 1/30: Your email is the master key",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.1,
+ "lead": 0.4,
+ "outro": 1.6,
+ "gap": 0.32,
+ "music": "cyber",
+ "sources": [
+  "NCSC, Setting up 2-Step Verification (ncsc.gov.uk/guidance/setting-2-step-verification-2sv): use 2SV for your email, 'as criminals with access to your inbox can use it to reset passwords on your other accounts'; 'even if a criminal knows your password, they won't be able to access your accounts'.",
+  "NCSC Top tips for staying secure online (1 Dec 2026): secure your email with the strongest sign-in method; turn on 2SV.",
+  "Google Account Help 'Turn on 2-Step Verification' (support.google.com/accounts/answer/185839): Google Account > Security > 2-Step Verification > Turn on. Google 'Protecting your personal info with 2-Step Verification' (answer/10956730): 'Even if someone gets your password online, they won't also have your phone.'",
+  "Microsoft account: account.microsoft.com > Security > two-step verification (Microsoft Support, 'How to use two-step verification with your Microsoft account')."
+ ],
+ "lines": [
+  {
+   "text": "If a scammer gets into your email, they can get into everything.",
+   "caps": "If a scammer | gets into your *email, | they can get | into *everything."
+  },
+  {
+   "text": "Because every \"forgot password\" link,",
+   "caps": "Because every | *forgot password | link,"
+  },
+  {
+   "text": "for your bank, your shopping, your socials,",
+   "caps": "for your *bank, | your *shopping, | your *socials,"
+  },
+  {
+   "text": "lands in that one inbox.",
+   "caps": "lands in | that *one inbox."
+  },
+  {
+   "text": "And passwords leak all the time.",
+   "caps": "And passwords | *leak | all the time."
+  },
+  {
+   "text": "So, Day one: turn on two-step verification.",
+   "caps": "So, *Day one: | turn on | *two-step verification."
+  },
+  {
+   "text": "On Gmail, open your Google Account, tap Security,",
+   "caps": "On *Gmail, | open your Google Account, | tap *Security,"
+  },
+  {
+   "text": "then 2-Step Verification, and turn it on.",
+   "caps": "then *2-Step Verification, | and turn it *on."
+  },
+  {
+   "text": "On Outlook, it's under Security in your Microsoft account.",
+   "caps": "On *Outlook, | it's under *Security | in your Microsoft account."
+  },
+  {
+   "text": "Now a stolen password isn't enough. They'd need your phone too.",
+   "caps": "Now a stolen password | isn't *enough. | They'd need | your *phone too."
+  },
+  {
+   "text": "Send this to someone who uses one password for everything.",
+   "caps": "*Send this | to someone who uses | *one password | for everything."
+  },
+  {
+   "text": "Comment KEY and I'll send you the step-by-step guide.",
+   "caps": "Comment *KEY | and I'll send you | the step-by-step *guide."
+  },
+  {
+   "text": "Tomorrow, Day two: has your email already leaked?",
+   "caps": "Tomorrow, *Day two: | has your email | already *leaked?"
+  },
+  {
+   "text": "Follow so you don't miss it.",
+   "caps": "*Follow | so you don't miss it."
+  }
+ ]
+}

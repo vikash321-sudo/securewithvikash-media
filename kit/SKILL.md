@@ -181,6 +181,11 @@ in script.json "sources". Numbers written as words.
    line should start where the speaker starts it. If it says there are too few pauses, the voice ran lines together:
    generate once more with a blank line between every line.
 4. In script.json set `"voice": "elevenlabs:Miles"`, music `"cyber"`. Do NOT run voice.py/words.py.
+   Better timing (6 Dec): `creative_get_flow_run_status` returns per-word timestamps; take each line's first-word start and
+   last-word end and run `python3 SKILL/scripts/el_align.py <project> <tempo> '[[s,e],...]'` instead of vo_lines.py. If the take
+   is over 40 s, speed it up slightly with `ffmpeg -af atempo=1.05-1.13` (pass the same tempo). 2D overlays (series pill,
+   phone mock-up, laptop-screen card, comment card, tick/cross rows, stamps) are in `SKILL/reel-kit/deep-dive/core/ui2d.js`;
+   laptop screens are unreadable in 3D close-ups in 9:16, so show them as a 2D screen card over an over-the-shoulder shot.
 Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a month): use the free local Kokoro
 voice from the faceless-shorts skill with a British male voice (`bm_george`, else `bm_lewis`), via
 `SKILL/scripts/voice.py <proj>`, then time it with vo_lines.py as usual. If Kokoro cannot be installed either, skip the

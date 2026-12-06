@@ -1,151 +1,195 @@
 [
-  {
-    "date": "2026-12-04",
-    "kind": "reel",
-    "id": "reel-how-hackers-steal-your-password",
-    "topic": "phishing, password reuse/credential stuffing, weak passwords, 2FA",
-    "sources": [
-      "Microsoft Security Blog 2019 (MFA 99.9%)",
-      "Hive Systems Password Table 2025",
-      "OWASP credential stuffing"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "reel",
-    "id": "reel-email-leaked-check",
-    "topic": "data breaches + Have I Been Pwned check",
-    "sources": [
-      "TechSpot/PCWorld Oct 2025: HIBP 15.3B accounts"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "news",
-    "id": "01-uk-ransomware-payment-ban",
-    "headline": "UK bans public sector and CNI ransomware payments; mandatory reporting for medium/large firms",
-    "sources": [
-      "The Register 3 Dec 2026"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "news",
-    "id": "02-dwp-ai-cyberattack",
-    "headline": "PM says DWP cyberattack was AI-enabled",
-    "sources": [
-      "City AM / BBC, 30 Nov 2026"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "news",
-    "id": "03-foxconn-ransomware",
-    "headline": "Foxconn confirms server hack; WhiteArmor claims 55GB, demands $15M",
-    "sources": [
-      "SecurityWeek 3 Dec 2026"
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "news",
-    "id": "04-android-december-update",
-    "headline": "Android December 2026 update fixes 85 flaws, 1 critical",
-    "sources": [
-      "SecurityWeek 3 Dec 2026"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "reel",
-    "id": "reel-usb-stick-found",
-    "topic": "USB drop attack: don't plug in found USB sticks (malware, keyboard-emulating devices)",
-    "sources": [
-      "Tischer et al., IEEE S&P 2016, 'Users Really Do Plug in USB Drives They Find'"
-    ],
-    "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "reel",
-    "id": "reel-qr-code-parking-scam",
-    "topic": "quishing: fake QR code stickers on car park pay machines",
-    "sources": [
-      "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
-    ],
-    "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
-  },
-  {
-    "date": "2026-12-04",
-    "kind": "reel",
-    "id": "reel-whatsapp-code-scam",
-    "topic": "WhatsApp account takeover: 'I sent you my code by mistake' six-digit code scam; two-step verification",
-    "headline": "Would you send your friend this WhatsApp code?",
-    "sources": [
-      "Action Fraud press release, 27 Mar 2023 (WhatsApp account takeover scam)",
-      "Action Fraud, actionfraud.police.uk/whatsappscam"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "news",
-    "id": "01-woolworths-data-breach",
-    "topic": "Woolworths (Australia) customer/loyalty database breach",
-    "headline": "Woolworths says hackers accessed database of ~14M customer records; cards/passwords not affected",
-    "sources": [
-      "Cyber Security News 4 Dec 2026, citing Reuters/ASX disclosure"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "news",
-    "id": "02-microsoft-365-code-phishing",
-    "topic": "Microsoft 365 device-code phishing (Huntress)",
-    "headline": "Scammers got into 326 M365 accounts at 305 orgs in November via device-code phishing",
-    "sources": [
-      "The Register 4 Dec 2026 (Huntress research)"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "news",
-    "id": "03-seva-laundering-takedown",
-    "topic": "SEVA money laundering service takedown (Conti, Trickbot clients)",
-    "headline": "Police shut down SEVA laundering service, 4 arrests",
-    "sources": [
-      "The Register 4 Dec 2026 / BKA"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "news",
-    "id": "04-jagex-runescape-breach",
-    "topic": "Jagex/RuneScape breach: emails, hashed passwords, authenticator data",
-    "headline": "Jagex says hackers may have accessed RuneScape players' emails, hashed passwords and authenticator data",
-    "sources": [
-      "BleepingComputer 30 Nov 2026",
-      "Help Net Security 30 Nov 2026"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "kind": "reel",
-    "id": "reel-fake-christmas-shop",
-    "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
-    "headline": "Is that Christmas bargain shop real?",
-    "sources": [
-      "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
-      "Which? Dec 2023 (80-90% off bait)"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "kind": "reel",
-    "id": "reel-gift-card-scam",
-    "topic": "gift card payment scams: fake tax office/bank callers, hacked friend accounts, code on the back",
-    "headline": "Why scammers want gift cards",
-    "sources": [
-      "Which?, Be aware of gift card scams this Christmas, 19 Dec 2023"
-    ]
-  }
+ {
+  "date": "2026-12-04",
+  "kind": "reel",
+  "id": "reel-how-hackers-steal-your-password",
+  "topic": "phishing, password reuse/credential stuffing, weak passwords, 2FA",
+  "sources": [
+   "Microsoft Security Blog 2019 (MFA 99.9%)",
+   "Hive Systems Password Table 2025",
+   "OWASP credential stuffing"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "reel",
+  "id": "reel-email-leaked-check",
+  "topic": "data breaches + Have I Been Pwned check",
+  "sources": [
+   "TechSpot/PCWorld Oct 2025: HIBP 15.3B accounts"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "news",
+  "id": "01-uk-ransomware-payment-ban",
+  "headline": "UK bans public sector and CNI ransomware payments; mandatory reporting for medium/large firms",
+  "sources": [
+   "The Register 3 Dec 2026"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "news",
+  "id": "02-dwp-ai-cyberattack",
+  "headline": "PM says DWP cyberattack was AI-enabled",
+  "sources": [
+   "City AM / BBC, 30 Nov 2026"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "news",
+  "id": "03-foxconn-ransomware",
+  "headline": "Foxconn confirms server hack; WhiteArmor claims 55GB, demands $15M",
+  "sources": [
+   "SecurityWeek 3 Dec 2026"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "news",
+  "id": "04-android-december-update",
+  "headline": "Android December 2026 update fixes 85 flaws, 1 critical",
+  "sources": [
+   "SecurityWeek 3 Dec 2026"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "reel",
+  "id": "reel-usb-stick-found",
+  "topic": "USB drop attack: don't plug in found USB sticks (malware, keyboard-emulating devices)",
+  "sources": [
+   "Tischer et al., IEEE S&P 2016, 'Users Really Do Plug in USB Drives They Find'"
+  ],
+  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "reel",
+  "id": "reel-qr-code-parking-scam",
+  "topic": "quishing: fake QR code stickers on car park pay machines",
+  "sources": [
+   "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
+  ],
+  "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "reel",
+  "id": "reel-whatsapp-code-scam",
+  "topic": "WhatsApp account takeover: 'I sent you my code by mistake' six-digit code scam; two-step verification",
+  "headline": "Would you send your friend this WhatsApp code?",
+  "sources": [
+   "Action Fraud press release, 27 Mar 2023 (WhatsApp account takeover scam)",
+   "Action Fraud, actionfraud.police.uk/whatsappscam"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "news",
+  "id": "01-woolworths-data-breach",
+  "topic": "Woolworths (Australia) customer/loyalty database breach",
+  "headline": "Woolworths says hackers accessed database of ~14M customer records; cards/passwords not affected",
+  "sources": [
+   "Cyber Security News 4 Dec 2026, citing Reuters/ASX disclosure"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "news",
+  "id": "02-microsoft-365-code-phishing",
+  "topic": "Microsoft 365 device-code phishing (Huntress)",
+  "headline": "Scammers got into 326 M365 accounts at 305 orgs in November via device-code phishing",
+  "sources": [
+   "The Register 4 Dec 2026 (Huntress research)"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "news",
+  "id": "03-seva-laundering-takedown",
+  "topic": "SEVA money laundering service takedown (Conti, Trickbot clients)",
+  "headline": "Police shut down SEVA laundering service, 4 arrests",
+  "sources": [
+   "The Register 4 Dec 2026 / BKA"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "news",
+  "id": "04-jagex-runescape-breach",
+  "topic": "Jagex/RuneScape breach: emails, hashed passwords, authenticator data",
+  "headline": "Jagex says hackers may have accessed RuneScape players' emails, hashed passwords and authenticator data",
+  "sources": [
+   "BleepingComputer 30 Nov 2026",
+   "Help Net Security 30 Nov 2026"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "reel",
+  "id": "reel-fake-christmas-shop",
+  "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
+  "headline": "Is that Christmas bargain shop real?",
+  "sources": [
+   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
+   "Which? Dec 2023 (80-90% off bait)"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "reel",
+  "id": "reel-gift-card-scam",
+  "topic": "gift card payment scams: fake tax office/bank callers, hacked friend accounts, code on the back",
+  "headline": "Why scammers want gift cards",
+  "sources": [
+   "Which?, Be aware of gift card scams this Christmas, 19 Dec 2023"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "carousel",
+  "slot": "2026-12-06 18:00",
+  "id": "incident-doordash-ai-breach",
+  "topic": "DoorDash breach via automated AI tools (contact data stolen 22 Oct-25 Nov)",
+  "headline": "DoorDash says hackers used automated AI tools to steal customers' names, emails, phone numbers and delivery addresses. No passwords or cards were taken.",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "https://www.yahoo.com/news/us/articles/doordash-ai-aided-cyberattack-exposed-231229434.html"
+  ],
+  "photo": "ajay_suresh, CC BY 2.0, https://www.flickr.com/photos/83136374@N05/51844366942"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "reel",
+  "slot": "2026-12-07 12:00",
+  "id": "reel-day01-email-2sv",
+  "series_day": 1,
+  "topic": "Secure Yourself Day 1: turn on 2-step verification on your main email",
+  "headline": "Your email is the master key",
+  "dm_keyword": "KEY",
+  "voice": "ElevenLabs Miles",
+  "sources": [
+   "https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv",
+   "https://support.google.com/accounts/answer/185839",
+   "https://support.google.com/accounts/answer/10956730"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "reel",
+  "slot": "2026-12-07 20:00",
+  "id": "reel-fake-police-call",
+  "topic": "courier fraud: fake police phone call, cash/card collected by courier; hang up, call 101 from another phone",
+  "headline": "\"This is the police\": it's a scam",
+  "dm_keyword": "POLICE",
+  "voice": "ElevenLabs Miles",
+  "sources": [
+   "https://www.northamptonchron.co.uk/news/crime/warning-after-two-incidents-of-courier-fraud-in-northamptonshire-where-suspects-claimed-to-be-police-and-asked-victims-to-withdraw-thousands-in-cash-8663810",
+   "https://www.shropshirestar.com/news/crime/2026/03/05/increasing-calls-to-police-about-courier-fraud/",
+   "https://www.techtimes.co.uk/uk-police-warn-spoofed-numbers-fake-officer-scams-1809382"
+  ]
+ }
 ]

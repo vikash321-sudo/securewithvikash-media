@@ -5,6 +5,7 @@ Free, safe, official tools from our videos. Newest first. No sign-up needed here
 <!-- NEW TOOLS GO HERE (the daily run adds one line at the top of this list) -->
 | Date | Tool | What it does |
 |---|---|---|
+| 7 Dec 2026 | [Google Account: 2-Step Verification](https://myaccount.google.com/security) · [Microsoft account: Security](https://account.microsoft.com/security) · [our Day 1 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-07-email-2-step.pdf) | Day 1/30: turn on 2-step verification for your email |
 | — | [Am I Hacked? The 10-Minute Check (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/Am-I-Hacked-10-minute-check.pdf) | Our one-page checklist |
 
 Follow **@SecureWithVikash** on Instagram, Facebook, TikTok and YouTube for a new tool every day.
