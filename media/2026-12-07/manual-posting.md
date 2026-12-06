@@ -1,9 +1,9 @@
 # Manual posting — Mon 7 Dec 2026
 
-Instagram, Facebook and TikTok: both reels are in Buffer as drafts (12:00 and 20:00). Only YouTube is by hand.
+Instagram, Facebook and TikTok: both reels are in Buffer as drafts (12:00 and 18:00). Only YouTube is by hand.
 AI labels: Instagram and TikTok have the AI-generated switch on in Buffer; Facebook captions end with the AI line (tick "AI info" if Facebook asks).
 YouTube: set "Altered or synthetic content" to **Yes** (AI voice + generated visuals).
-Comment keywords (must be live in LinktoDM before each slot): **KEY** (12:00) and **POLICE** (20:00). Setup: [dm-setup.md](dm-setup.md)
+Comment keywords (must be live in LinktoDM before each slot): **KEY** (12:00) and **POLICE** (18:00). Setup: [dm-setup.md](dm-setup.md)
 
 ## Reel 1: Day 1/30 — Your email is the master key (12:00)
 MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-07/reel-day01-email-2sv.mp4
@@ -20,7 +20,7 @@ Source: NCSC, Setting up 2-Step Verification; Google Account Help. Tomorrow, Day
 
 **Tags:** 2 step verification, two factor authentication, email security, gmail security, outlook security, cybersecurity, online safety, secure yourself in 30 days, uk scams, password security
 
-## Reel 2: Scam alert — The fake police call (20:00)
+## Reel 2: Scam alert — The fake police call (18:00, moved from 20:00)
 MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-07/reel-fake-police-call.mp4
 
 **TikTok (backup copy; already in Buffer):** "This is the police, your card's been cloned." Real police never send a courier for your cash 🚨 Send this to your mum, dad, nan.

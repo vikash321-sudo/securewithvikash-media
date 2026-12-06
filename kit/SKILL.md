@@ -59,7 +59,7 @@ doing well ("viral cybersecurity tiktok this week", "scam warning tiktok trend")
 (a) new to the log, (b) relevant to ordinary people in the UK, (c) scary-but-true with a simple fix. The weekday theme
 is the tie-breaker. Put 3 short lines of what you found (with links) in the final summary under "Trends today".
 
-## 1. CYBER INCIDENT OF THE DAY (one carousel, 18:00, since 6 Dec; Vikash's final format, locked)
+## 1. CYBER INCIDENT OF THE DAY (one carousel, 20:00, since 6 Dec; Vikash's final format, locked)
 One real incident of the last 24-48 h, explained in full in one carousel, so a normal person understands it and
 knows what to do. Pick the single most useful one for ordinary UK people (a live scam campaign beats a breach; a
 breach of a popular service beats an exploit). Cover tag = the category as before; add the series line
@@ -118,7 +118,7 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   Each video's DM sends ONLY that video's thing (the day's tool link, or a one-page guide made for that day), never
   the whole 30-day plan.
   When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
-- **Reel 2 (20:00) = FREE CHOICE (Vikash, 5 Dec: "can be anything, up to you")**: the strongest topic of the
+- **Reel 2 (18:00) = FREE CHOICE (Vikash, 5 Dec: "can be anything, up to you")**: the strongest topic of the
   morning's trend research. Default is a SCAM ALERT that helps people protect themselves (top pill `SCAM ALERT`); it
   can also be a viral cyber story, a myth vs fact, a "what would you do" or an awareness OSINT tool (safe, legal,
   official only; never people-search or face-search). Pick whatever is most likely to be sent to a friend.
@@ -263,8 +263,11 @@ the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime
 | slot (UK) | item |
 |---|---|
 | 12:00 | reel 1 (tomorrow): Secure Yourself, Day N/30 |
-| 18:00 | news carousel (today) |
-| 20:00 | reel 2 (tomorrow): Scam Alert / story |
+| 18:00 | reel 2 (tomorrow): evening reel (scam alert by default) |
+| 20:00 | Cyber Incident of the Day carousel (today) |
+
+(Slots changed 6 Dec from Metricool's TikTok audience data: weekday peaks are 10:00, 12:00 and 18:00; 20:00 is about
+30% lower than 18:00. Reels take the peaks, the carousel takes 20:00.)
 
 Per channel:
 - **Instagram news:** image asset (altText = the headline), `metadata.instagram: {type: "post", shouldShareToFeed: true}`.
