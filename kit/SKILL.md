@@ -133,6 +133,11 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   characters, button link) and append the keyword to `kit/dm-keywords.md`. You can't log in to LinktoDM from the
   scheduled run: in the morning message, tell Vikash the keywords and the dm-setup link, and that they must be live
   in LinktoDM before the reel's slot (he sets them up, or asks Claude in chat to do it on his laptop).
+  **Any comment counts (Vikash, 6 Dec):** before the reel exists, the automation is "Any post or reel" + the keyword
+  in 3-5 spellings (KEY, key, Key, keys, an emoji). Public replies must not contain any of the keywords or emojis
+  (LinktoDM refuses them). Once the reel is live on Instagram, switch that automation to "a specific post or reel" =
+  that reel + trigger "any word", so ANY comment on it gets the DM (Claude does this when Vikash's laptop is on, or he
+  does it). Never use "any word" with "any post" (every comment on every post would get every DM).
   If `kit/config.json` has `"dm_keyword_live": false`, say "Free link in my bio" instead and skip dm-setup.md.
 - **Visual identity (fixed):** bright 3D people acting the story, a series pill at the top (`DAY N/30 · SECURE
   YOURSELF` or `SCAM ALERT`), numbers as pills, captions at y 1450 with 1-2 highlighted words.

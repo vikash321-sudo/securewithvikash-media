@@ -6,6 +6,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 |---|---|---|---|---|
 | 2026-12-07 | POLICE | Scam alert: fake police call (courier fraud) | toolkit/guides/2026-12-07-fake-police-call.pdf | to set up |
 | 2026-12-07 | KEY | Day 1/30: email 2-step verification | toolkit/guides/2026-12-07-email-2-step.pdf | to set up |
+| 2026-12-06 | KEY, key, Key, keys, 🔑 | Day 1/30 email 2-step (Mon 7 Dec 12:00) | toolkit/guides/2026-12-07-email-2-step.pdf | live (switch to that reel + any word after posting) |
+| 2026-12-06 | POLICE, police, Police, 🚨 | fake police call (Mon 7 Dec 20:00) | toolkit/guides/2026-12-07-fake-police-call.pdf | live (switch to that reel + any word after posting) |
 | 2026-12-05 | PWNED, SAFE | Have I Been Pwned | https://haveibeenpwned.com | live |
 | 2026-12-05 | DAY | (test) | whole 30-day guide | paused: Vikash wants one thing per video |
 | 2026-12-05 | HACKED | (test) | Am I Hacked? PDF | paused |
