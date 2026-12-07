@@ -135,7 +135,6 @@ export function buildShots(E) {
       stamp('EMPTY', 300, 1220, seg(lt, e1, e1 + 0.15), 70, '#5B6577', -0.1); stamp('EMPTY', 780, 1220, seg(lt, e2, e2 + 0.15), 70, '#5B6577', 0.08);
     } });
     cue(st + e1, 'thud', { gain: 0.45 }); cue(st + e2, 'thud', { gain: 0.45 }); }
-  cue(Le(4) + 0.03, 'drop', { dur: Math.max(0.5, L(5) - Le(4)) + 0.1 });
 
   // 5 · Third box… winner! (slow push during the silence, then confetti)
   { const st = cut(5), wn = Wd('winner', 5) - st;
@@ -161,7 +160,6 @@ export function buildShots(E) {
       pill('YOUR DETAILS', 540, 330, eob(seg(lt, nm - 0.1, nm + 0.2)), '#FF8A8A');
     } });
     cue(st, 'whoosh', { gain: 0.4 }); for (let i = 0; i < 4; i++) cue(st + Wd('name', 7) - st + i * 0.45, 'tock', { gain: 0.5 }); }
-  cue(Le(7) + 0.03, 'drop', { dur: Math.max(0.5, L(8) - Le(7)) + 0.1 });
 
   // 8 · there is no hamper: the hamper on screen fades to an empty outline; Priya's face
   { const st = cut(8), no = Wd('no', 8) - st;

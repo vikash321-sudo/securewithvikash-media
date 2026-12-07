@@ -4,7 +4,7 @@
  "speed": 1.0,
  "lead": 0.0,
  "outro": 1.6,
- "gap": 0.3,
+ "gap": 0.12,
  "music": "cyber",
  "sources": [
   "Which? (updated 8 Dec 2025, first published 2022): fake Cadbury Christmas giveaway on WhatsApp: four quiz questions, three attempts to pick a prize box, the user wins on the third attempt, then must share the link with five groups or 20 friends and enter a delivery address; personal information is harvested. Advice: do not click the link, let the sender know, delete, Block and Report.",
@@ -17,12 +17,12 @@
    "caps": "Your *best friend | sends you | a *free | Christmas *hamper."
   },
   {
-   "text": "Everyone wins it on the third try. I'll show you why.",
-   "caps": "*Everyone wins it | on the *third try. | I'll show you *why."
+   "text": "Everyone wins it on the third try. Here's why.",
+   "caps": "*Everyone wins it | on the *third try. | Here's *why."
   },
   {
-   "text": "Priya taps.",
-   "caps": "Priya *taps."
+   "text": "Priya taps the link.",
+   "caps": "Priya *taps | the link."
   },
   {
    "text": "Four quick questions, then pick a box.",
@@ -37,16 +37,16 @@
    "caps": "*Third box... | *winner!"
   },
   {
-   "text": "To claim it: share with twenty friends, or five groups.",
-   "caps": "To *claim it: | share with | *twenty friends, | or *five groups."
+   "text": "To claim it, share with twenty friends, or five groups.",
+   "caps": "To *claim it, | share with | *twenty friends, | or *five groups."
   },
   {
-   "text": "Then her name, address, details.",
-   "caps": "Then her *name, | *address, | *details."
+   "text": "Then her name, address and details.",
+   "caps": "Then her *name, | *address | and *details."
   },
   {
-   "text": "There is no hamper.",
-   "caps": "There is | *no hamper."
+   "text": "But there is no hamper.",
+   "caps": "But there is | *no hamper."
   },
   {
    "text": "The game is rigged so you win, and you share.",
