@@ -11,7 +11,7 @@ people, not experts). Every day this skill produces:
 | item | how many | format | goes to |
 |---|---|---|---|
 | Cyber incident of the day | 1 | carousel, 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | Instagram carousel, Facebook multi-photo, TikTok photo post |
-| Reels | 2 | 1080x1920 MP4, bright Deep Dive 3D (people acting the story), 28-40 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
+| Reels | 2 | 1080x1920 MP4, bright Deep Dive 3D (people acting the story), 25-32 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 **Strategy (agreed with Vikash, 5 Dec 2026; test runs for at least 30 days, do NOT change the visual style):**
 niche = **stopping everyday scams in the UK** (Royal Mail / HMRC / bank / WhatsApp "Hi Mum" / parcel / fake shop /
@@ -178,7 +178,19 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
   Example: "[curious] Your phone buzzes. A parcel, held at the depot. [cautiously] You tap the link… it looks
   exactly like Royal Mail. [pause] [whispers] But look at the address bar. [dramatically] royal-mail-redelivery-
   dot-info. [warmly] Real Royal Mail never texts you a payment link."
-- **Length:** 28-40 s. (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
+- **What our own data says (7 Dec, first 9 reels).** People leave after 5-10 s of a 40 s reel (10-25% watched), and
+  on TikTok it got worse over the week. The two "Would you…?" question hooks (USB stick, WhatsApp code) had the
+  longest watch time and the most comments on Instagram AND TikTok. On YouTube the winners were concrete everyday UK
+  scams with the scam named in the title (parking QR 1,306 views, gift cards 1,138, Christmas shop 921). So, from 9 Dec:
+  1. **Frame 1 is a question on screen**, before the voice starts: big text in the top third (y 300-560, 2 lines max,
+     white on a dark pill) asking the viewer something about THEM: "Would you scan this?", "Would you send this code?",
+     "Is this text real?". Keep it on screen for the first 2 s. Default to a "Would you…?" or "Is this real?" hook
+     for the scam alert reel; the series reel may use its own hook but still opens with on-screen text.
+  2. **Name the scam and say UK** in the on-screen text, the TikTok caption and the YouTube title ("UK parking QR code
+     scam", "Fake Royal Mail text UK"). People search TikTok and YouTube for scams by name.
+  3. **Shorter: 25-32 s, 65-80 words.** Keep the story, the open loop and the fix, but only ONE escalation beat and
+     1-2 pauses (not 3). Cut every line that repeats the hook.
+- **Length:** 25-32 s (was 28-40 s until 8 Dec). (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
   switch one reel a day to 61-70 s once we are close to 10k AND the ElevenLabs plan has room. Not yet.)
 - **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice, adds a hit on frame 1 and a
   riser into the CTA). Copy `SKILL/reel-kit/tools/mix.py` over the project's `tools/mix.py` before mixing.
@@ -187,8 +199,8 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
 **Topic:** pick by TOMORROW's weekday (UK time), from the theme list; never a topic in the log.
 Mon scam alert · Tue "how hackers do X" · Wed myth vs fact · Thu one quick fix (2FA, updates, password manager,
 backups) · Fri "what would you do if…" · Sat the week's biggest news, explained · Sun answer a common question.
-**Script:** 85-100 words (30-40 s), spoken like a friend. Hook in the first line (a surprising claim or a question
-about *you*), 2-3 escalating steps, one clear fix, and end with a call to action: a comment prompt that is easy to
+**Script:** 65-80 words (25-32 s), spoken like a friend. Hook in the first line (a surprising claim or a question
+about *you*), one escalating step (two at most), one clear fix, and end with a call to action: a comment prompt that is easy to
 answer ("Comment 'pwned' or 'safe'") and/or "Follow for more." Every number checked against a source and listed
 in script.json "sources". Numbers written as words.
 **Voice: always Miles (ElevenLabs)**. The brand's voice; never switch voices (it hurts credibility).
@@ -206,7 +218,7 @@ in script.json "sources". Numbers written as words.
 4. In script.json set `"voice": "elevenlabs:Miles"`, music `"cyber"`. Do NOT run voice.py/words.py.
    Better timing (6 Dec): `creative_get_flow_run_status` returns per-word timestamps; take each line's first-word start and
    last-word end and run `python3 SKILL/scripts/el_align.py <project> <tempo> '[[s,e],...]'` instead of vo_lines.py. If the take
-   is over 40 s, speed it up slightly with `ffmpeg -af atempo=1.05-1.13` (pass the same tempo). 2D overlays (series pill,
+   is over 32 s, speed it up slightly with `ffmpeg -af atempo=1.05-1.13` (pass the same tempo). 2D overlays (series pill,
    phone mock-up, laptop-screen card, comment card, tick/cross rows, stamps) are in `SKILL/reel-kit/deep-dive/core/ui2d.js`;
    laptop screens are unreadable in 3D close-ups in 9:16, so show them as a 2D screen card over an over-the-shoulder shot.
 Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a month): use the free local Kokoro
@@ -287,7 +299,8 @@ Per channel:
   chars>}` (no AI label: the news cards are drawn by code). If Buffer refuses an image post for TikTok, put the card in
   the manual-posting sheet instead and say so in the summary.
 - **TikTok reels:** video asset, `metadata.tiktok: {title: <hook, under 90 chars>, isAiGenerated: true}`;
-  caption = hook line + comment/send prompt + 5-8 hashtags incl. #techtok #learnontiktok. If no TikTok channel is
+  caption = hook line that names the scam and says UK (searchable: "UK parking QR code scam") + comment/send prompt
+  + 5-8 hashtags incl. #techtok #learnontiktok #ukscams. If no TikTok channel is
   connected yet, put the TikTok caption in the manual-posting sheet instead.
 - **AI label, always:** every reel uses an AI voice (ElevenLabs) and generated 3D visuals, and Meta requires a label
   for realistic AI audio. Instagram reels: `metadata.instagram.isAiGenerated: true`. TikTok: `isAiGenerated: true`.
@@ -321,7 +334,7 @@ TikTok: one short line + 5-7 hashtags.
 
 ## 6. Finish
 Append today's items to `log/posted.json` (`{date, kind, id, topic, headline, sources}`), commit, push.
-Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30. TikTok/YouTube captions: <link to manual-posting.md>", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, and anything that failed. Also send the PNGs, the MP4s and manual-posting.md with SendUserFile so he can
+Send Vikash one message (SendUserMessage, and PushNotification if available): "Today's pack is ready in Buffer drafts: approve by 08:30. TikTok/YouTube captions: <link to manual-posting.md>", the list of each item with its time, headline/reel title, the TikTok/YouTube blocks from 4b, a one-line Facebook reminder ("After 18:00: share tonight's scam reel from the Page into 2 groups from kit/facebook-groups.md, rotating, and reply to every comment"), and anything that failed. Also send the PNGs, the MP4s and manual-posting.md with SendUserFile so he can
 preview and copy them on his phone.
 
 ## Facts to keep straight
