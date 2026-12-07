@@ -12,11 +12,13 @@ MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/mai
 #techtok #learnontiktok #cybersecurity #passwords #passwordcheck #secureyourself #onlinesafety
 Switch on "AI-generated content".
 
-**YouTube title:** Run this free password check 🔐 Day 2/30 #Shorts
+**YouTube title (upload 12:00):** Have your passwords leaked? Free 1-minute check 🔐 Day 2/30 #Shorts
 
 **Description:**
 Day 2 of Secure Yourself in 30 Days. Google and Apple can check your saved passwords for free. Android/Chrome: passwords.google.com › Password Checkup. iPhone: Passwords app › Security. Fix the leaked ones first (email and bank before anything else), then reused and weak ones.
-Source: Google Account Help; Apple Support; NCSC. Tomorrow, Day 3: stop remembering passwords. Follow @SecureWithVikash.
+Free step-by-step guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-08-password-check.pdf
+Source: Google Account Help; Apple Support; NCSC. Tomorrow, Day 3: stop remembering passwords. Subscribe so you don't miss it.
+Video uses an AI voice and AI-generated visuals.
 
 **Tags:** password checkup, password check, leaked passwords, reused passwords, google password manager, iphone passwords app, cybersecurity, online safety, secure yourself in 30 days, uk scams
 
@@ -44,10 +46,12 @@ Source: Which? and Trading Standards warnings about fake WhatsApp Christmas give
 #techtok #learnontiktok #scamalert #whatsappscam #christmasscams #UKscams #onlinesafety
 Switch on "AI-generated content".
 
-**YouTube title:** The "free Christmas hamper" is a scam 🎁 #Shorts
+**YouTube title (upload 18:00):** WhatsApp "free Christmas hamper" scam (UK) 🎁 #Shorts
 
 **Description:**
 A WhatsApp message from a friend offers a free Christmas hamper. A quiz, three boxes, and everyone "wins" on the third try. Then you must share it with 20 friends or 5 groups and hand over your details. There is no hamper. Real giveaways live on the brand's own website. Don't tap, warn your friend, then block and report.
-Source: Which? warning on the fake WhatsApp Christmas giveaway; Middlesbrough Trading Standards alert (Dec 2026). Follow @SecureWithVikash.
+Free warning-signs guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-08-free-hamper-scam.pdf
+Source: Which? warning on the fake WhatsApp Christmas giveaway; Middlesbrough Trading Standards alert (Dec 2026). Subscribe for a new UK scam alert every day.
+Video uses an AI voice and AI-generated visuals.
 
 **Tags:** whatsapp scam, christmas scam, free hamper scam, giveaway scam, scam alert, uk scams, online safety, cybersecurity, fraud prevention, group chat
