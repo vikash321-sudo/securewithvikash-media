@@ -1,5 +1,10 @@
 # Facebook groups to share the evening scam reel into (found 7 Dec 2026)
 
+**Joined on 7 Dec (Vikash's profile, all public, accepted instantly):** Wolverhampton Midlands, We Am Tipton,
+DY4 TIPTON, Name & Shame Scammers UK. Start with these; join the others later if these work.
+Page bio changed 7 Dec to: "Spot UK scams before they spot you 🇬🇧 A 30-second scam alert and one easy security
+fix every day." The cover photo still says "Cloud security · Cybersecurity · AWS" (to update).
+
 Rules for every share:
 - Read the group's rules first. Skip any group that bans links, pages or "self-promotion".
 - Share from Vikash's own profile (most groups don't allow posting as a Page), with one plain line on top:
