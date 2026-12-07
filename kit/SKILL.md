@@ -273,6 +273,12 @@ Per channel:
 - **Instagram news:** image asset (altText = the headline), `metadata.instagram: {type: "post", shouldShareToFeed: true}`.
 - **Instagram reel:** video asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
 - **Facebook news:** image asset, `metadata.facebook: {type: "post"}`. **Facebook reel:** video, `{type: "reel"}`.
+- **Facebook caption is its own text, not the Instagram one (from 8 Dec).** Facebook's audience is older (parents,
+  grandparents) and it pays per engagement, so write it for them: plain words, no jargon, the one action to take in the
+  caption itself, and end with a share line like "Share this with your mum, dad or nan before a scammer calls them."
+  No "Comment X and I'll DM you" line: comment-to-DM (LinktoDM) runs on Instagram only, so on Facebook it is a broken
+  promise. If there is a guide or link, write "Free guide: <link>" in the caption instead. 2-3 hashtags at most.
+  Keep the AI label line at the end.
 - **TikTok news (since 6 Dec, Vikash's request):** every news PNG also goes to TikTok as a photo post (image asset),
   `schedulingType: "notification"` (NOT automatic), same slot as Instagram, saved as a draft like everything else.
   Reason: TikTok's API can't attach a trending sound, so at the slot Buffer pings Vikash's phone, he opens it in TikTok,
