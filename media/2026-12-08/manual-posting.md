@@ -23,7 +23,24 @@ Source: haveibeenpwned.com; NCSC guidance on data breaches. Tomorrow, Day 3: sto
 ## Reel 2: Scam alert — The free Christmas hamper (18:00)
 MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-08/reel-free-hamper-scam.mp4
 
-**TikTok (backup copy; already in Buffer):** Free Christmas hamper from your best friend? Everyone wins on the third box 🎁 It's a scam. Comment HAMPER for the warning signs.
+**Instagram / Facebook caption (if it is not in Buffer yet):**
+Your best friend sends you a free Christmas hamper 🎁 It's a scam.
+
+A quick quiz, three boxes, and you "win" on the third try. Everyone does. Then you're told to share it with 20 friends or 5 groups and hand over your details. There is no hamper.
+
+✅ Real giveaways live on the brand's own website or app, not a forwarded link.
+✅ Don't tap. Warn the friend who sent it, then block and report.
+
+Comment HAMPER and I'll send you the warning signs 👇
+Send this to your group chat.
+Follow @securewithvikash for more 🛡️
+
+Source: Which? and Trading Standards warnings about fake WhatsApp Christmas giveaways
+
+#scamalert #whatsappscam #christmasscams #UKscams #onlinesafety #cybersecurity #fraudprevention
+(Facebook: add the line "🤖 AI voice and AI-generated visuals." at the end. Instagram: turn on the AI label.)
+
+**TikTok:** Free Christmas hamper from your best friend? Everyone wins on the third box 🎁 It's a scam. Comment HAMPER for the warning signs.
 #techtok #learnontiktok #scamalert #whatsappscam #christmasscams #UKscams #onlinesafety
 Switch on "AI-generated content".
 
