@@ -1,0 +1,80 @@
+{
+ "title": "Day 2/30: Has your email already leaked?",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.3,
+ "music": "cyber",
+ "sources": [
+  "Troy Hunt / Have I Been Pwned: HIBP indexes billions of breached accounts (2 billion email addresses added in Nov 2025; over 15 billion accounts per PCWorld/TechSpot Oct 2025).",
+  "haveibeenpwned.com: free search by email; 'Notify me' (haveibeenpwned.com/NotifyMe, 'Get Breach Notifications') emails you free if your address appears in a future breach.",
+  "NCSC: if your details were in a breach, change the password on that account and anywhere else you used it (ncsc.gov.uk/guidance/data-breaches)."
+ ],
+ "lines": [
+  {
+   "text": "Your email has probably already leaked.",
+   "caps": "Your *email | has probably | already *leaked."
+  },
+  {
+   "text": "One free button warns you next time. It's at the end.",
+   "caps": "One free *button | warns you | next time. | It's at the *end."
+  },
+  {
+   "text": "Tom used the same password for years.",
+   "caps": "Tom used | the *same password | for *years."
+  },
+  {
+   "text": "Then his shopping account signed in,",
+   "caps": "Then his *shopping account | *signed in,"
+  },
+  {
+   "text": "from a city he'd never visited.",
+   "caps": "from a city | he'd *never visited."
+  },
+  {
+   "text": "A site he'd used years ago was hacked...",
+   "caps": "A site | he'd used years ago | was *hacked..."
+  },
+  {
+   "text": "and his password was on a list online.",
+   "caps": "and his *password | was on a list | *online."
+  },
+  {
+   "text": "So, Day two: go to Have I Been Pwned,",
+   "caps": "So, *Day two: | go to | Have I Been *Pwned,"
+  },
+  {
+   "text": "and type in your email.",
+   "caps": "and type in | your *email."
+  },
+  {
+   "text": "Red? Change that password everywhere you used it.",
+   "caps": "*Red? | Change that *password | *everywhere | you used it."
+  },
+  {
+   "text": "Now, that button.",
+   "caps": "Now, | that *button."
+  },
+  {
+   "text": "Notify me. It emails you if you leak again.",
+   "caps": "*Notify me. | It *emails you | if you leak *again."
+  },
+  {
+   "text": "Send this to the person who'd never check.",
+   "caps": "*Send this | to the person | who'd *never check."
+  },
+  {
+   "text": "Comment LEAKED and I'll send you the link.",
+   "caps": "Comment *LEAKED | and I'll send you | the *link."
+  },
+  {
+   "text": "Tomorrow, Day three: stop remembering passwords.",
+   "caps": "Tomorrow, *Day three: | stop *remembering | passwords."
+  },
+  {
+   "text": "Follow so you don't miss it.",
+   "caps": "*Follow | so you don't miss it."
+  }
+ ]
+}
