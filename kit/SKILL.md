@@ -298,8 +298,10 @@ Do NOT schedule YouTube, and never use Metricool. Vikash uploads them himself ea
 made today (for tomorrow), include in the final message a ready-to-paste block:
 - **TikTok:** caption (hook line + comment prompt, under 150 characters) + 5-8 hashtags incl. #techtok #learnontiktok;
   remind him to switch on "AI-generated content" (AI voice + generated visuals).
-- **YouTube Shorts:** title (under 60 characters, hook-first, ends with #Shorts), a 2-3 line description with the source,
-  and 8-12 comma-separated tags; "Altered or synthetic content": Yes.
+- **YouTube Shorts (main platform, 5-10x our Instagram/TikTok views as of 7 Dec):** put this block FIRST in the sheet.
+  Title names the concrete scam in plain words, like the winners "The parking QR code scam" and "Why scammers want gift
+  cards" (under 60 characters, ends with #Shorts; no vague topic titles). A 2-3 line description with the source, and
+  8-12 comma-separated tags; "Altered or synthetic content": Yes. Remind him of the upload time (12:00 / 18:00).
 Plus the raw GitHub link to each MP4 so he can download it on his phone.
 Also save the same blocks as `media/<reel date>/manual-posting.md` (one section per reel: MP4 link, TikTok caption +
 hashtags, YouTube title, description, tags, AI-label reminders) and commit it, so he can open it any time at
