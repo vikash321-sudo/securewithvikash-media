@@ -1,0 +1,47 @@
+[
+ {
+  "id": "incident-royal-mail-fake-card",
+  "image": "/home/claude/work/car/van.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · SCAM ALERT",
+  "place": "UK",
+  "stat": "£3",
+  "stat_label": "FAKE FEE",
+  "credit": "Photo: 28704869 on Flickr / CC BY 2.0",
+  "date": "7 DEC 2026",
+  "headline": "Fake Royal Mail 'Something for you' cards are landing on UK doormats. Their QR code opens a copy of Royal Mail's site that asks for a small fee and your card details.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "Criminals are posting *near-identical copies* of Royal Mail's red \"Something for you\" missed-delivery card.",
+     "Royal Mail has warned customers about the fakes in the run-up to Christmas."
+    ]
+   },
+   {
+    "title": "How the scam works",
+    "points": [
+     "The fake card has a *QR code* and asks you to pay a small customs or redelivery fee, around *£3*.",
+     "The code opens a *copy of Royal Mail's website* that asks for your full card details.",
+     "Real cards carry a QR code too, which is why the fake feels safe."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Anyone who scans and pays hands their *card number, expiry date and security code* to criminals.",
+     "Unfamiliar payments can then appear on the account.",
+     "Royal Mail has not said how many people have been hit."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Royal Mail *never asks for payment* to rearrange a missed delivery. A real fee comes on a *grey \"Fee to pay\" card*.",
+     "Don't scan it. Open the Royal Mail app or website yourself and enter the reference number.",
+     "Paid already? Call your bank on *159* and report it at *reportfraud.police.uk*."
+    ]
+   }
+  ]
+ }
+]
