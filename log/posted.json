@@ -206,14 +206,14 @@
  {
   "date": "2026-12-08",
   "kind": "reel",
-  "id": "reel-day02-email-leaked",
-  "topic": "Secure Yourself Day 2: check your email on Have I Been Pwned, change leaked passwords, turn on Notify me",
-  "headline": "Day 2/30: Has your email already leaked?",
-  "dm_keyword": "LEAKED",
+  "id": "reel-day02-password-check",
+  "topic": "Secure Yourself Day 2: run a password check (Google Password Checkup / iPhone Passwords app Security), fix leaked/reused/weak passwords, email and bank first",
+  "headline": "Day 2/30: Run a password check",
+  "dm_keyword": "CHECKUP",
   "sources": [
-   "haveibeenpwned.com",
-   "Troy Hunt blog (Nov 2025)",
-   "NCSC data breach guidance"
+   "Google Account Help: Change compromised passwords (answer 9457609)",
+   "Apple Support: Password security recommendations (HT212195)",
+   "NCSC Top tips for staying secure online"
   ]
  },
  {

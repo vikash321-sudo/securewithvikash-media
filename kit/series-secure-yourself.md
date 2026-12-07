@@ -8,14 +8,16 @@ or NCSC / Get Safe Online on the day; settings menus change, so describe the pat
 Not every day needs a tool: a day can be a short guide, a to-do or a setting (Vikash, 5 Dec). The full 30-day list in
 `toolkit/secure-yourself-30-days.md` stays on GitHub only; it is NOT sent by DM.
 
+Changed 7 Dec (Vikash): Have I Been Pwned was already posted on 4 Dec, so it left the series; the password check moved up to Day 2 and Day 4 is now account recovery.
+
 Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to-DM: each day gets its OWN keyword and sends only that day's tool or guide (see kit/SKILL.md).
 
 | day | title (the hook idea) | action | tool / where | posted |
 |---|---|---|---|---|
 | 1 | Your email is the master key | Turn on 2-step verification on your main email | Google Security Checkup / Microsoft account security | 2026-12-07 (reel-day01-email-2sv, keyword KEY) |
-| 2 | Has your email already leaked? | Check your email for breaches | Have I Been Pwned | 2026-12-08 (reel-day02-email-leaked, keyword LEAKED) |
+| 2 | Are your saved passwords leaked or reused? | Run a password check and fix the red ones | Google Password Checkup / iPhone Passwords app | 2026-12-08 (reel-day02-password-check, keyword CHECKUP) |
 | 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | |
-| 4 | Are your saved passwords leaked or reused? | Run a password check and fix the red ones | Google Password Checkup / iPhone Passwords app | |
+| 4 | Can you get back in if you're locked out? | Add a recovery phone number and email to your main email account | Google Account / Microsoft account security | |
 | 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | |
 | 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | |
 | 7 | Stop WhatsApp takeovers | Turn on WhatsApp two-step verification PIN | WhatsApp settings | |

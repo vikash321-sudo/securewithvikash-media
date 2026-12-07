@@ -4,12 +4,12 @@ Each: "Comments on a post" → Any post or reel → keyword (all spellings below
 Once the reel is live on Instagram, switch that automation to "a specific post or reel" = that reel + trigger "any word".
 Public replies must not contain the keyword or its emoji.
 
-## 12:00 · Day 2/30 has your email leaked? · keyword: LEAKED
-Spellings: LEAKED, leaked, Leaked, leak, 💧
-Public replies (rotate): "Sent! Check your DMs 🔍" · "In your DMs now, check yours today 💪" · "Done! Day 3 tomorrow 👀"
-DM text: Here's the free tool from Day 2: Have I Been Pwned. Type your email to see if it was in a data breach. If it says "pwned", change that password everywhere you used it. Then tap "Notify me" so it emails you, free, if your address turns up in a future breach. Tomorrow, Day 3: stop remembering passwords. Follow @securewithvikash so you don't miss it.
-Button label: Check my email
-Button link: https://haveibeenpwned.com
+## 12:00 · Day 2/30 run a password check · keyword: CHECKUP
+Spellings: CHECKUP, checkup, Checkup, check up, ✅
+Public replies (rotate): "Sent! Check your DMs 🔐" · "In your DMs now, run it today 💪" · "Done! Day 3 tomorrow 👀"
+DM text: Here's your Day 2 guide: how to run a free password check on Android/Chrome (passwords.google.com › Password Checkup) and iPhone (Passwords app › Security), and which passwords to fix first. Tomorrow, Day 3: stop remembering passwords. Follow @securewithvikash so you don't miss it.
+Button label: Day 2 guide (PDF)
+Button link: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-08-password-check.pdf
 
 ## 18:00 · Scam alert, the free Christmas hamper · keyword: HAMPER
 Spellings: HAMPER, hamper, Hamper, hampers, 🎁

@@ -3,22 +3,22 @@
 Instagram, Facebook and TikTok: both reels are in Buffer as drafts (12:00 and 18:00). Only YouTube is by hand.
 AI labels: Instagram and TikTok have the AI-generated switch on in Buffer; Facebook captions end with the AI line (tick "AI info" if Facebook asks).
 YouTube: set "Altered or synthetic content" to **Yes** (AI voice + generated visuals).
-Comment keywords (must be live in LinktoDM before each slot): **LEAKED** (12:00) and **HAMPER** (18:00). Setup: [dm-setup.md](dm-setup.md)
+Comment keywords (must be live in LinktoDM before each slot): **CHECKUP** (12:00) and **HAMPER** (18:00). Setup: [dm-setup.md](dm-setup.md)
 
-## Reel 1: Day 2/30 — Has your email already leaked? (12:00)
-MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-08/reel-day02-email-leaked.mp4
+## Reel 1: Day 2/30 — Run a password check (12:00)
+MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-08/reel-day02-password-check.mp4
 
-**TikTok (backup copy; already in Buffer):** Your email has probably already leaked 🔍 Day 2/30: check it free, then tap "Notify me". Comment LEAKED for the link.
-#techtok #learnontiktok #cybersecurity #databreach #haveibeenpwned #secureyourself #onlinesafety
+**TikTok (backup copy; already in Buffer):** Your phone has saved dozens of passwords, and some may have leaked 🔐 Day 2/30: run a free password check. Comment CHECKUP for the steps.
+#techtok #learnontiktok #cybersecurity #passwords #passwordcheck #secureyourself #onlinesafety
 Switch on "AI-generated content".
 
-**YouTube title:** Has your email already leaked? 🔍 Day 2/30 #Shorts
+**YouTube title:** Run this free password check 🔐 Day 2/30 #Shorts
 
 **Description:**
-Day 2 of Secure Yourself in 30 Days. When a website gets hacked, emails and passwords can end up on lists online. Type your email into Have I Been Pwned (haveibeenpwned.com, free) to see if yours was in a breach. If it was, change that password everywhere you used it. Then tap "Notify me" for a free email alert if your address turns up in a future breach.
-Source: haveibeenpwned.com; NCSC guidance on data breaches. Tomorrow, Day 3: stop remembering passwords. Follow @SecureWithVikash.
+Day 2 of Secure Yourself in 30 Days. Google and Apple can check your saved passwords for free. Android/Chrome: passwords.google.com › Password Checkup. iPhone: Passwords app › Security. Fix the leaked ones first (email and bank before anything else), then reused and weak ones.
+Source: Google Account Help; Apple Support; NCSC. Tomorrow, Day 3: stop remembering passwords. Follow @SecureWithVikash.
 
-**Tags:** have i been pwned, data breach, email leaked, password leak, cybersecurity, online safety, secure yourself in 30 days, uk scams, password security, notify me
+**Tags:** password checkup, password check, leaked passwords, reused passwords, google password manager, iphone passwords app, cybersecurity, online safety, secure yourself in 30 days, uk scams
 
 ## Reel 2: Scam alert — The free Christmas hamper (18:00)
 MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-08/reel-free-hamper-scam.mp4
