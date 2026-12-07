@@ -157,9 +157,9 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
 - **Middle:** 2-3 escalating beats ("and it gets worse…"), then ONE clear fix the viewer can do in 30 s.
 - **Ending (last 3 s; the comment prompt comes earlier, at ~70%):** always ask for a **follow** (never "subscribe"; one video goes to every platform): end with
   "Follow for more" and the @SecureWithVikash pill. Before it, a send prompt ("Send this to someone who…") AND the comment prompt. If
-  `kit/config.json` has `"dm_keyword_live": true`, the spoken comment prompt uses the keyword but promises nothing:
-  *"Comment HACKED if this has happened to you"*; the "I'll send you…" offer is written only in the Instagram caption
-  (see the 7 Dec YouTube note below). Otherwise use an easy YES/NO or one-word question. Cut the last frame so it loops cleanly into the first.
+  `kit/config.json` has `"dm_keyword_live": true`, the comment prompt is the keyword: *"Comment HACKED and I'll send
+  you the free 10-minute check"* (keywords and links are in `toolkit/README.md`); otherwise use an easy YES/NO or
+  one-word question. Cut the last frame so it loops cleanly into the first.
 - **Suspense, not a list (Vikash, 6 Dec: "it sounds like someone just reading a script, no suspense and no gap").**
   Write every reel as a tiny STORY, not facts in a row:
   1. **Open loop in the first 5 s:** promise a payoff and hold it back ("…and one tiny detail gives it away. I'll
@@ -199,11 +199,10 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
      the reveal. The open loop pays off with the reveal/twist, not with the fix; never hold the fix back to the end.
   2. **The comment prompt came at 35 s, when most viewers had gone: 1 comment.** Put the spoken comment prompt at
      ~70% of the reel, and keep the last 3 s for "Follow for more" + the loop.
-  3. **Spoken comment prompts must work on every platform.** The same video goes to YouTube, TikTok and Facebook,
-     where nobody sends a DM, so never SAY "comment X and I'll send you…". Say an easy engagement prompt instead:
-     "Comment POLICE if you've had this call" / "Comment YES or NO". The DM offer ("Comment POLICE and I'll send you
-     the warning signs") goes only in the Instagram caption, where LinktoDM answers it. On YouTube, the description
-     carries the free guide link.
+  3. **Spoken "Comment X and I'll send you…" stays (Vikash, 7 Dec).** LinktoDM answers it on Instagram; on YouTube,
+     TikTok and Facebook Vikash replies by hand while volume is low. In the manual-posting sheet, give him a ready
+     reply per platform: YouTube "The free guide is in the description 👆" (links in YouTube comments often get held
+     as spam); Facebook the guide link; TikTok the one-line fix itself (TikTok comment links aren't clickable).
 - **Length:** 25-32 s (was 28-40 s until 8 Dec). (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
   switch one reel a day to 61-70 s once we are close to 10k AND the ElevenLabs plan has room. Not yet.)
 - **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice, adds a hit on frame 1 and a
