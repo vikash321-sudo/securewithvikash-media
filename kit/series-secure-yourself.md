@@ -13,7 +13,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | day | title (the hook idea) | action | tool / where | posted |
 |---|---|---|---|---|
 | 1 | Your email is the master key | Turn on 2-step verification on your main email | Google Security Checkup / Microsoft account security | 2026-12-07 (reel-day01-email-2sv, keyword KEY) |
-| 2 | Has your email already leaked? | Check your email for breaches | Have I Been Pwned | |
+| 2 | Has your email already leaked? | Check your email for breaches | Have I Been Pwned | 2026-12-08 (reel-day02-email-leaked, keyword LEAKED) |
 | 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | |
 | 4 | Are your saved passwords leaked or reused? | Run a password check and fix the red ones | Google Password Checkup / iPhone Passwords app | |
 | 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | |

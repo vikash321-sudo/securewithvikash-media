@@ -1,0 +1,80 @@
+{
+ "title": "Scam alert: the free Christmas hamper on WhatsApp",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.3,
+ "music": "cyber",
+ "sources": [
+  "Which? (updated 8 Dec 2025, first published 2022): fake Cadbury Christmas giveaway on WhatsApp: four quiz questions, three attempts to pick a prize box, the user wins on the third attempt, then must share the link with five groups or 20 friends and enter a delivery address; personal information is harvested. Advice: do not click the link, let the sender know, delete, Block and Report.",
+  "Brit Brief (6 Dec 2026): UK WhatsApp users warned of Christmas scams offering fake M&S food vouchers / hampers and Cadbury gifts, appearing to come from contacts; Middlesbrough Trading Standards 'Scam Alert - M&S food box scam'. Verify competitions on the brand's official website or social media.",
+  "WhatsApp Help Center: block and report a contact from the chat."
+ ],
+ "lines": [
+  {
+   "text": "Your best friend sends you a free Christmas hamper.",
+   "caps": "Your *best friend | sends you | a *free | Christmas *hamper."
+  },
+  {
+   "text": "Everyone wins it on the third try. I'll show you why.",
+   "caps": "*Everyone wins it | on the *third try. | I'll show you *why."
+  },
+  {
+   "text": "Priya taps.",
+   "caps": "Priya *taps."
+  },
+  {
+   "text": "Four quick questions, then pick a box.",
+   "caps": "Four quick *questions, | then pick | a *box."
+  },
+  {
+   "text": "Empty. Empty.",
+   "caps": "*Empty. | *Empty."
+  },
+  {
+   "text": "Third box... winner!",
+   "caps": "*Third box... | *winner!"
+  },
+  {
+   "text": "To claim it: share with twenty friends, or five groups.",
+   "caps": "To *claim it: | share with | *twenty friends, | or *five groups."
+  },
+  {
+   "text": "Then her name, address, details.",
+   "caps": "Then her *name, | *address, | *details."
+  },
+  {
+   "text": "There is no hamper.",
+   "caps": "There is | *no hamper."
+  },
+  {
+   "text": "The game is rigged so you win, and you share.",
+   "caps": "The game | is *rigged | so you *win, | and you *share."
+  },
+  {
+   "text": "That's how it reached you.",
+   "caps": "That's how | it *reached you."
+  },
+  {
+   "text": "Real giveaways live on the brand's own website.",
+   "caps": "*Real giveaways | live on the brand's | *own website."
+  },
+  {
+   "text": "So don't tap. Warn your friend, then block and report.",
+   "caps": "So *don't tap. | *Warn your friend, | then *block | and report."
+  },
+  {
+   "text": "Send this to your group chat.",
+   "caps": "*Send this | to your | *group chat."
+  },
+  {
+   "text": "Comment HAMPER for the warning signs.",
+   "caps": "Comment *HAMPER | for the | warning *signs."
+  },
+  {
+   "text": "Follow for more.",
+   "caps": "*Follow for more."
+  }
+ ]
+}

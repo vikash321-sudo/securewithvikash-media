@@ -191,5 +191,41 @@
    "https://www.shropshirestar.com/news/crime/2026/03/05/increasing-calls-to-police-about-courier-fraud/",
    "https://www.techtimes.co.uk/uk-police-warn-spoofed-numbers-fake-officer-scams-1809382"
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "carousel",
+  "id": "incident-royal-mail-fake-card",
+  "topic": "fake Royal Mail 'Something for you' missed-delivery cards with QR code leading to fake site asking for a small fee and card details",
+  "headline": "Fake Royal Mail 'Something for you' cards are landing on UK doormats. Their QR code opens a copy of Royal Mail's site that asks for a small fee and your card details.",
+  "sources": [
+   "Royal Mail warning via The Guardian (29 Nov 2026) and Express/AOL (5 Dec 2026)",
+   "Phishing Tackle summary of Royal Mail scam guidance (12 Nov 2026)"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "reel",
+  "id": "reel-day02-email-leaked",
+  "topic": "Secure Yourself Day 2: check your email on Have I Been Pwned, change leaked passwords, turn on Notify me",
+  "headline": "Day 2/30: Has your email already leaked?",
+  "dm_keyword": "LEAKED",
+  "sources": [
+   "haveibeenpwned.com",
+   "Troy Hunt blog (Nov 2025)",
+   "NCSC data breach guidance"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "reel",
+  "id": "reel-free-hamper-scam",
+  "topic": "fake free Christmas hamper / giveaway on WhatsApp: rigged 'pick a box' game, share with 20 friends or 5 groups, harvests details",
+  "headline": "Scam alert: the free Christmas hamper",
+  "dm_keyword": "HAMPER",
+  "sources": [
+   "Which? fake Cadbury Christmas giveaway on WhatsApp (updated 8 Dec 2025)",
+   "Brit Brief (6 Dec 2026): M&S hamper / Cadbury WhatsApp scams, Middlesbrough Trading Standards"
+  ]
  }
 ]

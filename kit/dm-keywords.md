@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-07 | HAMPER, hamper, Hamper, hampers, 🎁 | Scam alert: free Christmas hamper (Tue 8 Dec 18:00) | toolkit/guides/2026-12-08-free-hamper-scam.pdf | to set up |
+| 2026-12-07 | LEAKED, leaked, Leaked, leak, 💧 | Day 2/30: has your email leaked? (Tue 8 Dec 12:00) | https://haveibeenpwned.com | to set up |
 | 2026-12-07 | POLICE | Scam alert: fake police call (courier fraud) | toolkit/guides/2026-12-07-fake-police-call.pdf | to set up |
 | 2026-12-07 | KEY | Day 1/30: email 2-step verification | toolkit/guides/2026-12-07-email-2-step.pdf | to set up |
 | 2026-12-06 | KEY, key, Key, keys, 🔑 | Day 1/30 email 2-step (Mon 7 Dec 12:00) | toolkit/guides/2026-12-07-email-2-step.pdf | live (switch to that reel + any word after posting) |
