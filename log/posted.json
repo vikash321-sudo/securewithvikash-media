@@ -227,5 +227,41 @@
    "Which? fake Cadbury Christmas giveaway on WhatsApp (updated 8 Dec 2025)",
    "Brit Brief (6 Dec 2026): M&S hamper / Cadbury WhatsApp scams, Middlesbrough Trading Standards"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "carousel",
+  "id": "incident-teamviewer-critical-flaw",
+  "topic": "TeamViewer CVE-2026-125690 critical (CVSS 10.0) remote code execution flaw chain fixed in 15.84.7; no exploitation seen; update or close TeamViewer",
+  "headline": "TeamViewer has fixed a flaw rated 10 out of 10 that could let attackers run code on devices using it, over the internet. No attacks seen yet. Update it today.",
+  "sources": [
+   "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "https://cyberinsider.com/teamviewer-critical-vulnerability-remote-code-execution/"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "reel",
+  "id": "reel-day03-password-manager",
+  "topic": "Secure Yourself Day 3: stop remembering passwords, get a password manager (Bitwarden free), save email password first, never lose the master password",
+  "headline": "One password for everything? Do this instead (Day 3/30)",
+  "dm_keyword": "VAULT",
+  "sources": [
+   "https://bitwarden.com/help/getting-started-mobile",
+   "https://bitwarden.com/help/forgot-master-password/"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "reel",
+  "id": "reel-ee-points-scam",
+  "topic": "fake EE points / reward points text: points expire in 3 days, fake EE login page steals your login; EE has no points programme; forward to 7726",
+  "headline": "The fake EE points text scam (UK)",
+  "dm_keyword": "POINTS",
+  "sources": [
+   "https://ee.co.uk/help/security/staying-safe-online/ee-points-program-scam",
+   "https://www.gbnews.com/tech/ee-text-message-scam",
+   "https://www.ispreview.co.uk/index.php/2026/03/bitdefender-warns-ee-uk-customers-of-reward-points-scam-texts.html"
+  ]
  }
 ]

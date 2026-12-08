@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-08 | POINTS, Points, points, ⭐ | Scam alert: fake EE points text (Wed 9 Dec 18:00) | toolkit/guides/2026-12-09-ee-points-scam.pdf | to set up |
+| 2026-12-08 | VAULT, vault, Vault, vaults, 🔐 | Day 3/30: stop remembering passwords (Wed 9 Dec 12:00) | toolkit/guides/2026-12-09-password-manager.pdf | to set up |
 | 2026-12-07 | HAMPER, hamper, Hamper, hampers, 🎁 | Scam alert: free Christmas hamper (Tue 8 Dec 18:00) | toolkit/guides/2026-12-08-free-hamper-scam.pdf | to set up |
 | 2026-12-07 | CHECKUP, checkup, Checkup, check up, ✅ | Day 2/30: run a password check (Tue 8 Dec 12:00) | toolkit/guides/2026-12-08-password-check.pdf | to set up |
 | 2026-12-07 | LEAKED | (dropped: Day 2 Have I Been Pwned reel was replaced) | — | not used |

@@ -5,6 +5,7 @@ Free, safe, official tools from our videos. Newest first. No sign-up needed here
 <!-- NEW TOOLS GO HERE (the daily run adds one line at the top of this list) -->
 | Date | Tool | What it does |
 |---|---|---|
+| 9 Dec 2026 | [Bitwarden password manager (free)](https://bitwarden.com) · [our Day 3 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-09-password-manager.pdf) | Day 3/30: stop remembering passwords: one master password, a different strong password for every account |
 | 8 Dec 2026 | [Google Password Checkup](https://passwords.google.com) · iPhone: Passwords app › Security · [our Day 2 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-08-password-check.pdf) | Day 2/30: find your leaked, reused and weak passwords and fix them |
 | 7 Dec 2026 | [Google Account: 2-Step Verification](https://myaccount.google.com/security) · [Microsoft account: Security](https://account.microsoft.com/security) · [our Day 1 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-07-email-2-step.pdf) | Day 1/30: turn on 2-step verification for your email |
 | — | [Am I Hacked? The 10-Minute Check (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/Am-I-Hacked-10-minute-check.pdf) | Our one-page checklist |

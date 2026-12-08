@@ -1,0 +1,56 @@
+{
+ "title": "Scam alert: the fake EE points text (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "EE Help, 'EE points program scam' (ee.co.uk/help/security/staying-safe-online/ee-points-program-scam): 'EE is not running a points program'; EE will never let you know about points via text message or email, or request personal or financial information; forward scam texts to 7726 free.",
+  "GB News, 26 Mar 2026 (Bitdefender warning): texts say 12,739 EE reward points are about to expire in three days; the link leads to a convincing fake site built to steal your login details.",
+  "ISPreview, 25 Mar 2026: Bitdefender warns EE customers of reward points scam texts; running for months in different forms."
+ ],
+ "lines": [
+  {
+   "text": "Is this text real? Your EE points expire in three days.",
+   "caps": "Is this text *real? | Your *EE points | expire in | *three days."
+  },
+  {
+   "text": "Dave has over twelve thousand points. Free prizes, if he's quick.",
+   "caps": "Dave has over | *12,000 points. | *Free prizes, | if he's *quick."
+  },
+  {
+   "text": "He taps the link. It looks just like EE.",
+   "caps": "He *taps the link. | It looks | just like *EE."
+  },
+  {
+   "text": "It asks him to log in...",
+   "caps": "It asks him | to *log in..."
+  },
+  {
+   "text": "But EE doesn't even run a points scheme. There are no points.",
+   "caps": "But EE doesn't | even run | a *points scheme. | There are | *no points."
+  },
+  {
+   "text": "It's a fake page, built to steal your login.",
+   "caps": "It's a *fake page, | built to *steal | your login."
+  },
+  {
+   "text": "EE never texts you about points. Forward it free to seven seven two six, then delete it.",
+   "caps": "EE *never texts you | about points. | Forward it free | to *7726, | then *delete it."
+  },
+  {
+   "text": "Send this to anyone on EE.",
+   "caps": "*Send this | to anyone | on *EE."
+  },
+  {
+   "text": "Comment POINTS, and I'll send you the warning signs.",
+   "caps": "Comment *POINTS, | and I'll send you | the warning *signs."
+  },
+  {
+   "text": "Follow for more.",
+   "caps": "*Follow for more."
+  }
+ ]
+}

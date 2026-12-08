@@ -16,7 +16,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 |---|---|---|---|---|
 | 1 | Your email is the master key | Turn on 2-step verification on your main email | Google Security Checkup / Microsoft account security | 2026-12-07 (reel-day01-email-2sv, keyword KEY) |
 | 2 | Are your saved passwords leaked or reused? | Run a password check and fix the red ones | Google Password Checkup / iPhone Passwords app | 2026-12-08 (reel-day02-password-check, keyword CHECKUP) |
-| 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | |
+| 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | 2026-12-09 (reel-day03-password-manager, keyword VAULT) |
 | 4 | Can you get back in if you're locked out? | Add a recovery phone number and email to your main email account | Google Account / Microsoft account security | |
 | 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | |
 | 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | |
