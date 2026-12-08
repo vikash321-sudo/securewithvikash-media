@@ -115,6 +115,12 @@ brand mark, sticker, credit), the image matches the story, the sticker number ma
   checklist), but the link goes by comment-to-DM / bio, never in the caption. Add the day's tool to the top of
   `toolkit/README.md` (date, linked name, one line). Caption line 1: "Day N/30 of securing yourself: <title>".
   Not every day is a tool (Vikash, 5 Dec): a day can be a short guide, a to-do or a setting; show it being done.
+  **Series reels underperform (YouTube, 8 Dec): Day 1 377 views, Day 2 "password check" 76 views in 8 h, while the
+  18:00 scam stories got 1.1-1.3K in 2-3 h.** A chore ("run a check", "Day 2/30") gives a stranger no reason to stop.
+  From 10 Dec every series reel opens as a SCAM MOMENT: frame 1 = the bad thing happening to a person (a stranger
+  logging into their email, a "your account is locked" text, money leaving the bank) with a scammer quote or
+  "Would you…?" question on screen, and only then the day's fix as the way to stop it. The `DAY N/30` pill appears
+  from 3 s, not in the first frame; the YouTube title names the threat first and keeps "Day N/30" at the end.
   Each video's DM sends ONLY that video's thing (the day's tool link, or a one-page guide made for that day), never
   the whole 30-day plan.
   When Day 30 is done, tell Vikash and propose Season 2 (don't start it on your own).
