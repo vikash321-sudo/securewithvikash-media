@@ -1,0 +1,47 @@
+[
+ {
+  "id": "incident-teamviewer-critical-flaw",
+  "image": "/home/claude/work/inc/photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · UPDATE NOW",
+  "place": "WORLDWIDE",
+  "stat": "10/10",
+  "stat_label": "SEVERITY",
+  "credit": "Photo: pixelmattic / CC BY 2.0",
+  "date": "8 DEC 2026",
+  "headline": "TeamViewer has fixed a flaw rated 10 out of 10 that could let attackers run code on devices using it, over the internet. No attacks seen yet. Update it today.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On 7 December, TeamViewer warned of a *critical flaw* in its remote-access apps, scored the *maximum 10.0*.",
+     "It was reported through TeamViewer's bug bounty on 4 December. *Fixes are out now.*"
+    ]
+   },
+   {
+    "title": "How an attack works",
+    "points": [
+     "It's a *chain of bugs* that could let a stranger *run code on your device* over a network.",
+     "The severity rating says it needs *no login and no click* from you.",
+     "TeamViewer says there's *no sign it has been used* in attacks yet."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Anyone with TeamViewer: the *desktop apps* (Full Client, Host, QuickSupport, Portable) and the *phone apps*.",
+     "Until updated, these devices only accept connections from people they've *connected to before*.",
+     "Check family computers too: it's often put on for *remote help*."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Update TeamViewer to *version 15.84.7* or later, and turn on *automatic updates*.",
+     "Can't update yet? *Close TeamViewer* until you can. That's TeamViewer's own advice.",
+     "Don't use it any more? *Uninstall it.* And never install it because a caller asks you to."
+    ]
+   }
+  ]
+ }
+]
