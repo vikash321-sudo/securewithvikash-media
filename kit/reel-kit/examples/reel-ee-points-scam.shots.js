@@ -98,7 +98,7 @@ export function buildShots(E) {
       kBlur(t); phone2d(540, 860, lerp(1.0, 1.08, eio(lt / d)), (g, w, h) => prizes(g, w, h, seg(lt, 0, pt + 0.6) * 0.5 + seg(lt, fr - 0.3, fr + 0.6) * 0.5, lt));
       pill('12,739 "POINTS"', 540, 330, eob(seg(lt, pt - 0.1, pt + 0.2)), '#FFD43B'); stamp('HURRY!', 540, 1330, seg(lt, qk - 0.1, qk + 0.15), 80);
     } });
-    cue(st, 'whoosh', { gain: 0.4 }); cue(st + pt, 'sparkle', { gain: 0.35 }); cue(st + qk, 'slam', { gain: 0.4 }); }
+    cue(st, 'whoosh', { gain: 0.4 }); cue(st + pt, 'sparkle', { gain: 0.35 }); }
 
   // 2 · he taps the link; it looks just like EE (close-up tap, then the page)
   { const st = cut(2), tp = Wd('taps', 2) - st, lk = Wd('looks', 2) - st - 0.08;
@@ -115,7 +115,7 @@ export function buildShots(E) {
       kBlur(t); phone2d(540, 860, lerp(1.02, 1.14, eio(lt / d)), (g, w, h) => loginPg(g, w, h, seg(lt, 0.1, en)));
       pill('ENTER YOUR LOGIN', 540, 330, eob(seg(lt, 0.1, 0.4)), '#FFFFFF');
     } });
-    for (let i = 0; i < 10; i++) cue(st + 0.15 + i * 0.13, 'tock', { gain: 0.25 }); cue(Le(3) + 0.02, 'drop', { dur: 0.6 }); }
+    for (let i = 0; i < 10; i++) cue(st + 0.15 + i * 0.13, 'tock', { gain: 0.25 }); }
 
   // 4 · reveal: EE doesn't run a points scheme. There are no points.
   { const st = cut(4), sc = Wd('scheme', 4) - st, np = Wd('there', 4) - st - 0.08;
@@ -124,7 +124,7 @@ export function buildShots(E) {
       else { kBlur(t); phone2d(540, 860, 1.06, (g, w, h) => loginPg(g, w, h, 1, seg(lt, np + 0.25, np + 0.6))); stamp('NO POINTS', 540, 1340, seg(lt, np + 0.35, np + 0.6), 90); }
       pill('SOURCE: EE HELP PAGE', 540, 330, eob(seg(lt, sc - 0.1, sc + 0.2)), '#FFFFFF');
     } });
-    cue(st + sc, 'slam', { gain: 0.6 }); cue(st + np + 0.35, 'thud', { gain: 0.7 }); }
+    }
 
   // 5 · fake page, built to steal your login: the email + password fly off the phone to a scammer's laptop
   { const st = cut(5), stl = Wd('steal', 5) - st;

@@ -167,17 +167,17 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
   2. **A person and a moment:** "Sarah's phone buzzes at 11pm…" beats "Scammers send texts". Second person ("you")
      for the hook, a named character for the story.
   3. **Escalation with a turn:** normal → something feels off → the twist ("But it wasn't her bank.").
-  4. **Gaps:** 2-3 real silences per reel. Put `[pause]` (or `[long pause]` once) in the ElevenLabs text right before
-     each reveal, AND a `{"type": "drop", "dur": 0.8}` cue in data/cues.json at that moment, so the music cuts out and
-     comes back with a hit on the reveal. Hold the visual still (or push in slowly) during the gap.
-  5. **Vary the voice (eleven_v4 audio tags, a tag holds until the next one):** `[curious]` or `[cautiously]` for the
-     set-up, `[whispers]` or `[softly]` for the secret/twist line, `[dramatically]` for the reveal, `[warmly]` for
-     the fix and CTA. 3-5 tags per reel, not on every line. Short sentences. Fragments are fine. "Then… nothing."
-  6. **Pace changes:** fast, punchy hook and escalation; SLOW on the reveal (ellipses, short words); brisk fix.
+  4. **No drama sounds (Vikash, 7 Dec, repeated 8 Dec: "we already dropped the idea of drama sound").** No music
+     drops or cut-outs, no `[pause]` silences added for effect, no slam / alarm / thud / riser / hit cues, and no
+     `drop` cues in data/cues.json. Soft whoosh, pop, tock, zip and sparkle on cuts are fine. The story carries the
+     suspense, not the sound.
+  5. **Calm voice:** start the ElevenLabs text with `[calmly]` and use `[warmly]` for the fix and CTA. Never
+     `[whispers]`, `[dramatically]`, `[cautiously]` or `[pause]`. Short sentences, spoken like a friend.
+  6. **Pace:** steady and clear; atempo at most 1.05 (a faster take sounds rushed). If the take runs long, cut a line.
   Read the script out loud in your head before generating: if any 3 lines in a row sound the same, rewrite one.
-  Example: "[curious] Your phone buzzes. A parcel, held at the depot. [cautiously] You tap the link… it looks
-  exactly like Royal Mail. [pause] [whispers] But look at the address bar. [dramatically] royal-mail-redelivery-
-  dot-info. [warmly] Real Royal Mail never texts you a payment link."
+  Example: "[calmly] Your phone buzzes. A parcel, held at the depot. You tap the link. It looks exactly like Royal
+  Mail. But look at the address bar: royal-mail-redelivery-dot-info. [warmly] Real Royal Mail never texts you a
+  payment link."
 - **What our own data says (7 Dec, first 9 reels).** People leave after 5-10 s of a 40 s reel (10-25% watched), and
   on TikTok it got worse over the week. The two "Would you…?" question hooks (USB stick, WhatsApp code) had the
   longest watch time and the most comments on Instagram AND TikTok. On YouTube the winners were concrete everyday UK
@@ -189,7 +189,7 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
   2. **Name the scam and say UK** in the on-screen text, the TikTok caption and the YouTube title ("UK parking QR code
      scam", "Fake Royal Mail text UK"). People search TikTok and YouTube for scams by name.
   3. **Shorter: 25-32 s, 65-80 words.** Keep the story, the open loop and the fix, but only ONE escalation beat and
-     1-2 pauses (not 3). Cut every line that repeats the hook.
+     no added pauses. Cut every line that repeats the hook.
 - **Fake police call reel, YouTube Studio, first 2.5 h (7 Dec): our best start ever.** 1,152 views, 54.2% stayed to
   watch (best yet), 24 likes. It opened on the scammer's own words, "This is the police. Your bank card has been
   cloned." So a **quoted scammer line on screen in frame 1 works as well as a "Would you…?" question**: use either.
@@ -205,8 +205,8 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
      as spam); Facebook the guide link; TikTok the one-line fix itself (TikTok comment links aren't clickable).
 - **Length:** 25-32 s (was 28-40 s until 8 Dec). (TikTok Creator Rewards only pays for videos over 1 minute and needs 10k followers; we
   switch one reel a day to 61-70 s once we are close to 10k AND the ElevenLabs plan has room. Not yet.)
-- **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice, adds a hit on frame 1 and a
-  riser into the CTA). Copy `SKILL/reel-kit/tools/mix.py` over the project's `tools/mix.py` before mixing.
+- **Music:** `"music": "cyber"` (the SecureWithVikash pulse; it ducks under the voice; no hook hit and no riser
+  since 8 Dec). Copy `SKILL/reel-kit/tools/mix.py` over the project's `tools/mix.py` before mixing.
 - **Credits:** the ElevenLabs Starter plan is 40,000 credits a month, about 2 reels a day. Never generate a voice
   twice for the same reel unless the first one is unusable, and never generate music or sound effects with ElevenLabs.
 **Topic:** pick by TOMORROW's weekday (UK time), from the theme list; never a topic in the log.
@@ -231,7 +231,7 @@ in script.json "sources". Numbers written as words.
 4. In script.json set `"voice": "elevenlabs:Miles"`, music `"cyber"`. Do NOT run voice.py/words.py.
    Better timing (6 Dec): `creative_get_flow_run_status` returns per-word timestamps; take each line's first-word start and
    last-word end and run `python3 SKILL/scripts/el_align.py <project> <tempo> '[[s,e],...]'` instead of vo_lines.py. If the take
-   is over 32 s, speed it up slightly with `ffmpeg -af atempo=1.05-1.13` (pass the same tempo). 2D overlays (series pill,
+   is over 32 s, speed it up slightly with `ffmpeg -af atempo=1.02-1.05` (or cut a line) (pass the same tempo). 2D overlays (series pill,
    phone mock-up, laptop-screen card, comment card, tick/cross rows, stamps) are in `SKILL/reel-kit/deep-dive/core/ui2d.js`;
    laptop screens are unreadable in 3D close-ups in 9:16, so show them as a 2D screen card over an over-the-shoulder shot.
 Fallback if ElevenLabs is unreachable or out of credits (likely at the end of a month): use the free local Kokoro

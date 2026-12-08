@@ -137,7 +137,7 @@ def music_tension():
 
 def music_cyber():
     """SecureWithVikash bed (script.json "music": "cyber"): 112 BPM dark synth pulse, soft kick, offbeat hats,
-    16th-note bass in A minor (Am F Dm E), airy pad, a riser into the last 4 s. Sits under a narrator."""
+    16th-note bass in A minor (Am F Dm E), airy pad, no riser or hits (calm). Sits under a narrator."""
     bpm = 112; beat = 60 / bpm; six = beat / 4; bar = beat * 4
     roots = [110.0, 87.3, 73.4, 82.4]; pads = [[220, 261.6, 329.6], [174.6, 220, 261.6], [146.8, 174.6, 220], [164.8, 207.7, 246.9]]
     x = np.zeros(N); nb = int(np.ceil(DUR / bar)) + 1
@@ -160,8 +160,7 @@ def music_cyber():
             if q in (0, 2) and i + len(kick) < N: x[i:i + len(kick)] += kick * 0.55
             j = st + int((q + 0.5) * beat * SR)
             if j + len(hat) < N: x[j:j + len(hat)] += hat * 0.10
-    rs = int(max(0, DUR - 4.0) * SR); rn = min(N - rs, int(3.0 * SR))           # riser before the CTA
-    if rn > 0: x[rs:rs + rn] += bp(noise(rn / SR), 800, 6000) * np.linspace(0, 1, rn) ** 2 * 0.12
+    # (no riser before the CTA: Vikash dropped the drama sounds, 7 Dec)
     x = lp(x, 9000); fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo)
     return x / (np.abs(x).max() + 1e-9) * fade
 
@@ -204,8 +203,7 @@ if mus and mus != 'none':
         m *= menv[:, None]
     mix += m
 # effects
-if mus == 'cyber':                                                           # hook hit on frame 1
-    hit = slam(); hit = lp(hit, 5000) / (np.abs(hit).max() + 1e-9) * db(-14); mix[:len(hit)] += np.stack([hit, hit], 1)[:N]
+# (no hook hit on frame 1: Vikash dropped the drama sounds, 7 Dec)
 for c in cj['cues']:
     if c['type'] == 'drop':                                                       # the music comes back with a hit
         if c.get('hit', True):

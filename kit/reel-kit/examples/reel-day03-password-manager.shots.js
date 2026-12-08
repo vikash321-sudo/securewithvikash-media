@@ -125,7 +125,7 @@ export function buildShots(E) {
       typing(0); scr(lt, d, (g, w, h) => leak(g, w, h, Math.min(lt, lk + 0.3)));
       pill('ONE SHOP GETS HACKED', 540, 330, eob(seg(lt, 0.1, 0.4)), '#FF8A8A'); stamp('LEAKED', 540, 1260, seg(lt, lk, lk + 0.25), 90);
     } });
-    cue(st, 'whoosh', { gain: 0.4 }); cue(st + lk, 'alarm', { dur: 0.6, gain: 0.25 }); cue(Le(2) + 0.02, 'drop', { dur: 0.6 }); }
+    cue(st, 'whoosh', { gain: 0.4 }); }
 
   // 3 · criminals try it on his email. And his bank. (sign-ins succeed, then every tile goes red)
   { const st = cut(3), em = Wd('email', 3) - st, bk = Wd('bank', 3) - st - 0.08;
@@ -135,7 +135,7 @@ export function buildShots(E) {
       else { const l2 = lt - bk; if (l2 < 1.2) scr(l2, 1.2, (g, w, h) => tryLogin(g, w, h, 'MyBank', seg(l2, 0, 0.7), '#2E9E5B')); else { blurRoom(t); siteGrid(1, { hub: 1, red: () => true }); } }
       pill('CRIMINALS TRY IT EVERYWHERE', 540, 330, eob(seg(lt, 0.05, 0.35)), '#FF8A8A', 'rgba(12,14,20,0.8)', 50);
     } });
-    cue(st, 'slam', { gain: 0.5 }); cue(st + em, 'pop', { gain: 0.5 }); cue(st + bk, 'whoosh', { gain: 0.4 }); cue(st + bk + 0.6, 'thud', { gain: 0.6 }); cue(st + bk + 1.2, 'slam', { gain: 0.4 }); }
+    cue(st + em, 'pop', { gain: 0.5 }); cue(st + bk, 'whoosh', { gain: 0.4 }); }
 
   // 4 · Day three: get a password manager, like free Bitwarden
   { const st = cut(4), dy = Wd('day', 4) - st, bw = Wd('bitwarden', 4) - st - 0.15;
@@ -144,7 +144,7 @@ export function buildShots(E) {
       if (lt < bw) { const k = seg(lt, 0.1, 0.6); face(lt + 1, d + 1, { spine: [6 - 6 * k, 0, 0], head: [8 - 10 * k, 0, 0] }); titleCard('DAY 3', 'GET A PASSWORD MANAGER', seg(lt, dy - 0.1, dy + 0.3), GREEN, 1000); }
       else { blurRoom(t); phone2d(540, 860, 1.0, (g, w, h) => store(g, w, h, seg(lt, bw + 0.3, d))); pill('BITWARDEN · FREE', 540, 330, eob(seg(lt, bw, bw + 0.3)), '#7CE0A3'); }
     } });
-    cue(st, 'whoosh', { gain: 0.5 }); cue(st + dy, 'thud', { gain: 0.6 }); cue(st + bw, 'whoosh', { gain: 0.4 }); cue(st + bw + 0.5, 'pop', { gain: 0.5 }); }
+    cue(st, 'whoosh', { gain: 0.5 }); cue(st + bw, 'whoosh', { gain: 0.4 }); cue(st + bw + 0.5, 'pop', { gain: 0.5 }); }
 
   // 5 · set one strong master password. Tap Add, then Login, save your email.
   { const st = cut(5), tp = Wd('tap', 5) - st - 0.08, ad = Wd('add', 5) - st, lg = Wd('login', 5) - st, sv = Wd('save', 5) - st;
@@ -164,7 +164,7 @@ export function buildShots(E) {
       if (lt < bw) { phone2d(540, 860, 1.0, (g, w, h) => vault(g, w, h, lerp(1, 64, eo(seg(lt, 0, bw))))); pill('NEVER LOSE THE MASTER ONE', 540, 330, eob(seg(lt, 0.4, 0.7)), '#FFD43B'); }
       else { phone2d(540, 860, 1.02, (g, w, h) => forgot(g, w, h, seg(lt, bw, bw + 0.6))); pill("BITWARDEN CAN'T RESET IT", 540, 330, eob(seg(lt, bw + 0.2, bw + 0.5)), '#FF8A8A'); }
     } });
-    for (let i = 0; i < 8; i++) cue(st + 0.1 + i * 0.12, 'tock', { gain: 0.25 }); cue(st + bw, 'whoosh', { gain: 0.4 }); cue(st + bw + 0.3, 'slam', { gain: 0.5 }); }
+    for (let i = 0; i < 8; i++) cue(st + 0.1 + i * 0.12, 'tock', { gain: 0.25 }); cue(st + bw, 'whoosh', { gain: 0.4 }); }
 
   // 7 · comment VAULT (+ the send prompt on screen)
   { const st = cut(7), ky = Wd('vault', 7) - st;
@@ -183,7 +183,7 @@ export function buildShots(E) {
         ctx.fillStyle = 'rgba(255,255,255,0.96)'; ctx.shadowColor = 'rgba(0,0,0,0.3)'; ctx.shadowBlur = 40; ctx.beginPath(); ctx.roundRect(90, y - 230, 900, 460, 46); ctx.fill(); ctx.shadowBlur = 0;
         T(ctx, 'TOMORROW · DAY 4', 540, y - 120, 66, INK, 900, 'center'); T(ctx, 'LOCKED OUT?', 540, y + 10, 84, GREEN, 900, 'center'); T(ctx, 'HOW TO GET BACK IN', 540, y + 115, 66, GREEN, 900, 'center'); ctx.restore(); }
     } });
-    cue(st, 'whoosh', { gain: 0.45 }); cue(st + fr, 'thud', { gain: 0.5 }); }
+    cue(st, 'whoosh', { gain: 0.45 }); }
 
   // 9 · follow
   { const st = cut(9);

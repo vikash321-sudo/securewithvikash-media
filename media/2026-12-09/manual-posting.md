@@ -6,7 +6,7 @@ YouTube: set "Altered or synthetic content" to **Yes** (AI voice + generated vis
 Comment keywords (must be live in LinktoDM before each slot): **VAULT** (12:00) and **POINTS** (18:00). Setup: [dm-setup.md](dm-setup.md)
 
 ## Reel 1: Day 3/30 — Stop remembering passwords (12:00)
-MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-09/reel-day03-password-manager.mp4
+MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-09/reel-day03-password-manager-calm.mp4
 
 **YouTube title (upload 12:00):** One password for everything? Do this instead 🔐 Day 3/30 #Shorts
 
@@ -25,7 +25,7 @@ Video uses an AI voice and AI-generated visuals.
 Switch on "AI-generated content".
 
 ## Reel 2: Scam alert — The fake EE points text (18:00)
-MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-09/reel-ee-points-scam.mp4
+MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/2026-12-09/reel-ee-points-scam-calm.mp4
 
 **YouTube title (upload 18:00):** The fake EE points text scam (UK) 🚨 #Shorts
 
