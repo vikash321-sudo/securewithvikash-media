@@ -263,5 +263,42 @@
    "https://www.gbnews.com/tech/ee-text-message-scam",
    "https://www.ispreview.co.uk/index.php/2026/03/bitdefender-warns-ee-uk-customers-of-reward-points-scam-texts.html"
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "carousel",
+  "id": "incident-nestle-hack-claims",
+  "topic": "Nestlé investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
+  "headline": "Nestlé is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestlé emails.",
+  "sources": [
+   "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "reel",
+  "id": "reel-day04-account-recovery",
+  "topic": "Secure Yourself Day 4: add a recovery phone and recovery email (Google Security & sign-in; Microsoft Manage how I sign in) so you can get back in if locked out",
+  "headline": "Hacker changed your email password? Do this now (Day 4/30)",
+  "sources": [
+   "https://support.google.com/accounts/answer/183723",
+   "https://support.google.com/accounts/answer/7684753",
+   "https://support.microsoft.com/en-us/help/12428"
+  ],
+  "dm_keyword": "RECOVER"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "reel",
+  "id": "reel-phone-upgrade-scam",
+  "topic": "fake mobile network upgrade call: caller poses as your network, takes details, orders a phone in your name, asks you to post the 'wrong phone' back; hang up and call the official number; never read out codes (Home Office: up 85% in 2026)",
+  "headline": "The fake phone upgrade call scam (UK)",
+  "sources": [
+   "https://www.gov.uk/government/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud",
+   "https://www.actionfraud.police.uk/alert/alert-mobile-phone-upgrade-fraud",
+   "https://www.cifas.org.uk/newsroom/mobile-phone-scam"
+  ],
+  "dm_keyword": "UPGRADE"
  }
 ]

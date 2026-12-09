@@ -1,0 +1,25 @@
+{
+ "title": "Scam alert: the fake phone upgrade call (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Home Office / GOV.UK, 25 Nov 2026, 'Home Office and mobile networks dial up the fight against fraud': fraudsters pose as mobile providers with fake offers, discounted handsets and free or upgraded devices; Cifas: more than 15,000 cases of mobile provider impersonation fraud this year, 58 a day, up 85% on 2025, losses over £32 million; advice: hang up and contact your provider using the official website or app; never share a password or one-time passcode over the phone.",
+  "Action Fraud alert 'Mobile phone upgrade fraud': fraudsters cold call offering non-existent upgrades, ask for personal and financial details, then order a new handset from a genuine provider using the victim's details and intercept it or send it to another address.",
+  "Cifas, 'Cifas warns consumers of mobile phone scam': the phone that arrives is not the one promised (ordered with the victim's details); the fraudster then calls saying the wrong phone was sent and asks for it to be posted back to an address that is not the company's; the new phone never arrives."
+ ],
+ "lines": [
+  {"text": "Would you take this? Half-price upgrade, from your network.", "caps": "Would you *take this? | *Half-price | upgrade, | from your *network."},
+  {"text": "Sam says yes, and gives his details.", "caps": "Sam says *yes, | and gives | his *details."},
+  {"text": "A box arrives. Wrong phone. They call: post it back to us.", "caps": "A *box arrives. | *Wrong phone. | They *call: | post it *back | to us."},
+  {"text": "But it wasn't his network. They ordered that phone in his name.", "caps": "But it *wasn't | his network. | They ordered | that phone | in *his name."},
+  {"text": "Got a call like this? Hang up, and call your network on its official number.", "caps": "Got a call | like *this? | *Hang up, | and call your network | on its *official number."},
+  {"text": "Never read out a code or password.", "caps": "*Never read out | a *code | or password."},
+  {"text": "Send this to someone due an upgrade.", "caps": "*Send this | to someone | due an *upgrade."},
+  {"text": "Comment UPGRADE, and I'll send you the warning signs.", "caps": "Comment *UPGRADE, | and I'll send you | the warning *signs."},
+  {"text": "Follow for more.", "caps": "*Follow for more."}
+ ]
+}

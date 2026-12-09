@@ -1,0 +1,26 @@
+{
+ "title": "Day 4/30: Can you get back in if you're locked out? (recovery phone + email)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Google Account Help, 'Set up recovery options' (support.google.com/accounts/answer/183723): Go to your Google Account > Security & sign-in > under 'How you sign in to Google' > Recovery phone / Recovery email; a recovery phone can be used to send you a code to get into your account if you're ever locked out, and to tell you about suspicious activity.",
+  "Google Account Help, 'Avoid getting locked out of your Google Account' (support.google.com/accounts/answer/7684753): add a recovery phone and recovery email (different from the one you sign in with) in case your password is forgotten, your phone is lost or your account is hacked.",
+  "Microsoft Support, 'Microsoft account security info & verification codes' (support.microsoft.com/help/12428): sign in at account.microsoft.com/security > Manage how I sign in > Add a new way to sign in or verify; keep the phone numbers and email addresses you use to verify sign-in up to date."
+ ],
+ "lines": [
+  {"text": "Someone changed your email password. Can you get back in?", "caps": "Someone *changed | your email | *password. | Can you get | *back in?"},
+  {"text": "Priya can't. Her old number's gone. No backup email.", "caps": "Priya *can't. | Her old number's | *gone. | No backup | *email."},
+  {"text": "So the hacker keeps her inbox, and every reset link in it.", "caps": "So the hacker | keeps her *inbox, | and every | *reset link | in it."},
+  {"text": "Day four: add a recovery phone and email.", "caps": "*Day four: | add a | *recovery phone | and *email."},
+  {"text": "On Google: Security and sign-in, then Recovery phone, and Recovery email.", "caps": "On *Google: | *Security | and sign-in, | then Recovery *phone, | and Recovery *email."},
+  {"text": "On Microsoft: Security, then Manage how I sign in.", "caps": "On *Microsoft: | *Security, | then *Manage | how I sign in."},
+  {"text": "Locked out? Now the code comes to you.", "caps": "Locked *out? | Now the *code | comes to *you."},
+  {"text": "Comment RECOVER, and I'll send you the steps.", "caps": "Comment *RECOVER, | and I'll send you | the *steps."},
+  {"text": "Tomorrow, Day five: two-step on everything that matters.", "caps": "Tomorrow, *Day five: | *two-step | on everything | that *matters."},
+  {"text": "Follow so you don't miss it.", "caps": "*Follow | so you don't miss it."}
+ ]
+}
