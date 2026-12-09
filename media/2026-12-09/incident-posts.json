@@ -1,0 +1,48 @@
+[
+ {
+  "id": "incident-nestle-hack-claims",
+  "image": "/home/claude/work/inc/photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "WORLDWIDE",
+  "stat": "988K",
+  "stat_label": "CLAIMED",
+  "credit": "Photo: Ron Cogswell / CC BY 2.0",
+  "date": "9 DEC 2026",
+  "headline": "Nestlé is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestlé emails.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On 7 December, Nestlé said it is investigating *a possible cyber incident* and has called in outside experts.",
+     "A group called Emperador *claims* it took 51 GB of files. It demands *$80 million* in crypto.",
+     "Nestlé says it has seen *no impact on operations*. The theft is *not confirmed*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Both groups *claim* the data came from Nestlé's *Microsoft sign-in accounts* (Azure AD / Entra).",
+     "That's the system staff and visitors use to *log in to work apps*.",
+     "Nestlé hasn't said how, or whether, anyone got in."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "The claims are about *staff, guests and partners*, not people who buy Nestlé products.",
+     "Claimed data: *names, work emails, phone numbers* and job titles. One group also claims ID photos.",
+     "A sample was posted online. Nestlé *hasn't confirmed it*."
+    ]
+   },
+   {
+    "title": "What you should do now",
+    "points": [
+     "Work with Nestlé or visited one of its offices? Expect *convincing fake emails* that use your real name and job.",
+     "Don't open links or attachments about *invoices, payments or password resets*. Check by phone first.",
+     "Never share a *sign-in code*. Report scam emails to *report@phishing.gov.uk*."
+    ]
+   }
+  ]
+ }
+]
