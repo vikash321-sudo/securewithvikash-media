@@ -71,7 +71,7 @@
   "id": "reel-qr-code-parking-scam",
   "topic": "quishing: fake QR code stickers on car park pay machines",
   "sources": [
-   "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
+   "Action Fraud via Which? / The Independent 2025: ~\u00a33.5m lost, Apr 2024-Apr 2025, car parks most common"
   ],
   "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
  },
@@ -134,7 +134,7 @@
   "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
   "headline": "Is that Christmas bargain shop real?",
   "sources": [
-   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
+   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (\u00a318.3m, avg \u00a31,278, 1 Nov 2025-31 Jan 2026)",
    "Which? Dec 2023 (80-90% off bait)"
   ]
  },
@@ -268,8 +268,8 @@
   "date": "2026-12-09",
   "kind": "carousel",
   "id": "incident-nestle-hack-claims",
-  "topic": "Nestlé investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
-  "headline": "Nestlé is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestlé emails.",
+  "topic": "Nestl\u00e9 investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
+  "headline": "Nestl\u00e9 is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestl\u00e9 emails.",
   "sources": [
    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
    "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/"
@@ -300,5 +300,42 @@
    "https://www.cifas.org.uk/newsroom/mobile-phone-scam"
   ],
   "dm_keyword": "UPGRADE"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "carousel",
+  "id": "incident-hargreaves-lansdown-breach",
+  "topic": "Hargreaves Lansdown cyber attack (9 Dec): some clients' names, dates of birth, NI numbers, contact details and balances obtained; money, bank details, passwords not taken; ICO assessing; how attackers got in not disclosed (AI chatbot reports unconfirmed); expect scam calls",
+  "headline": "Hargreaves Lansdown says hackers obtained some clients' names, dates of birth, National Insurance numbers and balances. It says money is safe and passwords weren't taken. Expect scam calls.",
+  "sources": [
+   "https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack",
+   "https://breachnews.com/breaches/hargreaves-lansdown-data-breach/"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "reel",
+  "id": "reel-day05-2fa-everything",
+  "topic": "Secure Yourself Day 5: turn on 2-step verification on everything that matters (Amazon, PayPal, socials); 2FA Directory shows which sites support it; authenticator app beats a text",
+  "headline": "Someone has your Amazon password. Now what? (Day 5/30)",
+  "sources": [
+   "https://github.com/2factorauth/twofactorauth",
+   "https://2fa.directory"
+  ],
+  "dm_keyword": "LOCK"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "reel",
+  "id": "reel-hotel-booking-scam",
+  "topic": "fake hotel booking message / reservation hijack: hotel's booking account hacked, guests messaged (even in the booking app) with real name, dates and booking number to 'confirm' card or lose booking; fake payment page; Booking.com never asks for card details by message; call the hotel on a number you find yourself; bank 159",
+  "headline": "The fake hotel booking message scam (UK)",
+  "sources": [
+   "https://www.which.co.uk/news/article/why-you-cant-trust-that-booking.com-message-aNQwx7T2ltWs",
+   "https://www.booking.com/articles/avoid-hotel-scams.en-gb.html",
+   "https://us.norton.com/blog/online-scams/reservation-hijacking-scam",
+   "https://londonstreets.uk/langham-hotel-whatsapp-scam-warning"
+  ],
+  "dm_keyword": "HOTEL"
  }
 ]

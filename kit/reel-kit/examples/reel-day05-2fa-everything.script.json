@@ -1,0 +1,25 @@
+{
+ "title": "Day 5/30: Someone has your password. What stops them? (2-step on everything)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "2FA Directory (2factorauth/twofactorauth on GitHub, README): 'a directory of websites and services that support two-factor authentication (2FA)'; 'You can either open one category at a time or use the search function to look up a website'; each entry links to the site's own 2FA documentation.",
+  "2FA Directory entries: Amazon (sms, call, totp; 'Enabling on Amazon.com activates 2FA on other regional Amazon sites, such as UK'), PayPal (sms, totp, security key, PayPal app), Instagram (sms, totp), Facebook (sms, totp, security key), TikTok (totp, sms, email).",
+  "NCSC Cyber Aware / 2-step verification guidance (ncsc.gov.uk): 2-step verification stops criminals getting into your accounts even if they know your password; turn it on for email first, then other important accounts; authenticator apps are a good option. (ncsc.gov.uk could not be fetched from the run's network today; wording checked against the series plan written from it on 5 Dec.)"
+ ],
+ "lines": [
+  {"text": "Someone has your Amazon password. What stops them logging in?", "caps": "Someone has | your Amazon *password. | What *stops them | logging *in?"},
+  {"text": "For Tom, nothing. They order a laptop, to a new address.", "caps": "For Tom, | *nothing. | They order | a *laptop, | to a new *address."},
+  {"text": "Day five: turn on two-step on everything that matters.", "caps": "*Day five: | turn on | *two-step | on everything | that *matters."},
+  {"text": "Now a stolen password isn't enough. They'd need the code from your phone.", "caps": "Now a stolen | password | isn't *enough. | They'd need | the *code | from your *phone."},
+  {"text": "Start with Amazon, PayPal and your socials.", "caps": "Start with *Amazon, | *PayPal | and your *socials."},
+  {"text": "Not sure where? Search the site on 2FA Directory.", "caps": "Not sure *where? | Search the site | on *2FA Directory."},
+  {"text": "Comment LOCK, and I'll send you the steps.", "caps": "Comment *LOCK, | and I'll send you | the *steps."},
+  {"text": "Tomorrow, Day six: automatic updates.", "caps": "Tomorrow, | *Day six: | automatic *updates."},
+  {"text": "Follow so you don't miss it.", "caps": "*Follow | so you don't miss it."}
+ ]
+}

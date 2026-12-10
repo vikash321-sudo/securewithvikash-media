@@ -1,0 +1,25 @@
+{
+ "title": "Scam alert: the fake hotel booking message (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Which?, 'Scam alert: why you can't trust that Booking.com message': scammers posing as your accommodation ask you to verify payment details to 'secure your booking' / avoid your stay being cancelled; the most convincing appear as messages when you log in to the Booking.com platform; Booking.com would never ask a customer to share payment information via email, chat messages, text messages or phone; any message asking you to do this is a scam.",
+  "Norton, 'Reservation Hijack scams' (May 2026): targeted phishing that uses real hotel reservation details (via email, SMS, WhatsApp or the booking platform's own messaging); criminals compromise hotel/partner accounts after phishing hotel staff; victims are sent to a payment page that appears legitimate.",
+  "Booking.com, 'How to avoid hotel scams' (15 Jul 2026): never click on links or make payments requested by an email or message claiming to be from the platform or the property; contact the hotel directly using its official phone number or email.",
+  "Langham hotel London warning reported 9 Dec 2026 (London Streets): fraudsters messaging guests on WhatsApp with real booking details asking them to confirm card details."
+ ],
+ "lines": [
+  {"text": "Is this real? Confirm your card, or your hotel booking is cancelled.", "caps": "Is this *real? | Confirm | your *card, | or your hotel booking | is *cancelled."},
+  {"text": "It has Emma's real name, dates and booking number.", "caps": "It has Emma's | *real name, | *dates | and booking *number."},
+  {"text": "It's inside the booking app, so she taps the link.", "caps": "It's *inside | the booking app, | so she *taps | the link."},
+  {"text": "But the hotel's account was hacked. The page is fake, and her card goes to a scammer.", "caps": "But the hotel's | account | was *hacked. | The page | is *fake, | and her card | goes to a *scammer."},
+  {"text": "Booking.com says it will never ask for card details by message.", "caps": "Booking.com says | it will *never | ask for | *card details | by *message."},
+  {"text": "Got one? Don't tap. Call the hotel on a number you find yourself.", "caps": "Got *one? | Don't *tap. | Call the *hotel | on a number | you find *yourself."},
+  {"text": "Comment HOTEL, and I'll send you the warning signs.", "caps": "Comment *HOTEL, | and I'll send you | the warning *signs."},
+  {"text": "Follow for more.", "caps": "*Follow for more."}
+ ]
+}
