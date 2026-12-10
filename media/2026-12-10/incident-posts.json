@@ -1,0 +1,46 @@
+[
+ {
+  "id": "incident-hargreaves-lansdown-breach",
+  "image": "incident-photo.jpg (Philip Halling, CC BY-SA 2.0, Wikimedia Commons: Hargreaves_Lansdown_-_geograph.org.uk_-_2174741.jpg)",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "UK",
+  "credit": "Photo: Philip Halling / CC BY-SA 2.0",
+  "date": "9 DEC 2026",
+  "headline": "Hargreaves Lansdown says hackers obtained some clients' names, dates of birth, National Insurance numbers and balances. It says money is safe and passwords weren't taken. Expect scam calls.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On 9 December, investment platform *Hargreaves Lansdown* (HL) said it was hit by a *cyber attack*.",
+     "It says *some client data* was taken. It hasn't said *how many* of its 2 million+ clients.",
+     "The *ICO*, the UK's data watchdog, says it is *assessing* HL's breach report."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "HL *hasn't said* how the attackers got in, or when it started.",
+     "Some reports say its *AI chatbot* may have been targeted. HL *hasn't confirmed* that.",
+     "*No hacker group* has claimed the attack so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Taken: *names, dates of birth, National Insurance numbers*, contact details and *account balances*.",
+     "Not taken, HL says: *bank details, ID documents, passwords* or Secure Numbers.",
+     "HL says client *money and investments are safe*. Affected clients get *free credit monitoring*."
+    ]
+   },
+   {
+    "title": "What you should do now",
+    "points": [
+     "HL client? Expect *scam calls and emails* that know your details, even your balance.",
+     "HL says it will *never* ask for your Secure Number, ask you to *move money* or share your screen.",
+     "Check any message in the *HL app*, not via links. Report scam emails to *report@phishing.gov.uk*."
+    ]
+   }
+  ]
+ }
+]
