@@ -178,3 +178,31 @@ export function cashEnvelope() {
   for (let i = 0; i < 3; i++) g.add(box(0.16, 0.012, 0.075, std('#6DAE6A', 0.6), -0.02 + i * 0.012, 0.012 + i * 0.008, 0));
   return g;
 }
+
+// ═════════ CAR + SMS BLASTER (added 11 Dec 2026 for the fake phone mast reel) ═════════
+/** a small hatchback (pivot on the ground at its centre, nose to +x, ~3.9 m long) with an SMS blaster box on the back seat.
+ *  .xray(k, xmat): 0 = real car, 1 = cyan glass body with the blaster glowing red inside. .blaster = the box (Group) */
+export function car(col = '#3E6FB0') {
+  const g = new THREE.Group(), paint = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.35, clearcoat: 1, clearcoatRoughness: 0.15 });
+  const bodyGeo = mesh((p) => smin(rbox(p, [0, 0.52, 0], [1.9, 0.3, 0.82], 0.16), rbox(p, [-0.25, 0.98, 0], [1.15, 0.26, 0.74], 0.2), 0.12), [[-2.05, 0.15, -0.95], [2.05, 1.32, 0.95]], 0.035);
+  const body = sh(new THREE.Mesh(bodyGeo, paint)); g.add(body);
+  const glass = new THREE.MeshPhysicalMaterial({ color: '#1C2836', roughness: 0.08, metalness: 0.3, clearcoat: 1 });
+  const win = (w, h, x, y, z, ry = 0) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), glass); m.position.set(x, y, z); m.rotation.y = ry; g.add(m); return m; };
+  const wins = [win(0.95, 0.36, -0.15, 1.0, 0.751), win(0.95, 0.36, -0.15, 1.0, -0.751, Math.PI), win(0.62, 0.34, -1.405, 1.0, 0, -Math.PI / 2), win(0.7, 0.32, 0.92, 1.0, 0, Math.PI / 2)];
+  wins[3].rotation.x = 0; wins[3].position.x = 0.93;
+  const tyre = std('#1D1F22', 0.85), hub = std('#C9CED6', 0.3, { metalness: 0.8 }); const wheels = [];
+  for (const [x, z] of [[1.25, 0.78], [-1.25, 0.78], [1.25, -0.78], [-1.25, -0.78]]) { const w = new THREE.Group(); const t = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.33, 0.33, 0.22, 28), tyre)); t.rotation.x = Math.PI / 2; w.add(t); const h = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.19, 0.23, 20), hub); h.rotation.x = Math.PI / 2; w.add(h); w.position.set(x, 0.33, z); g.add(w); wheels.push(w); }
+  const lamp = (c, x, z, e) => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.1, 0.26), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: e })); m.position.set(x, 0.66, z); g.add(m); };
+  lamp('#FFF6D8', 1.95, 0.52, 0.4); lamp('#FFF6D8', 1.95, -0.52, 0.4); lamp('#C2121E', -1.95, 0.55, 0.5); lamp('#C2121E', -1.95, -0.55, 0.5);
+  const plate = canvasTex(256, 64, (c, w, h) => { c.fillStyle = '#F5D23A'; c.fillRect(0, 0, w, h); c.fillStyle = '#111'; c.font = '900 40px Inter, Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('FK23 ROB', w / 2, h / 2 + 2); });
+  const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.12), new THREE.MeshStandardMaterial({ map: plate })); pl.position.set(-1.97, 0.5, 0); pl.rotation.y = -Math.PI / 2; g.add(pl);
+  // the blaster: a grey case with four stubby antennas and a red LED, on the back seat
+  const bl = new THREE.Group(); bl.add(box(0.42, 0.2, 0.3, std('#5A6068', 0.5, { metalness: 0.4 })));
+  for (let i = 0; i < 4; i++) { const a = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.016, 0.28, 10), std('#22252A', 0.5)); a.position.set(-0.15 + i * 0.1, 0.24, 0.08 * (i % 2 ? 1 : -1)); bl.add(a); }
+  const led = new THREE.Mesh(new THREE.SphereGeometry(0.022, 12, 10), new THREE.MeshStandardMaterial({ color: '#FF2030', emissive: '#FF2030', emissiveIntensity: 3 })); led.position.set(0.12, 0.05, 0.155); bl.add(led);
+  bl.position.set(-0.55, 0.78, 0); g.add(bl);
+  const redM = new THREE.MeshStandardMaterial({ color: '#FF3B4A', emissive: '#FF1F30', emissiveIntensity: 1.6 });
+  const realMats = []; g.traverse((o) => { if (o.isMesh) realMats.push([o, o.material]); });
+  return { group: g, blaster: bl, led, wheels,
+    xray(k, xmat) { realMats.forEach(([o, m]) => { const inBl = bl.children.includes(o) || o === led; o.material = k > 0.5 && !inBl ? xmat : m; }); if (k > 0.5) bl.children.forEach((o) => { if (o.isMesh && o !== led) o.material = redM; }); } };
+}

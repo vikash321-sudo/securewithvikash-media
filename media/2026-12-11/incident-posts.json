@@ -1,0 +1,52 @@
+[
+ {
+  "id": "incident-labour-cyber-incident",
+  "image": "incident-photo.jpg (bright 3D still rendered in code: study-room laptop showing campaign tools offline; no logo, no real photo)",
+  "crop_y": 360,
+  "tag": "INCIDENT OF THE DAY · CYBER ATTACK",
+  "place": "UK",
+  "stat": "8",
+  "stat_label": "TOOLS OFFLINE",
+  "date": "9 DEC 2026",
+  "headline": "Labour has taken eight of its online campaign tools offline after a cyber incident. It is checking whether members' and supporters' details were affected. Be wary of emails about it.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On 9 December, the *Labour Party* said it is investigating a *cyber incident* affecting some of its systems.",
+     "It took *eight digital tools* offline, including *Contact Creator*, which holds members' and supporters' contact details.",
+     "Labour reported it to the *NCSC* and is notifying the *ICO*, the UK's data watchdog."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Labour *hasn't said* how the attackers got in, or when it started.",
+     "*No hacker group* has claimed the attack so far.",
+     "There's *no known link* to the Microsoft flaw the NCSC warned about the same week."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*Not confirmed yet*: Labour is checking whether any *personal data* was affected.",
+     "If it was, Labour says it will *contact people directly*.",
+     "Tools used by *members, supporters and volunteers* stay offline until it's safe."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Member or supporter? Labour told members *not to click password reset links* for its tools for now.",
+     "Expect *fake emails* about the incident. Check news on the party's *official website*, not via links.",
+     "Forward scam emails to *report@phishing.gov.uk*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.lbc.co.uk/article/labour-systems-cyber-incident-5HjdpFJ_2/",
+   "https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/",
+   "https://wisevoter.com/world/uk/2026/12/09/labour-party-investigates-suspected-systems-hack"
+  ]
+ }
+]
