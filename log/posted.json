@@ -337,5 +337,44 @@
    "https://londonstreets.uk/langham-hotel-whatsapp-scam-warning"
   ],
   "dm_keyword": "HOTEL"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "carousel",
+  "id": "incident-labour-cyber-incident",
+  "topic": "Labour Party cyber incident (confirmed 9 Dec): eight digital campaign tools taken offline incl. Contact Creator (members'/supporters' contact details); reported to NCSC, notifying ICO; whether personal data affected not yet confirmed; attack route not disclosed; members told not to click password reset links for its tools",
+  "headline": "Labour has taken eight of its online campaign tools offline after a cyber incident. It is checking whether members' and supporters' details were affected. Be wary of emails about it.",
+  "sources": [
+   "https://www.lbc.co.uk/article/labour-systems-cyber-incident-5HjdpFJ_2/",
+   "https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/",
+   "https://wisevoter.com/world/uk/2026/12/09/labour-party-investigates-suspected-systems-hack"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "reel",
+  "id": "reel-day06-auto-updates",
+  "topic": "Secure Yourself Day 6: turn on automatic updates (iPhone Settings > General > Software Update > Automatic Updates; Android Play Store > profile > Settings > Network preferences > Auto-update apps); stop tapping Later",
+  "headline": "Stop tapping \"Later\" on phone updates (Day 6/30)",
+  "sources": [
+   "https://support.apple.com/en-ie/118575",
+   "https://support.google.com/googleplay/answer/113412?hl=en-GB",
+   "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online"
+  ],
+  "dm_keyword": "UPDATE"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "reel",
+  "id": "reel-sms-blaster-scam",
+  "topic": "SMS blaster / fake phone mast in a car sends scam texts that bypass network spam filters (Waltham Cross stop, sentenced 8 Dec 2026; officers' phones got the texts); never tap links in texts, open the app; Android: switch off 2G",
+  "headline": "The fake phone mast text scam (UK)",
+  "sources": [
+   "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
+   "https://security.googleblog.com/2024/08/keeping-your-android-device-safe-from.html",
+   "https://www.kaspersky.co.uk/blog/what-are-sms-blasters-and-how-to-protect-yourself/29166",
+   "https://selectra.co.uk/mobile/news/scam-texts-sms-blaster-car-network-cannot-block-android-2g-setting"
+  ],
+  "dm_keyword": "MAST"
  }
 ]

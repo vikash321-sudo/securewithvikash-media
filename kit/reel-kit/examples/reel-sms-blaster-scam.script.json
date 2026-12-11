@@ -1,0 +1,25 @@
+{
+ "title": "Scam alert: the fake phone mast text scam (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "The Register, 9 Dec 2026, 'SMS blaster operator busted after phishing texts hit the cops who pulled him over': City of London Police DCPCU stopped Theodotus Theodotou, 47, in Waltham Cross; an SMS blaster and phones were in the car; officers' own phones began receiving the fraudulent texts; texts 'purportedly represented trusted brands'; the device imitates genuine mobile networks so nearby phones connect, forces them to 2G and injects texts that bypass the operator's SMS filtering; sentenced 8 Dec at Inner London Crown Court to 28 months suspended.",
+  "Google Security Blog, Aug 2024: SMS Blaster injection 'entirely bypasses the carrier network'; Android 12 added a user option to disable 2G, which 'completely mitigates the risk from SMS Blasters' (where the phone supports it).",
+  "Kaspersky UK blog: range roughly 500-2000 m; Android 12+ can disable 2G 'but not every vendor makes this toggle visible'; iPhone has no 2G switch, Lockdown Mode effectively disables it; don't tap links, go to the bank or delivery app directly.",
+  "Selectra UK, Nov 2026: Pixel path Settings > Network & internet > SIMs > Allow 2G (Android 12-15) / '2G network protection' (Android 16); Samsung Settings > Connections > Mobile networks; 7726 and spam filters can't see a message that never crossed the network."
+ ],
+ "lines": [
+  {"text": "This text didn't come from your network. It came from a car.", "caps": "This text | didn't come | from your *network. | It came | from a *car."},
+  {"text": "Police stopped a driver in Waltham Cross, and found a fake phone mast in his car.", "caps": "Police *stopped | a driver | in Waltham *Cross, | and found | a fake | phone *mast | in his car."},
+  {"text": "The giveaway? The officers' own phones started getting the scam texts.", "caps": "The *giveaway? | The officers' | *own phones | started getting | the scam *texts."},
+  {"text": "It tricks nearby phones into connecting, then sends texts that skip your network's spam filters.", "caps": "It *tricks | nearby phones | into *connecting, | then sends texts | that *skip | your network's | spam *filters."},
+  {"text": "So never tap a link in a text. Open the app yourself.", "caps": "So *never | tap a link | in a *text. | Open the *app | yourself."},
+  {"text": "On many Android phones, you can switch off 2G to block them.", "caps": "On many | *Android phones, | you can | switch *off 2G | to *block them."},
+  {"text": "Comment MAST, and I'll send you how.", "caps": "Comment *MAST, | and I'll | send you *how."},
+  {"text": "Follow for more.", "caps": "*Follow for more."}
+ ]
+}

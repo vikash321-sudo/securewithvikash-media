@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-11 | MAST, mast, Mast, masts, 📡 | Scam alert: texts from a fake phone mast (Sat 12 Dec 18:00) | toolkit/guides/2026-12-12-fake-phone-mast-texts.pdf | to set up |
+| 2026-12-11 | UPDATE, update, Update, updates, 🔄 | Day 6/30: let your phone update itself (Sat 12 Dec 12:00) | toolkit/guides/2026-12-12-auto-updates.pdf | to set up |
 | 2026-12-10 | HOTEL, hotel, Hotel, hotels, 🏨 | Scam alert: fake hotel booking message (Fri 11 Dec 18:00) | toolkit/guides/2026-12-11-hotel-booking-scam.pdf | to set up |
 | 2026-12-10 | LOCK, lock, Lock, locks, 🔒 | Day 5/30: 2-step on everything that matters (Fri 11 Dec 12:00) | toolkit/guides/2026-12-11-2fa-everything.pdf | to set up |
 | 2026-12-09 | UPGRADE, upgrade, Upgrade, upgrades, 📱 | Scam alert: fake phone upgrade call (Thu 10 Dec 18:00) | toolkit/guides/2026-12-10-phone-upgrade-scam.pdf | to set up |

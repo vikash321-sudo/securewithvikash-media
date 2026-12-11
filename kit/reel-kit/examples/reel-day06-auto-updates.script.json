@@ -1,0 +1,25 @@
+{
+ "title": "Day 6/30: Would you tap Later? (turn on automatic updates)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Apple Support, 'Update your iPhone or iPad' (support.apple.com/en-ie/118575): Settings > General > Software Update > Automatic Updates; with Automatically Install on, the iPhone 'downloads and installs the update overnight while charging and connected to Wi-Fi', and you are notified before it installs.",
+  "Google Play Help, 'Update your Android apps' (support.google.com/googleplay/answer/113412): Play Store > tap your profile picture > Settings > Network preferences > Auto-update apps; options include 'Update over Wi-Fi only'.",
+  "NCSC, Top tips for staying secure online (ncsc.gov.uk): 'Install updates for your devices and apps as soon as they're available' and 'Turn on automatic updates where possible.' Updates include security fixes that close weaknesses criminals use."
+ ],
+ "lines": [
+  {"text": "Would you tap Later on this?", "caps": "Would you | tap *Later | on this?"},
+  {"text": "Priya does, for three weeks.", "caps": "Priya *does, | for three *weeks."},
+  {"text": "But updates fix security holes, and criminals go after phones that skip them.", "caps": "But updates | fix security *holes, | and *criminals | go after phones | that *skip them."},
+  {"text": "Day six: let your phone update itself.", "caps": "*Day six: | let your phone | *update itself."},
+  {"text": "iPhone: Settings, General, Software Update, Automatic Updates. Switch it on.", "caps": "*iPhone: | Settings, | General, | Software *Update, | *Automatic Updates. | Switch it *on."},
+  {"text": "It installs overnight, while it charges on Wi-Fi.", "caps": "It installs | *overnight, | while it *charges | on Wi-Fi."},
+  {"text": "Android: Play Store, your picture, Settings, Network preferences, Auto-update apps.", "caps": "*Android: | Play *Store, | your *picture, | *Settings, | Network *preferences, | *Auto-update apps."},
+  {"text": "Comment UPDATE, and I'll send you the steps.", "caps": "Comment *UPDATE, | and I'll send you | the *steps."},
+  {"text": "Tomorrow, Day seven: stop WhatsApp takeovers. Follow so you don't miss it.", "caps": "Tomorrow, | *Day seven: | stop *WhatsApp | takeovers. | *Follow | so you don't miss it."}
+ ]
+}

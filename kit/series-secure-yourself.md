@@ -19,7 +19,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 3 | Stop remembering passwords | Install a password manager and save your email password | Bitwarden (free) | 2026-12-09 (reel-day03-password-manager, keyword VAULT) |
 | 4 | Can you get back in if you're locked out? | Add a recovery phone number and email to your main email account | Google Account / Microsoft account security | 2026-12-10 (reel-day04-account-recovery, keyword RECOVER) |
 | 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | 2026-12-11 (reel-day05-2fa-everything, keyword LOCK) |
-| 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | |
+| 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | 2026-12-12 (reel-day06-auto-updates, keyword UPDATE) |
 | 7 | Stop WhatsApp takeovers | Turn on WhatsApp two-step verification PIN | WhatsApp settings | |
 | 8 | That parcel text is fake | Spot scam texts and forward them | 7726 (free) | |
 | 9 | Spot a phishing email in 5 seconds | Check sender, link, urgency; report it | report@phishing.gov.uk | |
