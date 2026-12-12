@@ -1,0 +1,38 @@
+[
+ {
+  "id": "incident-ryanair-apexx-breach",
+  "image": "/tmp/claude-0/car/incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "EUROPE",
+  "stat": "500K",
+  "stat_label": "PASSENGERS",
+  "credit": "Photo: bigpresh / CC BY 2.0",
+  "date": "11 DEC 2026",
+  "headline": "Ryanair says about 500,000 passengers had their names, contact details and booking references exposed in a hack at its payment firm. No card details were taken. Watch for fake 'Ryanair' messages.",
+  "slides": [
+   {"title": "What happened", "points": [
+     "On 11 December, *Ryanair* said about *500,000 passengers* had personal details exposed.",
+     "The hack was at *Apexx*, a London-based *payment company* Ryanair uses, not Ryanair's own systems.",
+     "*Jet2* customers were hit too: about *75,000*, the Financial Times reports."]},
+   {"title": "How they got in", "points": [
+     "*Not disclosed yet*: neither Ryanair nor Apexx has said how the attackers got in.",
+     "*No hacker group* has claimed it so far.",
+     "Ryanair has *stopped using Apexx* for payments while it's sorted out."]},
+   {"title": "What was taken", "points": [
+     "Ryanair says *names, contact details and booking references* were exposed.",
+     "*No payment card details*, Ryanair says. For Jet2, the FT reports *23 people's* payment details were accessed.",
+     "Ryanair is *contacting affected customers* and protecting their bookings."]},
+   {"title": "What to do now", "points": [
+     "Expect *fake 'Ryanair' calls, emails and texts* that quote your real booking.",
+     "Never give *card details or codes* to anyone who contacts you. Check bookings in the *official app*.",
+     "Forward scam emails to *report@phishing.gov.uk* and texts to *7726*."]}
+  ],
+  "sources": [
+   "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/",
+   "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+   "https://uk.news.yahoo.com/ryanair-data-breach-affects-500-192717616.html",
+   "https://gulfnews.com/world/europe/ryanair-wizz-air-and-jet2-confirm-data-breach-linked-to-third-party-payment-1.500781020"
+  ]
+ }
+]
