@@ -71,7 +71,7 @@
   "id": "reel-qr-code-parking-scam",
   "topic": "quishing: fake QR code stickers on car park pay machines",
   "sources": [
-   "Action Fraud via Which? / The Independent 2025: ~\u00a33.5m lost, Apr 2024-Apr 2025, car parks most common"
+   "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
   ],
   "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
  },
@@ -134,7 +134,7 @@
   "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
   "headline": "Is that Christmas bargain shop real?",
   "sources": [
-   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (\u00a318.3m, avg \u00a31,278, 1 Nov 2025-31 Jan 2026)",
+   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
    "Which? Dec 2023 (80-90% off bait)"
   ]
  },
@@ -268,8 +268,8 @@
   "date": "2026-12-09",
   "kind": "carousel",
   "id": "incident-nestle-hack-claims",
-  "topic": "Nestl\u00e9 investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
-  "headline": "Nestl\u00e9 is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestl\u00e9 emails.",
+  "topic": "Nestlé investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
+  "headline": "Nestlé is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestlé emails.",
   "sources": [
    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
    "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/"
@@ -376,5 +376,46 @@
    "https://selectra.co.uk/mobile/news/scam-texts-sms-blaster-car-network-cannot-block-android-2g-setting"
   ],
   "dm_keyword": "MAST"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "carousel",
+  "id": "incident-ryanair-apexx-breach",
+  "topic": "Ryanair data breach via third-party payment provider Apexx (confirmed 11 Dec): ~500,000 passengers' names, contact details and booking references exposed; no payment info per Ryanair; Jet2 ~75,000 customers (FT, 23 with payment details accessed); route not disclosed; expect fake Ryanair calls/emails",
+  "headline": "Ryanair says about 500,000 passengers had their names, contact details and booking references exposed in a hack at its payment firm. No card details were taken. Watch for fake 'Ryanair' messages.",
+  "sources": [
+   "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/",
+   "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+   "https://uk.news.yahoo.com/ryanair-data-breach-affects-500-192717616.html",
+   "https://gulfnews.com/world/europe/ryanair-wizz-air-and-jet2-confirm-data-breach-linked-to-third-party-payment-1.500781020"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "reel",
+  "id": "reel-day07-whatsapp-pin",
+  "topic": "Secure Yourself Day 7: stop WhatsApp takeovers with two-step verification (Settings > Account > Two-step verification > Turn on; 6-digit PIN + email backup); story: code read out to a caller, account opened on scammer's phone, contacts asked for money",
+  "headline": "Would your WhatsApp open on a stranger's phone? Day 7/30",
+  "sources": [
+   "https://faq.whatsapp.com/506595211487528/?locale=en_US",
+   "https://www.malwarebytes.com/blog/news/2025/09/how-to-set-up-two-step-verification-on-your-whatsapp-account",
+   "Action Fraud WhatsApp takeover warning, 27 Mar 2023"
+  ],
+  "dm_keyword": "PIN",
+  "voice": "ElevenLabs Miles"
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "reel",
+  "id": "reel-hi-mum-scam",
+  "topic": "'Mum, I've broken my phone' / new number family impersonation scam (Ofcom festive scams warning, 26 Nov 2026, repeated 11 Dec): unknown number claims to be your child, asks for money urgently; stop and contact them on the number you already have, or ask something only they'd know",
+  "headline": "The 'Mum, I've broken my phone' scam (UK)",
+  "sources": [
+   "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/avoid-being-ho-ho-hoaxed-five-festive-scams-to-watch-out-for",
+   "https://www.aol.co.uk/articles/brits-issued-urgent-missed-delivery-153600000.html"
+  ],
+  "dm_keyword": "MUM",
+  "voice": "ElevenLabs Miles"
  }
 ]

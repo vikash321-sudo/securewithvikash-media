@@ -1,0 +1,22 @@
+{
+ "title": "Mum, I've broken my phone: the 'new number' scam (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.6, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Ofcom, 'Avoid being Ho-Ho-Hoaxed: Five festive scams to watch out for' (26 Nov 2026): 'Mum, I've broken my phone at the work Christmas party!!' A message from an unknown number might claim to be your child or another family member who has lost or broken their phone; they'll often eventually ask you to send money urgently. Advice: 'Stop and contact the person another way to make sure it really is them.'",
+  "Express / AOL and Brit Brief (11 Dec 2026) repeating Ofcom's festive warning, quoting Ofcom's Amy Jordan.",
+  "Report Fraud: reportfraud.police.uk, 0300 123 2040 (Police Scotland 101); bank fraud line 159."
+ ],
+ "lines": [
+  {"text": "Mum, I've broken my phone. This is my new number.", "caps": "*Mum, | I've broken | my *phone. | This is my | *new number."},
+  {"text": "Linda smiles. It sounds just like her son.", "caps": "Linda *smiles. | It sounds | just like | her *son."},
+  {"text": "Then: Can you send me some money? It's urgent.", "caps": "Then: | can you send me | some *money? | It's *urgent."},
+  {"text": "But her son's phone is fine. He's at work, and has no idea.", "caps": "But her son's | phone is *fine. | He's at *work, | and has | *no idea."},
+  {"text": "So if a new number says it's family, stop.", "caps": "So if a | *new number | says it's *family, | *stop."},
+  {"text": "Call them on the number you already have, or ask something only they would know.", "caps": "*Call them | on the number | you *already have, | or *ask something | only *they | would know."},
+  {"text": "Ofcom is warning about this one this Christmas.", "caps": "*Ofcom | is warning | about this one | this *Christmas."},
+  {"text": "Comment MUM, and I'll send you the checklist.", "caps": "Comment *MUM, | and I'll send you | the *checklist."},
+  {"text": "Send this to your mum. Follow for more.", "caps": "Send this | to your *mum. | *Follow | for more."}
+ ]
+}

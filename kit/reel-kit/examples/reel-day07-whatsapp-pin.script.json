@@ -1,0 +1,23 @@
+{
+ "title": "Day 7/30: Would your WhatsApp open on a stranger's phone? (two-step verification PIN)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.6, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "WhatsApp Help Center, 'About registration and two-step verification' (faq.whatsapp.com/506595211487528): manage it in WhatsApp settings > Account > Two-Step Verification; the PIN is required to access your account; 'Never share your 6-digit registration code or two-step verification PIN with anyone.'",
+  "Malwarebytes, 'How to set up two-step verification on your WhatsApp account' (Sept 2025): Settings > Account > Two-step verification > Turn on / Enable; six-digit PIN; optional email to reset a forgotten PIN; the PIN is needed when registering your number on a new device, 'stopping hackers even if they have your SMS code'.",
+  "Action Fraud (27 Mar 2023) WhatsApp takeover warning: criminals get your six-digit code, log in to your account, lock you out, then message your contacts asking for money; advice: set up two-step verification and never share the code."
+ ],
+ "lines": [
+  {"text": "Would your WhatsApp open on a stranger's phone?", "caps": "Would your | *WhatsApp open | on a *stranger's phone?"},
+  {"text": "Ben read out a six-digit code to a friendly caller.", "caps": "Ben read out | a six-digit *code | to a *friendly caller."},
+  {"text": "Seconds later, his WhatsApp opened on the scammer's phone.", "caps": "Seconds *later, | his WhatsApp | opened on the | *scammer's phone."},
+  {"text": "Then his chats asked his mum for money.", "caps": "Then his chats | asked his *mum | for *money."},
+  {"text": "Day seven: stop WhatsApp takeovers.", "caps": "*Day seven: | stop WhatsApp | *takeovers."},
+  {"text": "Settings, Account, Two-step verification, Turn on.", "caps": "*Settings, | *Account, | Two-step | *verification, | Turn *on."},
+  {"text": "Pick a six-digit PIN, and add your email as a backup.", "caps": "Pick a | six-digit *PIN, | and add your | *email | as a backup."},
+  {"text": "Now a text code alone can't open your WhatsApp.", "caps": "Now a | text code *alone | *can't open | your WhatsApp."},
+  {"text": "Comment PIN, and I'll send you the steps.", "caps": "Comment *PIN, | and I'll send you | the *steps."},
+  {"text": "Tomorrow, Day eight: that parcel text is fake. Follow so you don't miss it.", "caps": "Tomorrow, | *Day eight: | that parcel text | is *fake. | *Follow | so you don't miss it."}
+ ]
+}
