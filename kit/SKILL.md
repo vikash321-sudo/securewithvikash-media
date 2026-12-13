@@ -336,6 +336,7 @@ Do NOT schedule YouTube, and never use Metricool. Vikash uploads them himself ea
 made today (for tomorrow), include in the final message a ready-to-paste block:
 - **TikTok:** caption (hook line + comment prompt, under 150 characters) + 5-8 hashtags incl. #techtok #learnontiktok;
   remind him to switch on "AI-generated content" (AI voice + generated visuals).
+- **YouTube descriptions must not contain "<" or ">"** (YouTube rejects angled brackets): write menu paths with "→" (Settings → Account → Two-step verification).
 - **YouTube Shorts (main platform, 5-10x our Instagram/TikTok views as of 7 Dec):** put this block FIRST in the sheet.
   Title names the concrete scam in plain words, like the winners "The parking QR code scam" and "Why scammers want gift
   cards" (under 60 characters, ends with #Shorts; no vague topic titles). A 2-3 line description with the source, and

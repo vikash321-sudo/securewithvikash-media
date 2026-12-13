@@ -11,14 +11,14 @@ MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/mai
 **YouTube title (upload 12:00):** WhatsApp takeover scam: add this PIN 🔢 Day 7/30 #Shorts
 
 **Description:**
-Ben read out a six-digit code to a "friendly" caller. Seconds later his WhatsApp opened on the scammer's phone, and his chats asked his mum for money. Day 7 of Secure Yourself in 30 Days: turn on two-step verification. WhatsApp > Settings > Account > Two-step verification > Turn on. Pick a 6-digit PIN and add your email as a backup. Then a stolen text code alone can't open your WhatsApp.
+Ben read out a six-digit code to a "friendly" caller. Seconds later his WhatsApp opened on the scammer's phone, and his chats asked his mum for money. Day 7 of Secure Yourself in 30 Days: turn on two-step verification. WhatsApp → Settings → Account → Two-step verification → Turn on. Pick a 6-digit PIN and add your email as a backup. Then a stolen text code alone can't open your WhatsApp.
 Free guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-13-whatsapp-pin.pdf
 Source: WhatsApp Help Center ("About registration and two-step verification"); Malwarebytes; Action Fraud. Tomorrow, Day 8: that parcel text is fake. Follow so you don't miss it.
 Video uses an AI voice and AI-generated visuals.
 
 **Tags:** whatsapp scam, whatsapp two step verification, whatsapp pin, whatsapp hacked, whatsapp code scam, account takeover, cybersecurity, secure yourself in 30 days, uk scams, online safety
 
-**Ready replies to comments:** YouTube: "The free guide is in the description 👆" · Facebook: "Free guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-13-whatsapp-pin.pdf" · TikTok: "WhatsApp > Settings > Account > Two-step verification > Turn on. Pick a 6-digit PIN + add your email 🔢"
+**Ready replies to comments:** YouTube: "The free guide is in the description 👆" · Facebook: "Free guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-13-whatsapp-pin.pdf" · TikTok: "WhatsApp → Settings → Account → Two-step verification → Turn on. Pick a 6-digit PIN + add your email 🔢"
 
 **TikTok (backup copy; already in Buffer):** UK WhatsApp takeover scam 🔢 Would yours open on a stranger's phone? Day 7/30: add this PIN. Comment PIN for the steps.
 #techtok #learnontiktok #whatsapp #whatsappscam #cybersecurity #secureyourself #UKscams #onlinesafety
