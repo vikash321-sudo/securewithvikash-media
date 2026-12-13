@@ -1,0 +1,51 @@
+[
+ {
+  "id": "incident-premier-inn-breach",
+  "image": "/tmp/claude-0/car/incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "UK",
+  "credit": "Photo: ell brown / CC BY 2.0",
+  "date": "13 DEC 2026",
+  "headline": "Premier Inn says an unauthorised outsider accessed guests' names, phone numbers, emails and booking details, including hotel and dates. No card details were taken. Ignore WhatsApps asking you to pay.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "*Premier Inn*, the UK's biggest hotel chain, emailed guests about an *online security incident*.",
+     "An *unauthorised third party* accessed some guest information, it says.",
+     "Owner *Whitbread* says it is investigating *unauthorised access to guest booking information*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "*Not disclosed yet*: Premier Inn hasn't said how the attackers got in.",
+     "*No hacker group* has claimed it so far.",
+     "Online *changes and cancellations* are paused while it's fixed."
+    ]
+   },
+   {
+    "title": "What was taken",
+    "points": [
+     "*Name, phone number and email address.*",
+     "*Booking details*, including the *hotel* and your *dates of stay*.",
+     "*No payment card or other financial details*, Premier Inn says."
+    ]
+   },
+   {
+    "title": "What you should do now",
+    "points": [
+     "Premier Inn *doesn't message guests on WhatsApp* and never asks you to *pay by a link*.",
+     "A message that knows *your hotel and dates* can still be fake. Don't pay, don't click.",
+     "Staying *from 14 Dec*? You'll get a *new booking reference*. Need to change a stay soon? Call *0333 003 8101*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://retailtechinnovationhub.com/home/2026/12/11/customer-details-exposed-as-uk-hotel-chain-premier-inn-is-hit-by-online-security-incident",
+   "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+   "https://www.itv.com/news/2026-12-12/wizz-air-jet2-and-gumtree-among-the-latest-firms-hit-by-data-breaches"
+  ]
+ }
+]
