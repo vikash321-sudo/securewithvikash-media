@@ -1,0 +1,48 @@
+{
+ "title": "Day 8/30: Is this parcel text real? (fake Royal Mail fee text, forward to 7726)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Royal Mail, Scam protection (royalmail.com/help/scam-protection): Royal Mail will not 'ask for payment for an underpaid item by email or text. Instead, they always leave a grey Fee to Pay card' (customs-fee texts are possible only where the sender gave your details, plus the grey card); will not ask you to enter information on a website that is not Royal Mail's; report texts by forwarding to 7726 (free).",
+  "Ofcom, 'What to do about a scam call, text or message' (updated 24 Aug 2026): forward suspicious texts to 7726 (free of charge) so your mobile provider can investigate and block the number. iPhone: tap and hold the message, tap More, then the forward arrow, send to 7726. Android: tap and hold, tap Forward, send to 7726.",
+  "Express / AOL, 11 Dec 2026: Ofcom festive warning, fake parcel delivery charges among the top festive scams; 'Never click on a link in the message.'"
+ ],
+ "lines": [
+  {
+   "text": "Is this text real? Your parcel is held. Pay one pound forty-five.",
+   "caps": "Is this text *real? | Your parcel | is *held. | Pay *£1.45."
+  },
+  {
+   "text": "Priya's expecting a present, so she taps the link.",
+   "caps": "Priya's *expecting | a present, | so she *taps | the link."
+  },
+  {
+   "text": "It looks like Royal Mail, and asks for her card.",
+   "caps": "It looks like | *Royal Mail, | and asks | for her *card."
+  },
+  {
+   "text": "But Royal Mail never asks for that fee by text. They leave a grey card.",
+   "caps": "But Royal Mail | *never asks | for that fee | by *text. | They leave | a *grey card."
+  },
+  {
+   "text": "Day eight: don't tap. Forward it free to seven seven two six.",
+   "caps": "*Day eight: | *don't tap. | Forward it *free | to *7726."
+  },
+  {
+   "text": "Hold it, tap Forward. Your network can block the sender.",
+   "caps": "*Hold it, | tap *Forward. | Your network | can *block | the sender."
+  },
+  {
+   "text": "Comment PARCEL, and I'll send you the steps.",
+   "caps": "Comment *PARCEL, | and I'll send you | the *steps."
+  },
+  {
+   "text": "Tomorrow, Day nine: spot a phishing email in five seconds. Follow for more.",
+   "caps": "Tomorrow, | *Day nine: | spot a *phishing email | in five seconds. | *Follow | for more."
+  }
+ ]
+}
