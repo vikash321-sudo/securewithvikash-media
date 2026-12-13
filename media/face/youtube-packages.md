@@ -2,6 +2,8 @@
 
 For all four: "Altered or synthetic content" = **No** (real face and voice). Made for kids = No.
 Instagram, Facebook and TikTok are in Buffer as drafts (20:00), no AI label.
+**YouTube: all 4 scheduled through Metricool (13 Dec)** for 20:00 UK, as Shorts, public, Education, not made for kids, AI content = No. Do NOT upload these by hand.
+Metricool post ids: 14 Dec 466701853, 15 Dec 466702093, 16 Dec 466702125, 17 Dec 466702167.
 
 ## Mon 14 Dec: 3 things your bank will never ask
 MP4: https://raw.githubusercontent.com/vikash321-sudo/securewithvikash-media/main/media/face/2026-12-14-face-bank-never-asks.mp4
