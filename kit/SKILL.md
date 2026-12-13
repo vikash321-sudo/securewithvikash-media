@@ -59,7 +59,7 @@ doing well ("viral cybersecurity tiktok this week", "scam warning tiktok trend")
 (a) new to the log, (b) relevant to ordinary people in the UK, (c) scary-but-true with a simple fix. The weekday theme
 is the tie-breaker. Put 3 short lines of what you found (with links) in the final summary under "Trends today".
 
-## 1. CYBER INCIDENT OF THE DAY (one carousel, 20:00, since 6 Dec; Vikash's final format, locked)
+## 1. CYBER INCIDENT OF THE DAY (one carousel, 15:00 TikTok only since 13 Dec (was 20:00 on all three); Vikash's final format, locked)
 One real incident of the last 24-48 h, explained in full in one carousel, so a normal person understands it and
 knows what to do. Pick the single most useful one for ordinary UK people (a live scam campaign beats a breach; a
 breach of a popular service beats an exploit). Cover tag = the category as before; add the series line
