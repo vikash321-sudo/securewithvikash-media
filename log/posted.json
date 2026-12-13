@@ -417,5 +417,44 @@
   ],
   "dm_keyword": "MUM",
   "voice": "ElevenLabs Miles"
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "carousel",
+  "id": "incident-premier-inn-breach",
+  "topic": "Premier Inn (Whitbread) data breach: unauthorised third party accessed guests' name, phone, email and booking info (hotel, dates); no card/financial data; route not disclosed, no group claim; Premier Inn doesn't contact guests on WhatsApp or ask for payment by link; new booking refs from 14 Dec; online amendments paused (0333 003 8101)",
+  "headline": "Premier Inn says an unauthorised outsider accessed guests' names, phone numbers, emails and booking details, including hotel and dates. No card details were taken. Ignore WhatsApps asking you to pay.",
+  "sources": [
+   "https://retailtechinnovationhub.com/home/2026/12/11/customer-details-exposed-as-uk-hotel-chain-premier-inn-is-hit-by-online-security-incident",
+   "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+   "https://www.itv.com/news/2026-12-12/wizz-air-jet2-and-gumtree-among-the-latest-firms-hit-by-data-breaches"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "reel",
+  "id": "reel-day08-parcel-text",
+  "topic": "Secure Yourself Day 8: that parcel text is fake; fake Royal Mail unpaid postage £1.45 text and payment page; Royal Mail won't ask for underpaid-item payment by text/email (grey Fee to Pay card); forward scam texts free to 7726 (hold, Forward) so the network can block the sender",
+  "headline": "Day 8/30: Is this parcel text real?",
+  "dm_keyword": "PARCEL",
+  "sources": [
+   "https://royalmail.com/help/scam-protection",
+   "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/what-to-do-about-a-scam-call-text-or-message",
+   "https://www.aol.co.uk/articles/brits-issued-urgent-missed-delivery-153600000.html"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "reel",
+  "id": "reel-fake-dwp-text",
+  "topic": "fake DWP text after the DWP cyber attack: 'your payment is on hold, verify your details' link to fake page taking bank details; DWP never asks for personal or financial information by text or email; payments unaffected; check on GOV.UK, bank 159",
+  "headline": "Fake DWP text: 'your payment is on hold'",
+  "dm_keyword": "PENSION",
+  "sources": [
+   "https://wisevoter.com/world/uk/2026/12/12/dwp-warns-households-scammers-posing-department",
+   "https://ffnews.com/news/dwp-claimants-warned-over-scam-text-messages-following-cyber-attack-8093b09a",
+   "https://londonlovesbusiness.com/dwp-claimants-warned-over-scam-text-messages-following-cyber-attack/",
+   "https://uk.style.yahoo.com/dwp-issues-text-warning-people-102632965.html"
+  ]
  }
 ]

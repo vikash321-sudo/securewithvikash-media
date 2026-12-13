@@ -21,7 +21,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 5 | 2-step on everything that matters | Turn on 2FA for bank, Amazon, socials | 2fa.directory | 2026-12-11 (reel-day05-2fa-everything, keyword LOCK) |
 | 6 | The one setting that blocks most hacks | Turn on automatic updates for phone and apps | built-in settings | 2026-12-12 (reel-day06-auto-updates, keyword UPDATE) |
 | 7 | Stop WhatsApp takeovers | Turn on WhatsApp two-step verification PIN | WhatsApp settings | 2026-12-13 (reel-day07-whatsapp-pin, keyword PIN) |
-| 8 | That parcel text is fake | Spot scam texts and forward them | 7726 (free) | |
+| 8 | That parcel text is fake | Spot scam texts and forward them | 7726 (free) | 2026-12-14 (reel-day08-parcel-text, keyword PARCEL) |
 | 9 | Spot a phishing email in 5 seconds | Check sender, link, urgency; report it | report@phishing.gov.uk | |
 | 10 | Not sure about a link? Check it first | Scan a suspicious link safely | VirusTotal / urlscan.io | |
 | 11 | Who is on your Wi-Fi? | Scan your home network for unknown devices | Fing | |

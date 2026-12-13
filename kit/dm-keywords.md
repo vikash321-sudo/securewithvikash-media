@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-13 | PENSION, pension, Pension, pensions, 💷 | Scam alert: fake DWP text (Mon 14 Dec 18:00) | toolkit/guides/2026-12-14-fake-dwp-text.pdf | to set up |
+| 2026-12-13 | PARCEL, parcel, Parcel, parcels, 📦 | Day 8/30: that parcel text is fake (Mon 14 Dec 12:00) | toolkit/guides/2026-12-14-parcel-text.pdf | to set up |
 | 2026-12-12 | MUM, mum, Mum, mom, 📱 | Scam alert: "Mum, I've broken my phone" (Sun 13 Dec 18:00) | toolkit/guides/2026-12-13-hi-mum-scam.pdf | to set up |
 | 2026-12-12 | PIN, pin, Pin, pins, 🔢 | Day 7/30: stop WhatsApp takeovers (Sun 13 Dec 12:00) | toolkit/guides/2026-12-13-whatsapp-pin.pdf | to set up |
 | 2026-12-11 | MAST, mast, Mast, masts, 📡 | Scam alert: texts from a fake phone mast (Sat 12 Dec 18:00) | toolkit/guides/2026-12-12-fake-phone-mast-texts.pdf | to set up |

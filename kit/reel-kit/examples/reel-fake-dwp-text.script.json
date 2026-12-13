@@ -1,0 +1,49 @@
+{
+ "title": "Fake DWP text scam (UK): 'your payment is on hold'",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Wisevoter / Express, 12 Dec 2026: DWP warns households about scammers posing as the department; DWP: 'Remember that DWP will never ask for personal or financial information by text message or email.'",
+  "FF News (1 Dec 2026) and London Loves Business (2 Dec 2026): DWP claimants warned over scam texts, emails and calls following the DWP cyber attack; online services disrupted; regular benefit and State Pension payments unaffected; example lures 'your payment is on hold', 'verify your details'; forward texts to 7726; if you shared bank details, contact your bank.",
+  "Yahoo UK: DWP post 'Be aware of scam text messages claiming to be from @dwpgovuk ... never share personal or financial details'; texts with direct links to claim are something DWP never does.",
+  "Stop Scams UK: call 159 to reach your bank's fraud line."
+ ],
+ "lines": [
+  {
+   "text": "Would you tap this? DWP: your payment is on hold. Verify your details.",
+   "caps": "Would you *tap this? | DWP: | your payment | is on *hold. | *Verify your details."
+  },
+  {
+   "text": "After the DWP cyber attack, George thinks it's real.",
+   "caps": "After the DWP | *cyber attack, | George thinks | it's *real."
+  },
+  {
+   "text": "So he taps the link, and types in his bank details.",
+   "caps": "So he *taps the link, | and types in | his *bank details."
+  },
+  {
+   "text": "But DWP never asks for financial details by text or email.",
+   "caps": "But DWP | *never asks | for financial details | by *text | or *email."
+  },
+  {
+   "text": "And his pension was never on hold.",
+   "caps": "And his *pension | was *never on hold."
+  },
+  {
+   "text": "Don't tap. Check on GOV.UK, or call your bank on one five nine.",
+   "caps": "*Don't tap. | Check on *GOV.UK, | or call your bank | on *159."
+  },
+  {
+   "text": "Comment PENSION, and I'll send you the warning signs.",
+   "caps": "Comment *PENSION, | and I'll send you | the warning *signs."
+  },
+  {
+   "text": "Send this to someone on a pension. Follow for more.",
+   "caps": "*Send this | to someone | on a *pension. | *Follow | for more."
+  }
+ ]
+}

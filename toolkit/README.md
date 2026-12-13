@@ -5,6 +5,7 @@ Free, safe, official tools from our videos. Newest first. No sign-up needed here
 <!-- NEW TOOLS GO HERE (the daily run adds one line at the top of this list) -->
 | Date | Tool | What it does |
 |---|---|---|
+| 14 Dec 2026 | [Ofcom: report scam texts to 7726](https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/what-to-do-about-a-scam-call-text-or-message) · [our Day 8 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-14-parcel-text.pdf) | Day 8/30: spot a fake parcel text and forward it free to 7726 so your network can block the sender |
 | 13 Dec 2026 | WhatsApp two-step verification (built-in setting) · [our Day 7 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-13-whatsapp-pin.pdf) | Day 7/30: add a 6-digit PIN so a stolen text code can't open your WhatsApp on someone else's phone |
 | 12 Dec 2026 | Automatic updates (built-in settings) · [our Day 6 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-12-auto-updates.pdf) | Day 6/30: let your iPhone install updates overnight and your Android apps update themselves |
 | 11 Dec 2026 | [2FA Directory](https://2fa.directory) · [our Day 5 guide (PDF)](https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-11-2fa-everything.pdf) | Day 5/30: turn on 2-step verification for Amazon, PayPal and your socials; 2FA Directory shows which sites support it and links to the steps |
