@@ -304,7 +304,10 @@ the UK offset (+00:00 in winter, +01:00 in summer: use get_account's currentTime
 |---|---|
 | 12:00 | reel 1 (tomorrow): Secure Yourself, Day N/30 |
 | 18:00 | reel 2 (tomorrow): evening reel (scam alert by default) |
-| 20:00 | Cyber Incident of the Day carousel (today) |
+| 15:00 | Cyber Incident of the Day carousel (today), TikTok only (moved from 20:00 on 13 Dec) |
+| 20:00 | Vikash's FACE video (Mon-Fri, recorded and edited by him; posted from media/face/, no AI label). If
+|       | `media/face/youtube-packages.md` has a block for that day, copy it into the day's manual-posting.md as a
+|       | third YouTube block ("Altered or synthetic content" = No). |
 
 (Slots changed 6 Dec from Metricool's TikTok audience data: weekday peaks are 10:00, 12:00 and 18:00; 20:00 is about
 30% lower than 18:00. Reels take the peaks, the carousel takes 20:00.)
