@@ -79,6 +79,9 @@ def thud(**_):
 def slam(**_):
     d = 0.5; t = tt(d); x = np.sin(2 * np.pi * (60 + 60 * np.exp(-t * 25)) * t) * env(len(t), 0.002, 6)
     return np.tanh(1.6 * (x + lp(noise(d), 1200) * env(len(t), 0.001, 10) * 0.6)) * 0.9
+def riser(d=1.2, **_):
+    x = lp(noise(d), 6000) * np.linspace(0, 1, int(d * SR)) ** 2 + 0.4 * sweep(200, 1200, d) * np.linspace(0, 1, int(d * SR))
+    return hp(x, 300) * 0.5
 def tock(**_): d = 0.09; t = tt(d); return (np.sin(2 * np.pi * 420 * t) + 0.3 * np.sin(2 * np.pi * 840 * t)) * env(len(t), 0.001, 9) * 0.35
 def zip_(**_):
     d = 0.32; n = bp(noise(d), 400, 3000); k = np.linspace(0, 1, len(n))
@@ -96,9 +99,9 @@ def heartbeat(**_):
     x = np.concatenate([one(0.16, 58), np.zeros(int(0.09 * SR)), one(0.2, 52) * 0.75]); return lp(x, 300) * 1.0
 
 FX = dict(inhale=inhale, heartbeat=heartbeat, whoosh=whoosh, slide=slide, pop=pop, plop=plop, gulp=gulp, boing=boing, bubbles=bubbles, sizzle=sizzle,
-          sparkle=sparkle, thud=thud, slam=slam, tock=tock, zip=zip_, alarm=alarm)
+          sparkle=sparkle, thud=thud, slam=slam, tock=tock, zip=zip_, alarm=alarm, riser=riser)
 LEVEL = dict(inhale=-15, heartbeat=-8, whoosh=-17, slide=-19, pop=-14, plop=-15, gulp=-11, boing=-15, bubbles=-21, sizzle=-18, sparkle=-17,
-             thud=-11, slam=-9, tock=-18, zip=-14, alarm=-17)
+             thud=-11, slam=-9, tock=-18, zip=-14, alarm=-17, riser=-16)
 
 
 # ---------- the music bed: soft pad + plucked arpeggio, 100 BPM, I–vi–IV–V ----------
@@ -204,6 +207,9 @@ if mus and mus != 'none':
     mix += m
 # effects
 # (no hook hit on frame 1: Vikash dropped the drama sounds, 7 Dec)
+if script.get('drama'):                                                          # 3-day sound test (15-17 Dec): hit on frame 1
+    hit = slam(); hit = lp(hit, 5000) / (np.abs(hit).max() + 1e-9) * db(-15)
+    n = min(len(hit), N); mix[:n] += np.stack([hit[:n], hit[:n]], 1)
 for c in cj['cues']:
     if c['type'] == 'drop':                                                       # the music comes back with a hit
         if c.get('hit', True):

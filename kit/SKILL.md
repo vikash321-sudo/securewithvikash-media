@@ -10,7 +10,7 @@ people, not experts). Every day this skill produces:
 
 | item | how many | format | goes to |
 |---|---|---|---|
-| Cyber incident of the day | 1 | carousel, 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | Instagram carousel, Facebook multi-photo, TikTok photo post |
+| Cyber incident of the day | 1 | carousel, 4-5 slides, 1080x1350 PNG (news template cover + explainer slides + follow slide) | TikTok photo post only (since 13 Dec) |
 | Reels | 2 | 1080x1920 MP4, bright Deep Dive 3D (people acting the story), 25-32 s, voiced by Miles (ElevenLabs) | Instagram reel, Facebook reel, TikTok video (YouTube by hand) |
 
 **Strategy (agreed with Vikash, 5 Dec 2026; test runs for at least 30 days, do NOT change the visual style):**
@@ -99,8 +99,9 @@ each post (2-3 explainer slides, each a title + 2-3 short points, `*red*` for th
 happened", "What was taken" / "Who's affected", "Why it matters", "What to do"), then run
 `python3 SKILL/scripts/make_carousel.py posts.json out/` → `<id>-1.png` (the cover, = make_post.py) … `<id>-N.png`
 (the follow slide). Every point must be true to the sources (no guessed details); one idea per point, max ~20 words.
-Upload all slides; in Buffer put them in order as several image assets on the SAME post: Instagram
-(`type: "post"`, a carousel), Facebook (multi-photo post), TikTok (photo post, notification mode).
+Upload all slides; in Buffer put them in order as several image assets on ONE TikTok photo post (notification
+mode). **TikTok only since 13 Dec (Vikash approved): on Instagram and Facebook the carousel got ~0 reach, on TikTok
+it is the best format (Hargreaves 325, Royal Mail cards 305, DoorDash 291 views).** Don't post it to Instagram or Facebook.
 **QA:** open every PNG and check: headline spelled right and true to the source, nothing overlaps (label, handle,
 brand mark, sticker, credit), the image matches the story, the sticker number matches the headline.
 
@@ -177,6 +178,14 @@ then sends (DM shares) per reach, then likes per reach; TikTok and YouTube Short
      drops or cut-outs, no `[pause]` silences added for effect, no slam / alarm / thud / riser / hit cues, and no
      `drop` cues in data/cues.json. Soft whoosh, pop, tock, zip and sparkle on cuts are fine. The story carries the
      suspense, not the sound.
+     **EXCEPTION, 3-day sound test approved by Vikash 13 Dec: the 18:00 scam reel posted 15, 16 and 17 Dec (made on
+     the 14, 15 and 16 Dec runs) gets the dramatic sound back.** In its `script.json` set `"drama": true` (a hit on
+     frame 1); in `data/cues.json` add a `drop` cue (dur 0.6, hit true) just before the twist line and another just
+     before the fix line, and a `riser` cue (dur 1.2) ending where the CTA starts. Everything else stays exactly as
+     now: calm voice tags, length, on-screen hook, titles; the 12:00 series reel stays calm. Note "SOUND TEST" in
+     that day's manual-posting.md. On 18 Dec compare YouTube views and the Instagram 3-s skip rate of those three
+     reels with the calm 18:00 reels of 9-13 Dec (reviews/2026-12-13-week2.md), then go back to calm unless Vikash
+     decides otherwise.
   5. **Calm voice:** start the ElevenLabs text with `[calmly]` and use `[warmly]` for the fix and CTA. Never
      `[whispers]`, `[dramatically]`, `[cautiously]` or `[pause]`. Short sentences, spoken like a friend.
   6. **Pace:** steady and clear; atempo at most 1.05 (a faster take sounds rushed). If the take runs long, cut a line.
