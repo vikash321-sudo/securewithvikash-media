@@ -1,0 +1,49 @@
+{
+ "title": "Fake Nationwide text (UK): 'transaction for £944.82 requires confirmation' + a number to call",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "drama": true,
+ "sources": [
+  "Eastern Daily Press via Yahoo News UK (13 Dec 2026) and SSBCrack (13 Dec 2026): Norfolk County Council Trading Standards warning (11 Dec): fake text 'NATIONWIDE: Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service.' with a phone number that falsely claims to connect to Nationwide; don't reply, click or call numbers in the message; contact your bank using official details; forward to 7726.",
+  "Nationwide, Guide to avoiding scams (nationwide.co.uk/help/fraud-and-security/scams): 'We'll never ask you to: ... Transfer your money to a safe account', or give your full one-time code; 'Hang up and dial 159.'",
+  "Stop Scams UK: 159 connects you to your bank's fraud line."
+ ],
+ "lines": [
+  {
+   "text": "Would you call this number? Nationwide: a transaction for nine hundred and forty-four pounds needs confirming.",
+   "caps": "Would you *call | this number? | Nationwide: | a transaction | for *£944 | needs *confirming."
+  },
+  {
+   "text": "Margaret didn't spend that, so she rings the number in the text.",
+   "caps": "Margaret *didn't | spend that, | so she *rings | the number | in the text."
+  },
+  {
+   "text": "A calm \"fraud team\" says her money is at risk, and must move to a safe account.",
+   "caps": "A calm | *\"fraud team\" | says her money | is at *risk, | and must move | to a *safe account."
+  },
+  {
+   "text": "But that number went straight to a scammer.",
+   "caps": "But that *number | went straight | to a *scammer."
+  },
+  {
+   "text": "Nationwide says it will never ask you to move money to a safe account.",
+   "caps": "Nationwide says | it will *never | ask you to | move money | to a *safe account."
+  },
+  {
+   "text": "Never call a number from a text. Hang up, and call one five nine.",
+   "caps": "*Never call | a number | from a *text. | *Hang up, | and call *159."
+  },
+  {
+   "text": "Comment NUMBER, and I'll send you the warning signs.",
+   "caps": "Comment *NUMBER, | and I'll send you | the warning *signs."
+  },
+  {
+   "text": "Send this to someone who banks on their phone. Follow for more.",
+   "caps": "*Send this | to someone | who banks | on their *phone. | *Follow | for more."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Day 9/30: Is this email real? (spot a phishing email, report to report@phishing.gov.uk)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "NCSC, Report a scam email (ncsc.gov.uk/collection/phishing-scams/report-scam-email): forward suspicious emails to report@phishing.gov.uk; NCSC analyses the email and linked websites and may work with hosting companies to remove malicious websites; 'we do act upon every message received'.",
+  "GOV.UK, Avoid and report internet scams and phishing: 'Forward suspicious emails to report@phishing.gov.uk'; do not click links if not sure they're genuine.",
+  "NCSC phishing guidance: scam messages use urgency ('respond within 24 hours'), authority and fake senders; check the sender and where links go."
+ ],
+ "lines": [
+  {
+   "text": "Is this email real? Your Amazon account closes in twenty-four hours.",
+   "caps": "Is this email *real? | Your *account | closes in | *24 hours."
+  },
+  {
+   "text": "Tom almost clicks. Here's the five-second check.",
+   "caps": "Tom almost *clicks. | Here's the | *five-second | check."
+  },
+  {
+   "text": "Who sent it? Not Amazon. A random address.",
+   "caps": "Who *sent it? | *Not Amazon. | A *random | address."
+  },
+  {
+   "text": "Hover over the link. It goes somewhere else.",
+   "caps": "*Hover | over the link. | It goes | somewhere *else."
+  },
+  {
+   "text": "And that rush? It's there so you don't think.",
+   "caps": "And that *rush? | It's there | so you | don't *think."
+  },
+  {
+   "text": "Don't click. Forward it to report at phishing dot gov dot uk, and the NCSC can take the scam site down.",
+   "caps": "*Don't click. | *Forward it | to report@ | *phishing.gov.uk, | and the *NCSC | can take | the scam site | *down."
+  },
+  {
+   "text": "Comment PHISH, and I'll send you the checklist.",
+   "caps": "Comment *PHISH, | and I'll send you | the *checklist."
+  },
+  {
+   "text": "That's Day nine. Tomorrow: check a link before you click. Follow for more.",
+   "caps": "That's *Day nine. | *Tomorrow: | check a *link | before you click. | *Follow | for more."
+  }
+ ]
+}

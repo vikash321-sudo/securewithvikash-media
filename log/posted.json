@@ -456,5 +456,42 @@
    "https://londonlovesbusiness.com/dwp-claimants-warned-over-scam-text-messages-following-cyber-attack/",
    "https://uk.style.yahoo.com/dwp-issues-text-warning-people-102632965.html"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "carousel",
+  "id": "incident-wizz-air-breach",
+  "topic": "Wizz Air breach (found 10 Dec, customers told 11 Dec): unauthorised third party accessed email addresses linked to some wizzair.com accounts and password hashes; no payment card details; number of accounts and route not disclosed; separate from APEXX (Ryanair/Jet2); change Wizz Air password and anywhere reused; beware fake Wizz Air refund/voucher messages",
+  "headline": "Wizz Air says hackers accessed some customers' account email addresses and scrambled passwords. No card details were taken. Change your Wizz Air password, and anywhere you reused it.",
+  "sources": [
+   "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+   "https://www.nacionale.com/en/articles/has-wizz-air-been-hacked-data-breach-change-password-what-to-do",
+   "https://ransomnews.com/wizz-air-data-breach-password-hashes-2026/"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "reel",
+  "id": "reel-day09-phishing-email",
+  "topic": "Secure Yourself Day 9: spot a phishing email in 5 seconds (fake Amazon 'account closes in 24 hours' email): check sender address, hover the link, the rush is a scam sign; forward to report@phishing.gov.uk, NCSC can take scam sites down",
+  "headline": "Day 9/30: Is this email real?",
+  "dm_keyword": "PHISH",
+  "sources": [
+   "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+   "https://www.gov.uk/report-suspicious-emails-websites-phishing"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "reel",
+  "id": "reel-nationwide-text-scam",
+  "topic": "fake Nationwide text 'Transaction for £944.82 requires confirmation' with a phone number to call (Norfolk Trading Standards, 11 Dec); the number goes to scammers posing as the fraud team, safe account; Nationwide never asks you to move money to a safe account; never call a number from a text, hang up, call 159 (SOUND TEST day 1)",
+  "headline": "The fake Nationwide £944 text: don't call the number",
+  "dm_keyword": "NUMBER",
+  "sources": [
+   "https://uk.news.yahoo.com/nationwide-customers-urged-check-texts-110400780.html",
+   "https://news.ssbcrack.com/nationwide-customers-warned-over-fake-944-transaction-text-scam",
+   "https://www.nationwide.co.uk/help/fraud-and-security/scams"
+  ]
  }
 ]
