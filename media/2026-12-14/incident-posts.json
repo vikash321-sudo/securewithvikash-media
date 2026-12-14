@@ -1,0 +1,35 @@
+[
+ {
+  "id": "incident-wizz-air-breach",
+  "image": "incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "credit": "Photo: ST33VO / CC BY 2.0", "credit_y": 680,
+  "date": "14 DEC 2026",
+  "headline": "Wizz Air says hackers accessed some customers' account email addresses and scrambled passwords. No card details were taken. Change your Wizz Air password, and anywhere you reused it.",
+  "slides": [
+   {"title": "What happened", "points": [
+     "*Wizz Air* found the break-in on *10 December* and emailed affected customers on *11 December*.",
+     "An *unauthorised third party* got into data from some *wizzair.com accounts*, it says.",
+     "It's reported as *separate* from the APEXX hack that hit *Ryanair and Jet2* passengers."]},
+   {"title": "How they got in", "points": [
+     "*Not disclosed*: Wizz Air hasn't said how the attacker got in.",
+     "It says it *secured the affected system* and has *applied updates*.",
+     "*No hacker group* has claimed it so far."]},
+   {"title": "What was taken", "points": [
+     "The *email address* linked to your Wizz Air account.",
+     "A *password hash*: a scrambled version of your password, *not the password itself*.",
+     "*No payment card details*, Wizz Air says. It hasn't said *how many* accounts."]},
+   {"title": "What you should do now", "points": [
+     "*Change your Wizz Air password* in the app, or type *wizzair.com* yourself.",
+     "Used that password anywhere else? *Change it there too*, starting with your *email*.",
+     "Don't click *\"Wizz Air\" messages* about refunds or vouchers. It *never asks for your password or card details* by message."]}
+  ],
+  "sources": [
+   "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+   "https://www.nacionale.com/en/articles/has-wizz-air-been-hacked-data-breach-change-password-what-to-do",
+   "https://ransomnews.com/wizz-air-data-breach-password-hashes-2026/",
+   "https://www.digitaltrends.com/computing/cyberattacks-strike-uk-nuclear-agency-and-expose-data-of-over-575000-airline-passengers/"
+  ]
+ }
+]

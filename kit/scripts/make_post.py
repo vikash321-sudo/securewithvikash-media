@@ -52,7 +52,7 @@ def make(p, out):
     im.paste(Image.new('RGB', (W, IMG_H), 'white'), (0, 0), fade)
     d = ImageDraw.Draw(im)
     if p.get('credit'):   # licensed photo credit, small, lower-left of the photo
-        d.text((26, 460), p['credit'], font=F('Regular', 20), fill=(240, 240, 240), anchor='ls', stroke_width=2, stroke_fill=(0, 0, 0))
+        d.text((26, p.get('credit_y', 460)), p['credit'], font=F('Regular', 20), fill=(240, 240, 240), anchor='ls', stroke_width=2, stroke_fill=(0, 0, 0))
     # country / topic tag, top-left
     if p.get('tag'):
         f = F('Bold', 34); tw = d.textlength(p['tag'], font=f)
