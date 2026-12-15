@@ -1,0 +1,36 @@
+[
+ {
+  "id": "incident-new-look-cyber",
+  "image": "incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · ONLINE SHOPPING",
+  "credit": "Photo: jeffdjevdet / CC BY 2.0", "credit_y": 680,
+  "date": "15 DEC 2026",
+  "headline": "New Look has paused its website and app after a cyber incident, days before Christmas. It's still checking how far customer data is affected. Watch out for fake refund messages.",
+  "slides": [
+   {"title": "What happened", "points": [
+     "*New Look* paused orders on its *website and app* on *11 December*. It calls this a precaution.",
+     "It says it is *investigating a cyber incident* with specialist security experts.",
+     "The site was *still offline on Monday 14 December*. *Shops are open* as normal."]},
+   {"title": "How they got in", "points": [
+     "*Not disclosed*: New Look hasn't said how it happened or who was behind it.",
+     "It has told the *relevant authorities*.",
+     "*No link* to the other UK firms hit this month has been reported."]},
+   {"title": "Who's affected", "points": [
+     "Online shoppers: orders *may be delayed*, and *can't be cancelled* for now. Returns still work.",
+     "New Look is *still working out* how far *customer data* is affected.",
+     "It *hasn't confirmed* what data, or how many people."]},
+   {"title": "What to do now", "points": [
+     "New Look says you *don't need to do anything yet*. It will contact you if that changes.",
+     "Ignore any *\"New Look refund\"* text, call or DM asking for money. It says it *won't ask for payment* by phone or social media.",
+     "Same password on other sites? *Change it there*, starting with your *email*."]}
+  ],
+  "sources": [
+   "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down",
+   "https://homeofdirectcommerce.com/news/new-look-cyber-incident/",
+   "https://seasideradio.co.uk/technology/new-look-and-aj-bell-among-latest-cyber-attack-victims/",
+   "https://www.nacionale.com/en/articles/is-new-look-website-down-cyber-attack-online-orders-paused-stores-open",
+   "https://cybermagazine.com/news/new-look-cyber-incident-can-retail-contain-the-damage"
+  ]
+ }
+]
