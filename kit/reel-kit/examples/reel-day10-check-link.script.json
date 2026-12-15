@@ -1,0 +1,49 @@
+{
+ "title": "Day 10/30: Would you tap this link? (check a link with VirusTotal before you open it)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "VirusTotal docs, How it works (docs.virustotal.com/docs/how-it-works): inspects items with over 70 antivirus scanners and URL/domain blocklisting services; free to end users for non-commercial use.",
+  "VirusTotal docs, Reports (docs.virustotal.com/docs/results-reports): detection ratio = partners who consider the URL harmful; 'Unrated site' = never reviewed by that partner.",
+  "VirusTotal docs, Searching (docs.virustotal.com/docs/searching): start with http/https; do not submit sensitive or personal information.",
+  "tonyreviewsthings.com/check-suspicious-link-virustotal: URL tab; zero detections do not prove a link is safe."
+ ],
+ "lines": [
+  {
+   "text": "Would you tap this link? Netflix says your payment failed.",
+   "caps": "Would you *tap | this link? | *Netflix says | your payment | *failed."
+  },
+  {
+   "text": "Priya nearly does. But there's a way to check a link, without opening it.",
+   "caps": "Priya *nearly | does. | But there's | a way to | *check a link, | *without | opening it."
+  },
+  {
+   "text": "Don't tap. Press and hold it, and copy the link.",
+   "caps": "*Don't tap. | Press and *hold it, | and *copy | the link."
+  },
+  {
+   "text": "Paste it into VirusTotal. It's free, and over seventy security scanners take a look.",
+   "caps": "Paste it into | *VirusTotal. | It's *free, | and *over seventy | security scanners | take a *look."
+  },
+  {
+   "text": "Flagged as phishing? Don't open it.",
+   "caps": "Flagged as | *phishing? | *Don't | open it."
+  },
+  {
+   "text": "But all clear doesn't mean safe. Brand new scams slip through. So open the real app yourself.",
+   "caps": "But *all clear | doesn't mean | *safe. | *Brand new | scams | slip through. | So open the | *real app | yourself."
+  },
+  {
+   "text": "Comment SCAN, and I'll send you the steps.",
+   "caps": "Comment *SCAN, | and I'll send you | the *steps."
+  },
+  {
+   "text": "That's Day ten. Tomorrow: who's on your Wi-Fi? Follow for more.",
+   "caps": "That's *Day ten. | *Tomorrow: | who's on | your *Wi-Fi? | *Follow | for more."
+  }
+ ]
+}

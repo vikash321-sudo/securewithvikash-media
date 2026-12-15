@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-15 | JOB, job, Job, jobs, 💼 | Scam alert: fake Christmas job, pay for your uniform (Wed 16 Dec 18:00) | toolkit/guides/2026-12-16-fake-job-scam.pdf | to set up |
+| 2026-12-15 | SCAN, scan, Scan, scans, 🔍 | Day 10/30: check a link before you click (Wed 16 Dec 12:00) | toolkit/guides/2026-12-16-check-a-link.pdf | to set up |
 | 2026-12-14 | NUMBER, number, Number, numbers, ☎️ | Scam alert: fake Nationwide £944.82 text with a number to call (Tue 15 Dec 18:00) | toolkit/guides/2026-12-15-bank-text-number.pdf | to set up |
 | 2026-12-14 | PHISH, phish, Phish, phishing, 🎣 | Day 9/30: spot a phishing email in 5 seconds (Tue 15 Dec 12:00) | toolkit/guides/2026-12-15-phishing-email.pdf | to set up |
 | 2026-12-13 | PENSION, pension, Pension, pensions, 💷 | Scam alert: fake DWP text (Mon 14 Dec 18:00) | toolkit/guides/2026-12-14-fake-dwp-text.pdf | to set up |

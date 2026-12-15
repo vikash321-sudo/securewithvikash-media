@@ -71,7 +71,7 @@
   "id": "reel-qr-code-parking-scam",
   "topic": "quishing: fake QR code stickers on car park pay machines",
   "sources": [
-   "Action Fraud via Which? / The Independent 2025: ~£3.5m lost, Apr 2024-Apr 2025, car parks most common"
+   "Action Fraud via Which? / The Independent 2025: ~\u00a33.5m lost, Apr 2024-Apr 2025, car parks most common"
   ],
   "tiktok": "2026-12-05 (Metricool, scheduled by Vikash request)"
  },
@@ -134,7 +134,7 @@
   "topic": "fake Christmas shops / online shopping fraud: check reviews, pay by credit card",
   "headline": "Is that Christmas bargain shop real?",
   "sources": [
-   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (£18.3m, avg £1,278, 1 Nov 2025-31 Jan 2026)",
+   "Report Fraud, Have a Fraud Free Xmas, 23 Nov 2026 (\u00a318.3m, avg \u00a31,278, 1 Nov 2025-31 Jan 2026)",
    "Which? Dec 2023 (80-90% off bait)"
   ]
  },
@@ -268,8 +268,8 @@
   "date": "2026-12-09",
   "kind": "carousel",
   "id": "incident-nestle-hack-claims",
-  "topic": "Nestlé investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
-  "headline": "Nestlé is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestlé emails.",
+  "topic": "Nestl\u00e9 investigating possible cyberattack; Emperador and The Cabal claim theft of ~988,000 staff/guest/partner records from Azure AD/Entra, $80M ransom demand; not confirmed",
+  "headline": "Nestl\u00e9 is investigating a possible cyberattack after two hacker groups claimed they stole data on nearly 988,000 staff, guests and partners. Expect fake Nestl\u00e9 emails.",
   "sources": [
    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
    "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/"
@@ -434,7 +434,7 @@
   "date": "2026-12-14",
   "kind": "reel",
   "id": "reel-day08-parcel-text",
-  "topic": "Secure Yourself Day 8: that parcel text is fake; fake Royal Mail unpaid postage £1.45 text and payment page; Royal Mail won't ask for underpaid-item payment by text/email (grey Fee to Pay card); forward scam texts free to 7726 (hold, Forward) so the network can block the sender",
+  "topic": "Secure Yourself Day 8: that parcel text is fake; fake Royal Mail unpaid postage \u00a31.45 text and payment page; Royal Mail won't ask for underpaid-item payment by text/email (grey Fee to Pay card); forward scam texts free to 7726 (hold, Forward) so the network can block the sender",
   "headline": "Day 8/30: Is this parcel text real?",
   "dm_keyword": "PARCEL",
   "sources": [
@@ -485,13 +485,54 @@
   "date": "2026-12-15",
   "kind": "reel",
   "id": "reel-nationwide-text-scam",
-  "topic": "fake Nationwide text 'Transaction for £944.82 requires confirmation' with a phone number to call (Norfolk Trading Standards, 11 Dec); the number goes to scammers posing as the fraud team, safe account; Nationwide never asks you to move money to a safe account; never call a number from a text, hang up, call 159 (SOUND TEST day 1)",
-  "headline": "The fake Nationwide £944 text: don't call the number",
+  "topic": "fake Nationwide text 'Transaction for \u00a3944.82 requires confirmation' with a phone number to call (Norfolk Trading Standards, 11 Dec); the number goes to scammers posing as the fraud team, safe account; Nationwide never asks you to move money to a safe account; never call a number from a text, hang up, call 159 (SOUND TEST day 1)",
+  "headline": "The fake Nationwide \u00a3944 text: don't call the number",
   "dm_keyword": "NUMBER",
   "sources": [
    "https://uk.news.yahoo.com/nationwide-customers-urged-check-texts-110400780.html",
    "https://news.ssbcrack.com/nationwide-customers-warned-over-fake-944-transaction-text-scam",
    "https://www.nationwide.co.uk/help/fraud-and-security/scams"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "carousel",
+  "id": "incident-new-look-cyber",
+  "topic": "New Look cyber incident: website and app paused since 11 Dec as a precaution, still offline 14 Dec; stores open; orders may be delayed, can't be cancelled, returns work; still establishing how far customer data is affected; route not disclosed; no action needed yet; won't ask for payment by phone/social media",
+  "headline": "New Look has paused its website and app after a cyber incident, days before Christmas. It's still checking how far customer data is affected. Watch out for fake refund messages.",
+  "sources": [
+   "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down",
+   "https://homeofdirectcommerce.com/news/new-look-cyber-incident/",
+   "https://seasideradio.co.uk/technology/new-look-and-aj-bell-among-latest-cyber-attack-victims/",
+   "https://www.nacionale.com/en/articles/is-new-look-website-down-cyber-attack-online-orders-paused-stores-open",
+   "https://cybermagazine.com/news/new-look-cyber-incident-can-retail-contain-the-damage"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "reel",
+  "id": "reel-day10-check-link",
+  "topic": "Secure Yourself Day 10: check a link before you click (fake Netflix 'payment failed' text): press and hold, copy link, paste into VirusTotal URL tab (70+ scanners); flagged = don't open; all clear isn't proof; open the real app",
+  "headline": "Day 10/30: Would you tap this link?",
+  "dm_keyword": "SCAN",
+  "sources": [
+   "https://docs.virustotal.com/docs/how-it-works",
+   "https://docs.virustotal.com/docs/results-reports",
+   "https://docs.virustotal.com/docs/searching"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "reel",
+  "id": "reel-fake-job-scam",
+  "topic": "fake Christmas/seasonal job scam: 'you've got the job, pay \u00a345 for your uniform', then training fee and bank details; never pay to get a job; check the vacancy on the company's official website (SOUND TEST day 2)",
+  "headline": "The fake Christmas job scam: pay for your uniform",
+  "dm_keyword": "JOB",
+  "sources": [
+   "https://www.nottinghamshire.police.uk/news/nottinghamshire/news/news/2026/december/how-to-protect-yourself-from-the-12-scams-of-christmas/",
+   "https://www.reportfraud.police.uk/recruitment-scams/",
+   "https://www.takefive-stopfraud.org.uk/protect-yourself/job-scams/",
+   "https://www.aol.co.uk/articles/brits-issued-urgent-missed-delivery-153600000.html"
   ]
  }
 ]

@@ -1,0 +1,51 @@
+{
+ "title": "Fake Christmas job scam (UK): 'You've got the job! Just pay £45 for your uniform'",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.6,
+ "gap": 0.1,
+ "music": "cyber",
+ "drama": true,
+ "sources": [
+  "Nottinghamshire Police, 12 scams of Christmas (1 Dec 2026; reported again 14 Dec 2026): 'People may be asked to pay upfront fees for uniforms, equipment, background checks, training kits'; walk away if asked to send funds to secure a position; find the company's official website and check the vacancy is actually listed there.",
+  "Ofcom festive scams warning (via Express/AOL, 11 Dec 2026): fake seasonal jobs asking for upfront fees, bank details or copies of personal documents.",
+  "Report Fraud, Recruitment scams (reportfraud.police.uk/recruitment-scams): often request upfront payments; may ask for bank account details 'to set up salary payments'; if you've given them money, contact your bank immediately.",
+  "Take Five / UK Finance, Job scams (takefive-stopfraud.org.uk): 'You should never have to pay to apply for a job or speak to a recruiter.'",
+  "The name, the £45 and 'BrightBox Gifts' are illustrative (a fictional company)."
+ ],
+ "lines": [
+  {
+   "text": "Would you pay for this uniform? You've got the job. Just send forty-five pounds first.",
+   "caps": "Would you *pay | for this | *uniform? | You've got | the *job. | Just send | *£45 | first."
+  },
+  {
+   "text": "Jade needs Christmas money. Easy shifts, great pay, and she starts on Monday.",
+   "caps": "Jade needs | *Christmas | money. | *Easy shifts, | *great pay, | and she starts | on *Monday."
+  },
+  {
+   "text": "So she pays. Then they want more money for training, and her bank details.",
+   "caps": "So she *pays. | Then they want | *more money | for training, | and her | *bank details."
+  },
+  {
+   "text": "But there is no job. There never was.",
+   "caps": "But there is | *no job. | There *never | was."
+  },
+  {
+   "text": "You should never have to pay to get a job.",
+   "caps": "You should | *never | have to *pay | to get a job."
+  },
+  {
+   "text": "Asked for money? Walk away. Then check the company's real website. Is the job even there?",
+   "caps": "Asked for *money? | *Walk away. | Then check | the company's | *real website. | Is the job | even *there?"
+  },
+  {
+   "text": "Comment JOB, and I'll send you the checks.",
+   "caps": "Comment *JOB, | and I'll send you | the *checks."
+  },
+  {
+   "text": "Send this to someone looking for work. Follow for more.",
+   "caps": "*Send this | to someone | looking for *work. | *Follow | for more."
+  }
+ ]
+}
