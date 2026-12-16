@@ -1,0 +1,37 @@
+[
+ {
+  "id": "incident-sainsburys-food-to-order",
+  "image": "incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "UK",
+  "credit": "Photo: John K Thorne / CC0", "credit_y": 680,
+  "date": "16 DEC 2026",
+  "headline": "Sainsbury's says hackers may have seen names, phone numbers and home addresses from its Food to Order site. It says cards and passwords are safe. Watch for fake order messages.",
+  "slides": [
+   {"title": "What happened", "points": [
+     "On *15 December* Sainsbury's told customers its *Food to Order* site was hacked.",
+     "It's where people *pre-order* Christmas food, *separate* from the main shopping site.",
+     "It's understood to have happened *late last week*. The site is *now secure*, it says."]},
+   {"title": "How they got in", "points": [
+     "*Not disclosed*: Sainsbury's hasn't said how it happened, or who did it.",
+     "The main groceries site, the app and Argos were *not affected*.",
+     "Several UK firms have been hit this month. *No link* between them has been confirmed."]},
+   {"title": "Who's affected", "points": [
+     "Food to Order customers. Sainsbury's *hasn't said how many*.",
+     "*May have been seen*: names, email addresses, phone numbers and home addresses.",
+     "*Not taken*, it says: passwords, payment card numbers and Nectar details."]},
+   {"title": "What to do now", "points": [
+     "Ordered Christmas food? Sainsbury's says your order *will go ahead as planned*.",
+     "Text, call or email about a *\"problem with your order\"*? *Don't tap the link*. Open the Sainsbury's site yourself.",
+     "It says it will *never* ask for your *password or payment details* by message, phone or email."]}
+  ],
+  "sources": [
+   "https://uk.news.yahoo.com/sainsbury-reveals-customer-data-may-145022931.html",
+   "https://www.shango.media/bbc-sainsburys-hit-by-data-breach-as-spate-of-cyber-incidents-continues-12150703",
+   "https://secretldn.com/sainsbury-hit-data-breach-wave-cyber-attacks-uk/",
+   "https://www.archyde.com/sainsburys-confirms-data-breach-on-food-to-order-site-amid-wave-of-uk-cyber-attacks/",
+   "https://beinsure.com/news/sainsburys-cyber-attack-exposes-christmas-food-orders-to-data-breach-risks/"
+  ]
+ }
+]
