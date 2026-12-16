@@ -1,0 +1,51 @@
+{
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.3,
+ "gap": 0.1,
+ "music": "cyber",
+ "title": "Day 11/30: Is a stranger on your Wi-Fi? (scan it free with Fing)",
+ "sources": [
+  "Fing FAQ (fing.com/faq): free to download; basic scans on mobile work without an account; identifies device type; 'Change your router password - if unknown devices keep appearing'.",
+  "Fing, Who's on my WiFi (fing.com/news/how-to-see-who-is-using-your-wi-fi, updated 24 Sep 2026): run a network scan; device names can be cryptic, cross-reference with your own devices; changing the Wi-Fi password disconnects all devices until they re-enter it.",
+  "NI Cyber Security Centre, Secure your home (nicybersecuritycentre.gov.uk/home-security): know what devices are connected, investigate and remove unrecognised ones; mentions the Fing app; Wi-Fi can be reached outside your home.",
+  "ICO, Wi-Fi security (ico.org.uk): an unsecured connection 'allows strangers to use your internet connection'.",
+  "Virgin Media, How to tell if someone is using your WiFi (23 Feb 2026): turn devices off one by one; changing the password is 'usually the fastest fix' and disconnects everyone.",
+  "Maya and her device list are a made-up example."
+ ],
+ "lines": [
+  {
+   "text": "Would you know if a stranger was on your Wi-Fi?",
+   "caps": "Would you *know | if a *stranger | was on | your *Wi-Fi?"
+  },
+  {
+   "text": "Maya's films keep freezing. So she checks who's connected.",
+   "caps": "Maya's films | keep *freezing. | So she checks | who's *connected."
+  },
+  {
+   "text": "She opens Fing, a free app, and taps scan.",
+   "caps": "She opens *Fing, | a *free app, | and taps | *scan."
+  },
+  {
+   "text": "Her phone. Her laptop. Her telly. And one she's never seen.",
+   "caps": "Her *phone. | Her *laptop. | Her *telly. | And one she's | *never seen."
+  },
+  {
+   "text": "Don't panic. It could be your own smart plug. Switch yours off, and scan again.",
+   "caps": "*Don't panic. | It could be | your own | *smart plug. | Switch yours *off, | and *scan again."
+  },
+  {
+   "text": "Still there? Change your Wi-Fi password. That kicks everyone off, until you let them back in.",
+   "caps": "*Still there? | Change your | *Wi-Fi password. | That kicks | *everyone off, | until *you | let them | back in."
+  },
+  {
+   "text": "Comment WIFI, and I'll send you the steps.",
+   "caps": "Comment *WIFI, | and I'll send you | the *steps."
+  },
+  {
+   "text": "That's Day eleven. Tomorrow: your router's default password. Follow for more.",
+   "caps": "That's *Day eleven. | *Tomorrow: | your router's | *default | password. | *Follow | for more."
+  }
+ ]
+}

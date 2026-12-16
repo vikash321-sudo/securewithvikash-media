@@ -288,6 +288,9 @@ render them **two at a time in parallel** in one foreground command with a 60000
 (`bash render_hq.sh <proj> seg 0 & bash render_hq.sh <proj> seg 1 & wait`, ~6 min per pair), then
 `bash render_hq.sh <proj> final renders/final.mp4`. About 20 min per reel. Look at a final contact sheet of the MP4 before using it.
 
+**Two fixes to make after every new_video.sh (16 Dec):** (1) set `const fade = 1` in `src/main.js`, or frame 1 is black instead of the hook;
+(2) `screen(vec3, cam)` is not exported by look2d.js: define it in shots.js (a missing import makes `capture.mjs check` hang).
+
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
 "content YYYY-MM-DD", push. Public URL: `https://raw.githubusercontent.com/<user>/securewithvikash-media/main/<path>`.

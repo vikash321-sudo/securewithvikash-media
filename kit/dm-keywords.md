@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-16 | ORDER, order, Order, orders, 🛒 | Scam alert: fake Amazon call, press 1 to cancel (Thu 17 Dec 18:00) | toolkit/guides/2026-12-17-fake-amazon-call.pdf | to set up |
+| 2026-12-16 | WIFI, wifi, Wifi, wi-fi, 📶 | Day 11/30: is a stranger on your Wi-Fi? (Thu 17 Dec 12:00) | toolkit/guides/2026-12-17-whos-on-my-wifi.pdf | to set up |
 | 2026-12-15 | JOB, job, Job, jobs, 💼 | Scam alert: fake Christmas job, pay for your uniform (Wed 16 Dec 18:00) | toolkit/guides/2026-12-16-fake-job-scam.pdf | to set up |
 | 2026-12-15 | SCAN, scan, Scan, scans, 🔍 | Day 10/30: check a link before you click (Wed 16 Dec 12:00) | toolkit/guides/2026-12-16-check-a-link.pdf | to set up |
 | 2026-12-14 | NUMBER, number, Number, numbers, ☎️ | Scam alert: fake Nationwide £944.82 text with a number to call (Tue 15 Dec 18:00) | toolkit/guides/2026-12-15-bank-text-number.pdf | to set up |

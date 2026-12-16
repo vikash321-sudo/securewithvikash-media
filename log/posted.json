@@ -548,5 +548,34 @@
    "https://www.archyde.com/sainsburys-confirms-data-breach-on-food-to-order-site-amid-wave-of-uk-cyber-attacks/",
    "https://beinsure.com/news/sainsburys-cyber-attack-exposes-christmas-food-orders-to-data-breach-risks/"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "reel",
+  "id": "reel-day11-wifi",
+  "topic": "Secure Yourself Day 11: who is on your Wi-Fi? scan with the free Fing app, rule out your own gadgets (smart plug) by switching them off and scanning again, then change the Wi-Fi password",
+  "headline": "Day 11/30: Is a stranger on your Wi-Fi?",
+  "dm_keyword": "WIFI",
+  "sources": [
+   "https://www.fing.com/faq/",
+   "https://www.fing.com/news/how-to-see-who-is-using-your-wi-fi/",
+   "https://www.nicybersecuritycentre.gov.uk/home-security",
+   "https://ico.org.uk/for-the-public/online/wifi-security/",
+   "https://www.virginmedia.com/the-edit/online-safety/someone-using-my-wifi"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "reel",
+  "id": "reel-amazon-call-scam",
+  "topic": "fake Amazon call: 'you bought an iPhone, press 1 to cancel', friendly refund agent, remote-access app takes over the computer; Amazon never asks you to install software; hang up, check Your Orders in the app (SOUND TEST day 3)",
+  "headline": "The fake Amazon call: press 1 to cancel",
+  "dm_keyword": "ORDER",
+  "sources": [
+   "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/avoid-being-ho-ho-hoaxed-five-festive-scams-to-watch-out-for",
+   "https://www.aboutamazon.co.uk/news/retail/how-to-avoid-scams-impersonating-amazon-this-holiday-season",
+   "https://www.which.co.uk/news/article/beware-of-fake-amazon-calls-and-emails-a62P54X1Vf5J",
+   "https://beatthescam.com/guides/amazon-phone-call-scam-uk/"
+  ]
  }
 ]

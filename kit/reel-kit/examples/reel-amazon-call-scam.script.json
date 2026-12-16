@@ -1,0 +1,51 @@
+{
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.3,
+ "gap": 0.1,
+ "music": "cyber",
+ "drama": true,
+ "title": "Fake Amazon call (UK): 'You just bought an iPhone. Press 1 to cancel'",
+ "sources": [
+  "Ofcom, Five festive scams to watch out for (26 Nov 2026): 'A call or message might claim there's been a suspicious purchase on your Amazon, PayPal or another account'; don't use the contact details given, open the official app or website yourself.",
+  "Amazon UK, 7 tips to avoid scams impersonating Amazon this Christmas (updated 17 Dec 2025): 'Amazon will not ask you to download or install any software to connect with customer service'; check the Message Centre and your orders in the app; will not ask for payment over the phone.",
+  "Which?, Beware of fake Amazon calls and emails (updated 8 Jul 2025): calls claiming an iPhone purchase on your account.",
+  "beatthescam.com Amazon phone call scam UK (31 Jul 2026): automated call, iPhone order, 'press 1' to cancel, remote-access app such as AnyDesk or TeamViewer, fake refund.",
+  "Dave and the £899 price are a made-up example."
+ ],
+ "lines": [
+  {
+   "text": "Would you press one? It's Amazon calling, about the iPhone you just bought.",
+   "caps": "Would you | *press one? | It's *Amazon | calling, | about the *iPhone | you just | bought."
+  },
+  {
+   "text": "Dave never ordered it. So he presses one, to cancel.",
+   "caps": "Dave *never | ordered it. | So he *presses | one, | to *cancel."
+  },
+  {
+   "text": "A friendly man offers a refund. He just needs Dave to install a little app.",
+   "caps": "A *friendly man | offers | a *refund. | He just needs | Dave to *install | a little *app."
+  },
+  {
+   "text": "But it isn't Amazon. And that app lets him control Dave's whole computer.",
+   "caps": "But it *isn't | Amazon. | And *that app | lets him | *control | Dave's *whole | computer."
+  },
+  {
+   "text": "Amazon will never ask you to install an app to get help.",
+   "caps": "Amazon will | *never ask you | to *install | an app | to get *help."
+  },
+  {
+   "text": "So hang up. Open the Amazon app yourself, and check your orders. No iPhone? No problem.",
+   "caps": "So *hang up. | Open the | *Amazon app | yourself, | and check | your *orders. | No *iPhone? | No *problem."
+  },
+  {
+   "text": "Comment ORDER, and I'll send you the checks.",
+   "caps": "Comment *ORDER, | and I'll send you | the *checks."
+  },
+  {
+   "text": "Send this to someone who shops on Amazon. Follow for more.",
+   "caps": "*Send this | to someone | who shops | on *Amazon. | *Follow | for more."
+  }
+ ]
+}

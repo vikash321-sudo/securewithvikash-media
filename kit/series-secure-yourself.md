@@ -24,7 +24,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 8 | That parcel text is fake | Spot scam texts and forward them | 7726 (free) | 2026-12-14 (reel-day08-parcel-text, keyword PARCEL) |
 | 9 | Spot a phishing email in 5 seconds | Check sender, link, urgency; report it | report@phishing.gov.uk | 2026-12-15 (reel-day09-phishing-email, keyword PHISH) |
 | 10 | Not sure about a link? Check it first | Scan a suspicious link safely | VirusTotal / urlscan.io | 2026-12-16 (reel-day10-check-link, keyword SCAN) |
-| 11 | Who is on your Wi-Fi? | Scan your home network for unknown devices | Fing | |
+| 11 | Who is on your Wi-Fi? | Scan your home network for unknown devices | Fing | 2026-12-17 (reel-day11-wifi, keyword WIFI) |
 | 12 | Your router still has the default password | Change router admin + Wi-Fi password | router settings, NCSC guidance | |
 | 13 | Lose your phone, keep your photos | Turn on automatic backup | iCloud / Google One built-in | |
 | 14 | Remove your number and address from Google | Request removal of personal info | Google "Results about you" | |
