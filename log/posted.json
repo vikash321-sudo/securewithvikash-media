@@ -577,5 +577,19 @@
    "https://www.which.co.uk/news/article/beware-of-fake-amazon-calls-and-emails-a62P54X1Vf5J",
    "https://beatthescam.com/guides/amazon-phone-call-scam-uk/"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "carousel",
+  "id": "incident-the-range-wilko-homebase",
+  "topic": "CDS Superstores breach (The Range, Wilko, Homebase; customers told 15-16 Dec): names, emails, phones, order details; The Range also card expiry, masked card numbers, encrypted passwords; full card numbers/CVV not taken; route and number not disclosed; ICO told; change The Range password",
+  "headline": "The Range, Wilko and Homebase say a hacker got into their systems and accessed customer details. Full card numbers are safe, they say. Got an account at The Range? Change your password.",
+  "sources": [
+   "https://www.itpro.com/cyber-resilience/cyber-attacks/the-uk-is-under-sustained-cyber-pressure-homebase-wilko-and-the-range-hit-by-cyber-attack-as-assault-on-uk-retailers-continues",
+   "https://breachnews.com/breaches/the-range-homebase-wilko-data-breach-customer-data/",
+   "https://britbrief.co.uk/crime/cybercrime/the-range-homebase-and-wilko-customers-urged-to-act-after-breach.html",
+   "https://www.theukpulse.co.uk/business/technology-of-business/the-range-wilko-and-homebase-warn-of-customer-data-breach",
+   "https://www.joe.co.uk/news/retailers-cyber-attack-data-breach-565759"
+  ]
  }
 ]

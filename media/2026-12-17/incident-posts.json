@@ -1,0 +1,56 @@
+[
+ {
+  "id": "incident-the-range-wilko-homebase",
+  "image": "incident-photo.jpg",
+  "crop_y": 0,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "UK",
+  "credit": "Photo: hazelnicholson / CC BY 2.0",
+  "credit_y": 680,
+  "date": "17 DEC 2026",
+  "stat": "3",
+  "stat_label": "SHOPS HIT",
+  "headline": "The Range, Wilko and Homebase say a hacker got into their systems and accessed customer details. Full card numbers are safe, they say. Got an account at The Range? Change your password.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "*The Range, Wilko and Homebase* are emailing customers about a data breach.",
+     "All three belong to one company, *CDS Superstores*.",
+     "It says an intruder had *temporary access* to part of its systems, and has been *blocked*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "*Not disclosed*: CDS hasn't said how it happened, or who did it.",
+     "It has told the data watchdog, the *ICO*, and brought in outside cyber experts.",
+     "New Look and Sainsbury's had incidents this month too. *No link* has been confirmed."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*All three shops*: names, emails, phone numbers and order details may be exposed. CDS *hasn't said how many* people.",
+     "*The Range only*: also card expiry dates, part-hidden card numbers and *encrypted passwords*.",
+     "*Not taken*, it says: full card numbers or security codes."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Account at *The Range*? *Change your password*, and anywhere else you used the same one.",
+     "Email or call about *your order or a refund*? *Don't tap the link*. Open the shop's site yourself.",
+     "Given a caller your bank details? Call your bank on *159*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.itpro.com/cyber-resilience/cyber-attacks/the-uk-is-under-sustained-cyber-pressure-homebase-wilko-and-the-range-hit-by-cyber-attack-as-assault-on-uk-retailers-continues",
+   "https://breachnews.com/breaches/the-range-homebase-wilko-data-breach-customer-data/",
+   "https://britbrief.co.uk/crime/cybercrime/the-range-homebase-and-wilko-customers-urged-to-act-after-breach.html",
+   "https://www.theukpulse.co.uk/business/technology-of-business/the-range-wilko-and-homebase-warn-of-customer-data-breach",
+   "https://www.joe.co.uk/news/retailers-cyber-attack-data-breach-565759"
+  ]
+ }
+]
