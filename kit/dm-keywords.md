@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-17 | WALLET, wallet, Wallet, wallets, 👛 | Scam alert: the bank code that puts your card on a scammer's phone (Fri 18 Dec 18:00) | toolkit/guides/2026-12-18-bank-code-scam.pdf | to set up |
+| 2026-12-17 | ROUTER, router, Router, routers, 🌐 | Day 12/30: your router's forgotten password (Fri 18 Dec 12:00) | toolkit/guides/2026-12-18-router-password.pdf | to set up |
 | 2026-12-16 | ORDER, order, Order, orders, 🛒 | Scam alert: fake Amazon call, press 1 to cancel (Thu 17 Dec 18:00) | toolkit/guides/2026-12-17-fake-amazon-call.pdf | to set up |
 | 2026-12-16 | WIFI, wifi, Wifi, wi-fi, 📶 | Day 11/30: is a stranger on your Wi-Fi? (Thu 17 Dec 12:00) | toolkit/guides/2026-12-17-whos-on-my-wifi.pdf | to set up |
 | 2026-12-15 | JOB, job, Job, jobs, 💼 | Scam alert: fake Christmas job, pay for your uniform (Wed 16 Dec 18:00) | toolkit/guides/2026-12-16-fake-job-scam.pdf | to set up |

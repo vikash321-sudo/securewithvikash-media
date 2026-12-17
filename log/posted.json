@@ -591,5 +591,34 @@
    "https://www.theukpulse.co.uk/business/technology-of-business/the-range-wilko-and-homebase-warn-of-customer-data-breach",
    "https://www.joe.co.uk/news/retailers-cyber-attack-data-breach-565759"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "reel",
+  "id": "reel-day12-router",
+  "topic": "Secure Yourself Day 12: router admin password; settings changed inside a router send you to a stranger (NCSC DNS hijacking advisory); find the card, type 192.168.1.254/192.168.1.1, change the admin password then the Wi-Fi password, three random words",
+  "headline": "Day 12/30: Right address, wrong place: check your router",
+  "dm_keyword": "ROUTER",
+  "sources": [
+   "https://www.ncsc.gov.uk/sites/default/files/2026-04/NCSC_APT28-exploit-routers-to-enable-DNS-hijacking-operations.pdf",
+   "https://www.nicybersecuritycentre.gov.uk/home-security",
+   "https://ico.org.uk/for-the-public/online/wifi-security/",
+   "https://www.bt.com/help/broadband/where-do-i-find-the-default-admin-password-for-my-bt-hub-",
+   "https://www.ispreview.co.uk/index.php/2025/10/survey-claims-half-of-uk-broadband-users-leave-routers-open-to-cyberattack.html"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "reel",
+  "id": "reel-wallet-code-scam",
+  "topic": "digital wallet fraud: cheap coat ad, fake shop takes card details then asks for the bank's one-time code, which adds the card to a scammer's Apple/Google Pay; treat the code like your PIN; freeze card, call 159",
+  "headline": "The bank code scam: your card on THEIR phone",
+  "dm_keyword": "WALLET",
+  "sources": [
+   "https://www.takefive-stopfraud.org.uk/protect-yourself/digital-wallet-fraud/",
+   "https://www.which.co.uk/news/article/how-fraudsters-could-steal-your-card-without-it-leaving-your-wallet-aBr2y9W3kbxm",
+   "https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/",
+   "https://yourlocalcomputerguy.co.uk/blog/uk-scam-alerts-july-2026.html"
+  ]
  }
 ]

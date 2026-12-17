@@ -1,0 +1,51 @@
+{
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.4,
+ "gap": 0.1,
+ "music": "cyber",
+ "title": "Day 12/30: Your router's forgotten password (change the admin login)",
+ "sources": [
+  "NCSC advisory, 'APT28 exploit routers to enable DNS hijacking operations' (7 Apr 2026): attackers changed routers' DHCP/DNS settings; devices on the network inherited them; lookups for email/login domains went to attacker-owned servers, harvesting passwords. (Those attacks used a router flaw, so the guide also says: update the router.)",
+  "NI Cyber Security Centre, Secure your home: 'Default usernames such as admin and passwords like password are not secure'; change the default username and password to log into the device; change the Wi-Fi password; three random words.",
+  "ICO, Wi-Fi security: type the router's IP address (something like 192.168.1.1 or 192.168.1.254) in a browser; log in; you can change the administrator's password.",
+  "BT help: admin password is on the Hub settings card on the back; type 192.168.1.254; Advanced Settings > System (Smart Hub 2).",
+  "ISPreview / Broadband Genie survey (24 Oct 2025, 3,242 UK internet users): more than 80% left both router name and admin credentials at factory defaults.",
+  "Priya and her email are a made-up example."
+ ],
+ "lines": [
+  {
+   "text": "Would you log in here? Right address. But it goes to a stranger.",
+   "caps": "Would you | *log in here? | Right *address. | But it goes | to a *stranger."
+  },
+  {
+   "text": "Priya typed it herself. No bad link.",
+   "caps": "Priya *typed it | herself. | *No bad link."
+  },
+  {
+   "text": "Someone got into her router, and changed where it sends her.",
+   "caps": "Someone got | into her *router, | and changed | *where it | sends her."
+  },
+  {
+   "text": "In one UK survey, most people had never changed that login.",
+   "caps": "In one | *UK survey, | *most people | had *never | changed | that *login."
+  },
+  {
+   "text": "So find the card on your router. Type its address in your browser, and sign in.",
+   "caps": "So find | the *card | on your router. | Type its *address | in your | browser, | and *sign in."
+  },
+  {
+   "text": "Change the admin password, then the Wi-Fi one. Use three random words.",
+   "caps": "Change the | *admin password, | then the | *Wi-Fi one. | Use *three | random words."
+  },
+  {
+   "text": "Comment ROUTER, and I'll send you the steps.",
+   "caps": "Comment *ROUTER, | and I'll send you | the *steps."
+  },
+  {
+   "text": "That's Day twelve. Tomorrow: lose your phone, keep your photos. Follow for more.",
+   "caps": "That's *Day twelve. | *Tomorrow: | lose your *phone, | keep your | *photos. | *Follow | for more."
+  }
+ ]
+}

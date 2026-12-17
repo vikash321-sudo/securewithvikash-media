@@ -1,0 +1,50 @@
+{
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.4,
+ "gap": 0.1,
+ "music": "cyber",
+ "title": "The bank code scam (UK): the code that puts your card on a scammer's phone",
+ "sources": [
+  "Take Five to Stop Fraud, Digital wallet fraud: 'a criminal steals your card details, tricks you into sharing a onetime passcode and adds your card to a digital wallet on their own phone'; treat onetime passcodes as carefully as your PIN.",
+  "Which?, How fraudsters could steal your card without it ever leaving your wallet (20 Aug 2025): fake ad or phishing text, fake site takes card details, sets up a digital wallet in real time, then asks for the OTP 'to authorise the payment'; freeze the card, many banks reachable on 159.",
+  "Google fraud and scams advisory (10 Dec 2026, via PPC Land): phished card details and bank verification codes added to a digital wallet on the scammer's phone, then tap to pay.",
+  "Britain Herald (4 Jan 2026): Santander: digital wallet fraud the second biggest cause of card scam losses last year.",
+  "Owen, the coat and the prices are a made-up example."
+ ],
+ "lines": [
+  {
+   "text": "Would you type in this code? Your bank just texted it.",
+   "caps": "Would you | type in | *this code? | Your *bank | just texted it."
+  },
+  {
+   "text": "Owen finds a cheap coat in an ad. He pays, and the page wants a code.",
+   "caps": "Owen finds | a *cheap coat | in an *ad. | He *pays, | and the page | wants a *code."
+  },
+  {
+   "text": "But it wasn't for the coat. It put his card on a scammer's phone.",
+   "caps": "But it *wasn't | for the coat. | It put | *his card | on a | *scammer's phone."
+  },
+  {
+   "text": "Now a stranger can tap and pay with it. And Owen's card never left his pocket.",
+   "caps": "Now a | *stranger | can *tap | and pay | with it. | And Owen's card | *never left | his pocket."
+  },
+  {
+   "text": "Treat that code like your PIN. Never type it into a page from an ad.",
+   "caps": "Treat that code | like your *PIN. | *Never type it | into a page | from an *ad."
+  },
+  {
+   "text": "Already did? Freeze your card, and call one five nine.",
+   "caps": "*Already did? | *Freeze | your card, | and call | *one five nine."
+  },
+  {
+   "text": "Comment WALLET, and I'll send you the checks.",
+   "caps": "Comment *WALLET, | and I'll send you | the *checks."
+  },
+  {
+   "text": "Send this to a bargain hunter. Follow for more.",
+   "caps": "*Send this | to a *bargain | hunter. | *Follow | for more."
+  }
+ ]
+}

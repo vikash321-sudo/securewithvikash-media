@@ -291,6 +291,12 @@ render them **two at a time in parallel** in one foreground command with a 60000
 **Two fixes to make after every new_video.sh (16 Dec):** (1) set `const fade = 1` in `src/main.js`, or frame 1 is black instead of the hook;
 (2) `screen(vec3, cam)` is not exported by look2d.js: define it in shots.js (a missing import makes `capture.mjs check` hang).
 
+**Shared helpers (17 Dec):** `deep-dive/core/reelkit.js` now exports `V3, lerpV, DARK, rr, hookCard, fitCard, screenCard, finger, longHair, walkPose, sit, screen`:
+import them instead of pasting them into every shots.js. `cyber.js` gained `router3d(xmat?)` (home router, also as x-ray glass) and `shopTill(E)`
+(shop with a card terminal). ElevenLabs returns exact word times: write them straight into data/words.json + lines.json. Carousel explainer slides hold 3 points
+of about 18 words; a 4th runs into the footer.
+**Sound test is finished (reels of 15-17 Dec): reels are calm again from 18 Dec. The 18 Dec run still does the comparison described in section 2.**
+
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
 "content YYYY-MM-DD", push. Public URL: `https://raw.githubusercontent.com/<user>/securewithvikash-media/main/<path>`.

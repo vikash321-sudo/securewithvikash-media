@@ -206,3 +206,30 @@ export function car(col = '#3E6FB0') {
   return { group: g, blaster: bl, led, wheels,
     xray(k, xmat) { realMats.forEach(([o, m]) => { const inBl = bl.children.includes(o) || o === led; o.material = k > 0.5 && !inBl ? xmat : m; }); if (k > 0.5) bl.children.forEach((o) => { if (o.isMesh && o !== led) o.material = redM; }); } };
 }
+
+// ═════════ HOME ROUTER + SHOP TILL (added 17 Dec 2026: Day 12 router reel, wallet code scam reel) ═════════
+/** an upright home router (pivot at its base, front faces +z, 0.3 m wide). .leds(t, col) blinks; pass xmat for the cyan-glass version with a red threat inside (.threat) */
+export function router3d(xmat = null) {
+  const g = new THREE.Group(), geo = mesh((p) => rbox(p, [0, 0.12, 0], [0.15, 0.1, 0.03], 0.018), [[-0.18, 0, -0.05], [0.18, 0.24, 0.05]], 0.006);
+  const M = xmat || std('#F7F8FA', 0.35), D = xmat || std('#2B3038', 0.45);
+  const b = new THREE.Mesh(geo, M); if (!xmat) sh(b); g.add(b);
+  const foot = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.016, 0.11), D); foot.position.y = 0.01; g.add(foot);
+  for (const x of [-0.12, 0.12]) { const a = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.01, 0.2, 14), D); a.position.set(x, 0.31, -0.03); a.rotation.z = -x * 1.4; if (!xmat) sh(a); g.add(a); }
+  const L = []; for (let i = 0; i < 4; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.0075, 12, 10), new THREE.MeshBasicMaterial({ color: '#37C871', toneMapped: false })); l.position.set(-0.06 + i * 0.04, 0.075, 0.032); g.add(l); L.push(l); }
+  let threat = null; if (xmat) { threat = new THREE.Mesh(new THREE.IcosahedronGeometry(0.04, 1), new THREE.MeshBasicMaterial({ color: '#FF3B3B', toneMapped: false })); threat.position.set(0, 0.14, 0); g.add(threat); }
+  return { group: g, threat, leds(t, col = '#37C871') { L.forEach((l, i) => l.material.color.set(Math.sin(t * (7 + i * 2.3) + i) > -0.3 ? col : '#9AA3B2')); } };
+}
+/** a bright shop: shelves of boxes behind, a counter on the right with a card terminal. Customer stands at (0,0,0) facing +x, cashier at .cashier facing -x; camera on the +z side. .terminal.draw(fn) paints its 200x260 screen */
+export function shopTill(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.5; scene.background = new THREE.Color('#F1EEE8');
+  const fl = sh(new THREE.Mesh(new THREE.PlaneGeometry(14, 12), std('#D9D3C8', 0.5))); fl.rotation.x = -Math.PI / 2; scene.add(fl);
+  scene.add(box(14, 4, 0.2, std('#E9F0F4', 0.9), 0, 2, -2.2));
+  const cols = ['#D9534F', '#3E7CC9', '#F2B233', '#5E9A50', '#8E5EA2', '#E87A8C', '#2B3550', '#5FB7B0'], wood = std('#C79A6B', 0.6);
+  for (let r = 0; r < 5; r++) { scene.add(box(6.4, 0.05, 0.5, wood, 0, 0.35 + r * 0.5, -1.85)); for (let i = 0; i < 19; i++) { const h = 0.2 + rnd(r * 21 + i) * 0.2; scene.add(box(0.22 + rnd(i + r) * 0.06, h, 0.26, std(cols[Math.floor(rnd(r * 7.7 + i * 3.3) * 8)], 0.55), -3 + i * 0.33, 0.375 + r * 0.5 + h / 2, -1.8)); } }
+  scene.add(box(0.62, 0.95, 2.0, std('#F7F4EE', 0.6), 0.98, 0.475, 0)); scene.add(box(0.7, 0.05, 2.1, wood, 0.98, 0.97, 0));
+  const tg = new THREE.Group(); tg.position.set(0.8, 0.995, 0.22); scene.add(tg); tg.add(sh(new THREE.Mesh(mesh((p) => rbox(p, [0, 0.05, 0], [0.05, 0.04, 0.085], 0.015), [[-0.08, -0.01, -0.12], [0.08, 0.12, 0.12]], 0.005), std('#23272E', 0.4))));
+  const c = document.createElement('canvas'); c.width = 200; c.height = 260; const sg = c.getContext('2d'), tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.075, 0.1), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); scr.rotation.x = -Math.PI / 2; scr.rotation.z = -Math.PI / 2; scr.position.y = 0.0925; tg.add(scr);
+  const L = lightRig(scene, { key: '#FFF1DC', keyI: 3.6, keyPos: [-1.5, 4.5, 4], target: [0.4, 1, 0], rimCol: '#DCE8FF', rimI: 0.9, hemiI: 1.1, shadowBox: 3.5 });
+  return { scene, lights: L, cashier: V(1.75, 0, 0), terminal: { group: tg, draw(fn) { sg.setTransform(1, 0, 0, 1, 0, 0); fn(sg, 200, 260); tex.needsUpdate = true; } } };
+}
