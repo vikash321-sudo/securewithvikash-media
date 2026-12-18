@@ -620,5 +620,47 @@
    "https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/",
    "https://yourlocalcomputerguy.co.uk/blog/uk-scam-alerts-july-2026.html"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "carousel",
+  "id": "incident-yotpo-review-breach",
+  "topic": "Yotpo review/loyalty platform breach (Yotpo learned of claims before 10 Dec, contained 14 Dec): shopper names, emails, phones, order details; UK brands Ann Summers (customers emailed 16 Dec, ICO told), Liverpool FC, Simba Sleep; cards/passwords not taken; route not disclosed; no group claim; watch for fake order emails",
+  "headline": "Hackers got into Yotpo, a shop review system, exposing shoppers' names, emails and orders at UK brands including Ann Summers and Liverpool FC. Watch for fake order emails.",
+  "sources": [
+   "https://www.yotpo.com/blog/notice-of-security-incident.md",
+   "https://www.techdigest.tv/2026/12/ann-summers-customer-data-accessed-in-latest-wave-of-uk-retail-cyber-attacks.html",
+   "https://ukpulse.co.uk/news/yotpo-cyber-hack-compromises-customer-data-at-liverpool-fc-and-ann-summers",
+   "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/amp/"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "reel",
+  "id": "reel-day13-backup",
+  "topic": "Secure Yourself Day 13: lose your phone, keep your photos; phone taken from a café table; iCloud Backup (Settings > name > iCloud > iCloud Backup) and Google Photos backup (profile > Photos settings > Backup)",
+  "headline": "Day 13/30: Phone stolen? Your photos don't have to go too",
+  "dm_keyword": "BACKUP",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://support.apple.com/en-us/108366",
+   "https://support.google.com/photos/answer/6193313?hl=en&co=GENIE.Platform%3DAndroid",
+   "https://support.google.com/photos/answer/6193313?hl=en-GB&co=GENIE.Platform%3DiOS"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "reel",
+  "id": "reel-caller-knows",
+  "topic": "data-breach-informed impersonation call: caller knows your name, address and last order (Yotpo shop breach this month); knowing details is not proof; hang up, call the number on your card from another phone",
+  "headline": "The scam call that knows your address (UK)",
+  "dm_keyword": "CALLBACK",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://www.yotpo.com/blog/notice-of-security-incident.md",
+   "https://www.techdigest.tv/2026/12/ann-summers-customer-data-accessed-in-latest-wave-of-uk-retail-cyber-attacks.html",
+   "https://uk.news.yahoo.com/cumbria-police-warn-convincing-phone-114021179.html",
+   "https://jointheclaim.com/scam-alert-update-december-2026"
+  ]
  }
 ]

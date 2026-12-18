@@ -26,7 +26,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 10 | Not sure about a link? Check it first | Scan a suspicious link safely | VirusTotal / urlscan.io | 2026-12-16 (reel-day10-check-link, keyword SCAN) |
 | 11 | Who is on your Wi-Fi? | Scan your home network for unknown devices | Fing | 2026-12-17 (reel-day11-wifi, keyword WIFI) |
 | 12 | Your router still has the default password | Change router admin + Wi-Fi password | router settings, NCSC guidance | 2026-12-18 (reel-day12-router, keyword ROUTER) |
-| 13 | Lose your phone, keep your photos | Turn on automatic backup | iCloud / Google One built-in | |
+| 13 | Lose your phone, keep your photos | Turn on automatic backup | iCloud / Google One built-in | 2026-12-19 (reel-day13-backup, keyword BACKUP) |
 | 14 | Remove your number and address from Google | Request removal of personal info | Google "Results about you" | |
 | 15 | Who can see your Instagram and Facebook? | Run the privacy checkup | Meta Privacy Center / Privacy Checkup | |
 | 16 | Your photos show where you live | Check and strip location data | Jimpl / phone camera location setting | |
