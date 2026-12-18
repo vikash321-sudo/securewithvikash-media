@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-18 | CALLBACK, callback, Callback, call back, 📞 | Scam alert: the caller who knows your details (Sat 19 Dec 18:00) | toolkit/guides/2026-12-19-caller-knows-your-details.pdf | to set up |
+| 2026-12-18 | BACKUP, backup, Backup, back up, ☁️ | Day 13/30: lose your phone, keep your photos (Sat 19 Dec 12:00) | toolkit/guides/2026-12-19-phone-backup.pdf | to set up |
 | 2026-12-17 | WALLET, wallet, Wallet, wallets, 👛 | Scam alert: the bank code that puts your card on a scammer's phone (Fri 18 Dec 18:00) | toolkit/guides/2026-12-18-bank-code-scam.pdf | to set up |
 | 2026-12-17 | ROUTER, router, Router, routers, 🌐 | Day 12/30: your router's forgotten password (Fri 18 Dec 12:00) | toolkit/guides/2026-12-18-router-password.pdf | to set up |
 | 2026-12-16 | ORDER, order, Order, orders, 🛒 | Scam alert: fake Amazon call, press 1 to cancel (Thu 17 Dec 18:00) | toolkit/guides/2026-12-17-fake-amazon-call.pdf | to set up |

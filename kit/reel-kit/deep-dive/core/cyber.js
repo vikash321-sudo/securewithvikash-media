@@ -141,7 +141,7 @@ export function xrayUsb(xmat) {
 }
 
 // ═════════ HOUSE FRONT (sunny street: brick terrace, front door, path, pavement) ═════════
-export function houseFront(E) {
+export function houseFront(E, { doorNum = '12' } = {}) {
   const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.3;
   scene.background = skyTex(); scene.fog = new THREE.Fog('#BFD8EE', 30, 80);
   const ground = sh(new THREE.Mesh(new THREE.PlaneGeometry(80, 80), std('#ffffff', 0.95, { map: grassTex() }))); ground.rotation.x = -Math.PI / 2; scene.add(ground);
@@ -153,7 +153,7 @@ export function houseFront(E) {
   scene.add(building(10, 6.6, 6, 0, -3.95, 0, null));
   scene.add(building(10, 6.6, 6, -10.4, -3.95, 0, null)); scene.add(building(10, 6.6, 6, 10.4, -3.95, 0, null));
   // door number + step + low hedge
-  const t = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#F4F1EA'; g.fillRect(0, 0, w, h); g.fillStyle = '#1F2A44'; g.font = '900 170px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('12', w / 2, h / 2 + 6); });
+  const t = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#F4F1EA'; g.fillRect(0, 0, w, h); g.fillStyle = '#1F2A44'; g.font = '900 170px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(doorNum, w / 2, h / 2 + 6); });
   const num = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshStandardMaterial({ map: t })); num.position.set(1.35, 1.9, -0.88); scene.add(num);
   scene.add(box(2.4, 0.12, 0.6, std('#D8D2C6', 0.7), 0, 0.06, -0.65));
   const hedge = std('#4F8F45', 0.8); for (const x of [-3, 3]) scene.add(box(4, 0.7, 0.5, hedge, x, 0.35, 4.6));
@@ -232,4 +232,42 @@ export function shopTill(E) {
   const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.075, 0.1), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); scr.rotation.x = -Math.PI / 2; scr.rotation.z = -Math.PI / 2; scr.position.y = 0.0925; tg.add(scr);
   const L = lightRig(scene, { key: '#FFF1DC', keyI: 3.6, keyPos: [-1.5, 4.5, 4], target: [0.4, 1, 0], rimCol: '#DCE8FF', rimI: 0.9, hemiI: 1.1, shadowBox: 3.5 });
   return { scene, lights: L, cashier: V(1.75, 0, 0), terminal: { group: tg, draw(fn) { sg.setTransform(1, 0, 0, 1, 0, 0); fn(sg, 200, 260); tex.needsUpdate = true; } } };
+}
+
+// ═════════ CAFÉ (added 18 Dec 2026: Day 13 backup reel) ═════════
+/** bright café: big window wall, counter with a coffee machine on the left, round tables. Hero table at the origin
+ *  (top at y 0.74, radius 0.38); seat a Human at (0, 0, 0.55) with rotation.y = PI to face it. .cups = Group list */
+export function cafe(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.5; scene.background = new THREE.Color('#F4EEE4');
+  const floorT = canvasTex(512, 512, (g, w, h) => { for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { const l = (i + j) % 2 ? 228 : 196; g.fillStyle = `rgb(${l},${l - 12},${l - 30})`; g.fillRect(i * 64, j * 64, 64, 64); } }, [6, 6]);
+  const fl = sh(new THREE.Mesh(new THREE.PlaneGeometry(16, 14), std('#ffffff', 0.55, { map: floorT }))); fl.rotation.x = -Math.PI / 2; scene.add(fl);
+  const wall = std('#F2E6D3', 0.9); scene.add(box(16, 4, 0.2, wall, 0, 2, -2.6)); scene.add(box(0.2, 4, 10, std('#E9D7BE', 0.9), -4.2, 2, 1));
+  // big window on the back wall with sky + frame
+  const sky = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 2.0), new THREE.MeshBasicMaterial({ map: skyTex() })); sky.position.set(1.3, 1.9, -2.49); scene.add(sky);
+  const frm = std('#2F3B35', 0.5); for (const [w, h, x, y] of [[4.8, 0.09, 1.3, 2.93], [4.8, 0.09, 1.3, 0.88], [0.09, 2.1, -1.05, 1.9], [0.09, 2.1, 3.65, 1.9], [0.06, 2.0, 1.3, 1.9]]) scene.add(box(w, h, 0.12, frm, x, y, -2.44));
+  // sign
+  const st = canvasTex(1024, 200, (g, w, h) => { g.fillStyle = '#2F3B35'; g.fillRect(0, 0, w, h); g.fillStyle = '#F6E7C8'; g.font = '900 120px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('CAFÉ', w / 2, h / 2 + 6); });
+  const sg = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.31), new THREE.MeshStandardMaterial({ map: st })); sg.position.set(-2.6, 3.2, -2.49); scene.add(sg);
+  // counter + coffee machine + cakes
+  const wood = std('#B9824F', 0.55); scene.add(box(2.6, 1.0, 0.7, std('#3F5A4E', 0.6), -2.6, 0.5, -1.9)); scene.add(box(2.7, 0.06, 0.8, wood, -2.6, 1.03, -1.9));
+  scene.add(box(0.5, 0.5, 0.4, std('#C9CED6', 0.25, { metalness: 0.8 }), -3.3, 1.31, -2.0)); scene.add(box(0.5, 0.08, 0.42, std('#22252A', 0.4), -3.3, 1.6, -2.0));
+  for (let i = 0; i < 3; i++) { const c = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.09, 24), std(['#E8B4C0', '#F2D7A0', '#9B6A44'][i], 0.6))); c.position.set(-2.4 + i * 0.32, 1.11, -1.85); scene.add(c); }
+  // tables
+  const top = new THREE.MeshPhysicalMaterial({ color: '#F7F3EC', roughness: 0.35, clearcoat: 0.5 }), iron = std('#2E3238', 0.4, { metalness: 0.6 }), chairM = std('#C66B3D', 0.55);
+  const cups = [];
+  const table = (x, z, chairs) => {
+    const t = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.38, 0.04, 40), top)); t.position.set(x, 0.74, z); scene.add(t);
+    const leg = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.72, 12), iron)); leg.position.set(x, 0.36, z); scene.add(leg);
+    const ft = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.24, 0.03, 24), iron)); ft.position.set(x, 0.015, z); scene.add(ft);
+    const cup = new THREE.Group(); cup.add(sh(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.032, 0.08, 20), std('#FFFFFF', 0.3)))); const cof = new THREE.Mesh(new THREE.CircleGeometry(0.036, 20), std('#5A3A22', 0.4)); cof.rotation.x = -Math.PI / 2; cof.position.y = 0.035; cup.add(cof);
+    cup.position.set(x - 0.14, 0.8, z + 0.05); scene.add(cup); cups.push(cup);
+    for (const a of chairs) { const c = new THREE.Group(); c.position.set(x + Math.sin(a) * 0.62, 0, z + Math.cos(a) * 0.62); c.rotation.y = a; c.add(box(0.44, 0.05, 0.42, chairM, 0, 0.46, 0)); c.add(box(0.44, 0.42, 0.05, chairM, 0, 0.7, 0.2)); for (const [lx, lz] of [[-0.19, -0.18], [0.19, -0.18], [-0.19, 0.18], [0.19, 0.18]]) c.add(box(0.03, 0.46, 0.03, iron, lx, 0.23, lz)); scene.add(c); }
+  };
+  table(0, 0, [0]); table(-1.6, 0.6, [0, Math.PI]); table(1.7, 0.9, [Math.PI / 2]); table(-0.4, -1.4, [Math.PI * 0.75]); table(2.6, -1.2, [-Math.PI / 2]);
+  // plant
+  const pot = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.4, 24), std('#C8734A', 0.6))); pot.position.set(3.6, 0.2, -2.0); scene.add(pot);
+  for (let i = 0; i < 9; i++) { const l = sh(new THREE.Mesh(new THREE.SphereGeometry(0.16, 14, 10), std('#5E9A50', 0.6))); l.scale.set(0.6, 1.7, 0.4); l.position.set(3.6 + Math.sin(i * 2.4) * 0.15, 0.6 + (i % 3) * 0.12, -2.0 + Math.cos(i * 2.4) * 0.15); l.rotation.z = Math.sin(i * 2.4) * 0.6; scene.add(l); }
+  const L = lightRig(scene, { key: '#FFE8C8', keyI: 3.8, keyPos: [1.5, 4.5, -4], target: [0, 0.8, 0], rimCol: '#DCE8FF', rimI: 0.9, hemiI: 1.1, shadowBox: 4 });
+  const fill = new THREE.DirectionalLight('#FFF3E6', 1.4); fill.position.set(2, 3, 5); scene.add(fill);
+  return { scene, lights: L, cups };
 }
