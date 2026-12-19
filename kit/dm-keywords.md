@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-19 | REFUND, refund, Refund, refunds, 💷 | Scam alert: fake HMRC tax refund text (Sun 20 Dec 18:00) | toolkit/guides/2026-12-20-fake-hmrc-refund-text.pdf | to set up |
+| 2026-12-19 | REMOVE, remove, Remove, removal, 🧹 | Day 14/30: get your address off Google (Sun 20 Dec 12:00) | toolkit/guides/2026-12-20-results-about-you.pdf | to set up |
 | 2026-12-18 | CALLBACK, callback, Callback, call back, 📞 | Scam alert: the caller who knows your details (Sat 19 Dec 18:00) | toolkit/guides/2026-12-19-caller-knows-your-details.pdf | to set up |
 | 2026-12-18 | BACKUP, backup, Backup, back up, ☁️ | Day 13/30: lose your phone, keep your photos (Sat 19 Dec 12:00) | toolkit/guides/2026-12-19-phone-backup.pdf | to set up |
 | 2026-12-17 | WALLET, wallet, Wallet, wallets, 👛 | Scam alert: the bank code that puts your card on a scammer's phone (Fri 18 Dec 18:00) | toolkit/guides/2026-12-18-bank-code-scam.pdf | to set up |

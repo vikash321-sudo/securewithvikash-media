@@ -662,5 +662,46 @@
    "https://uk.news.yahoo.com/cumbria-police-warn-convincing-phone-114021179.html",
    "https://jointheclaim.com/scam-alert-update-december-2026"
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "carousel",
+  "id": "incident-hmrc-breach-reprimand",
+  "topic": "HMRC data breach, ICO reprimand (18 Dec 2026): unpatched 2017 Oracle WebLogic flaw on a legacy server, hackers in 2023 took names, home addresses and call dates/times of 8.5 million people; NCSC alerted HMRC Jan 2024; no tax accounts accessed; people not notified; no group named; expect fake HMRC texts, forward to 60599",
+  "headline": "Hackers took the names and home addresses of 8.5 million people from an old HMRC system in 2023, the UK data watchdog says. They were never told. Expect fake HMRC texts.",
+  "sources": [
+   "https://breachnews.com/breaches/hmrc-data-breach-8-5-million-ico-reprimand/",
+   "https://cybersixt.com/originals/hmrc-data-breach",
+   "https://gazewire.com/technology-innovation/cybersecurity/uk-tax-agency-left-8-5-million-breach-victims-uninformed-watchdog-finds",
+   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "reel",
+  "id": "reel-day14-results-about-you",
+  "topic": "Secure Yourself Day 14: is your home address on Google? buyer of a sofa only knew Priya's name, search showed her phone and address on a directory site; Google app > profile picture > Results about you > add phone and address > Request to remove; alerts for new results; hides from Google Search not the site",
+  "headline": "Day 14/30: Is your home address on Google? Remove it free",
+  "dm_keyword": "REMOVE",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://support.google.com/websearch/answer/12719076?hl=en",
+   "https://support.google.com/websearch/answer/9673730",
+   "https://www.which.co.uk/news/article/how-to-remove-personal-information-from-google-aoSCJ3N9Bk3l"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "reel",
+  "id": "reel-hmrc-refund-text",
+  "topic": "fake HMRC tax refund text: knows your name, link to fake GOV.UK page asking for bank details; HMRC never asks for personal or bank details by text; HMRC breach (8.5M names and addresses, ICO 18 Dec) means a name proves nothing; forward to 60599 and delete",
+  "headline": "The fake HMRC tax refund text (UK)",
+  "dm_keyword": "REFUND",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://gov.uk/guidance/check-if-a-text-message-youve-received-from-hmrc-is-genuine",
+   "https://www.gov.uk/government/publications/phishing-and-bogus-emails-hm-revenue-and-customs-examples/phishing-emails-and-bogus-contact-hm-revenue-and-customs-examples",
+   "https://breachnews.com/breaches/hmrc-data-breach-8-5-million-ico-reprimand/"
+  ]
  }
 ]
