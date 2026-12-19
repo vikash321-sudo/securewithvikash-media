@@ -1,0 +1,21 @@
+{
+ "title": "Day 14/30: Is your home address on Google? (Results about you)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.4, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Google Search Help, 'Find and remove personal info in Google Search results' (support.google.com/websearch/answer/12719076): find out if your home address, phone number or email shows up; app: profile picture, Menu, Results about you; web: myactivity.google.com/results-about-you; select a result, Request to remove; notifications when new results are found; removal from Google Search doesn't remove it from the internet; some features for over-18s in certain markets.",
+  "Which? (20 Nov 2025), 'How to remove personal information from Google': UK guide to the free Results About You tool; email alerts; first check usually under six hours.",
+  "Priya, the buyer and the directory page are a made-up example."
+ ],
+ "lines": [
+  {"text": "Is your home address one Google search away?", "caps": "Is your | *home address | one Google | *search away?"},
+  {"text": "Priya sold a sofa online. The buyer only knew her name.", "caps": "Priya sold | a *sofa online. | The buyer | only knew | her *name."},
+  {"text": "He searched it, and found her phone number and her home address.", "caps": "He *searched it, | and found | her *phone number | and her | *home address."},
+  {"text": "Here's the fix. In the Google app, tap your picture, then Results about you.", "caps": "Here's the *fix. | In the | Google app, | tap your *picture, | then *Results | about you."},
+  {"text": "Add your phone and address, then tap Request to remove.", "caps": "Add your | *phone | and *address, | then tap | *Request | to remove."},
+  {"text": "Google hides those results, and alerts you if new ones appear.", "caps": "Google *hides | those results, | and *alerts you | if new ones | appear."},
+  {"text": "Comment REMOVE, and I'll send you the steps.", "caps": "Comment *REMOVE, | and I'll send you | the *steps."},
+  {"text": "That's Day fourteen. Tomorrow: who can see your Instagram and Facebook? Follow for more.", "caps": "That's *Day fourteen. | *Tomorrow: | who can see | your *Instagram | and Facebook? | *Follow | for more."}
+ ]
+}

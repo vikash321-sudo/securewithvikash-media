@@ -1,0 +1,22 @@
+{
+ "title": "Fake HMRC tax refund text (UK): 'you're owed a refund'",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.6, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "GOV.UK, 'Check if a text message you've received from HMRC is genuine' (updated 5 Oct 2026): 'HMRC will never ask for personal or financial information when we send text messages'; refund texts will not ask for personal or financial information or provide links; forward suspicious texts to 60599 or email phishing@hmrc.gov.uk, then delete them.",
+  "GOV.UK, HMRC phishing examples: do not open attachments or click any links in an unexpected email or text message.",
+  "BreachNews, CyberSIXT, The Record (18 Dec 2026): the ICO reprimanded HMRC; attackers used an unpatched 2017 Oracle WebLogic flaw in 2023 and took names, home addresses and call dates/times of 8.5 million people; no tax accounts accessed; HMRC: 'Customers do not need to contact us.'",
+  "Dave, the £ amount and the fake page are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you tap this? HMRC says you're owed a tax refund.", "caps": "Would you *tap this? | HMRC says | you're owed | a tax *refund."},
+  {"text": "It even knows Dave's name. So he taps.", "caps": "It even knows | *Dave's name. | So he *taps."},
+  {"text": "It looks like GOV.UK, and asks for his bank details.", "caps": "It looks like | *GOV.UK, | and asks for | his *bank details."},
+  {"text": "But it's a scammer. HMRC never asks for bank details by text.", "caps": "But it's a *scammer. | HMRC *never asks | for bank details | by *text."},
+  {"text": "And this week we learned hackers took eight and a half million names and addresses from HMRC.", "caps": "And this week | we learned | *hackers took | *8.5 million | names and | *addresses | from HMRC."},
+  {"text": "So your name proves nothing. Don't tap. Forward it to six oh five nine nine.", "caps": "So your name | proves *nothing. | *Don't tap. | Forward it | to *60599."},
+  {"text": "Comment REFUND, and I'll send you the warning signs.", "caps": "Comment *REFUND, | and I'll send you | the warning *signs."},
+  {"text": "Send this to your dad. Follow for more.", "caps": "*Send this | to your *dad. | *Follow | for more."}
+ ]
+}
