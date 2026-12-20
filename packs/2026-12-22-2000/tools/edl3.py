@@ -14,7 +14,7 @@ for w,ix in M:
     parts=w.split(' ')
     for k,p in enumerate(parts):
         words.append((p,a+(b-a)*k/len(parts),a+(b-a)*(k+1)/len(parts)))
-GAP=0.22;PRE=0.06;POST=0.08
+GAP=0.35;PRE=0.08;POST=0.14
 rng=[]
 for w,a,b in words:
     if rng and a-rng[-1][1]<=GAP: rng[-1][1]=b;rng[-1][2].append((w,a,b))
@@ -28,6 +28,6 @@ for i,(a,b,wl) in enumerate(rng):
     edl.append({'clip':'orig','src':SRC,'in':round(a0,3),'out':round(b0,3),'at':round(t,3)})
     for w,x,y in wl: caps.append({'w':w,'s':round(t+x-a0,3),'e':round(t+y-a0,3)})
     t+=b0-a0
-edl[-1]['out']=round(edl[-1]['out']+0.6,3);t+=0.6
+_o=edl[-1]['out'];edl[-1]['out']=33.88;t+=33.88-_o
 json.dump({'edl':edl,'caps':caps,'dur':t},open('/home/user/work3/edl.json','w'),indent=1)
 print('dur',round(t,2),'cuts',len(edl))

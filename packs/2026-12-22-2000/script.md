@@ -9,9 +9,9 @@ Someone could be reading your WhatsApp right now, and you might never notice. If
 
 ## On screen
 - 0 s: CHECK IN 10 SECONDS · IS SOMEONE READING YOUR WHATSAPP? (full frame)
-- 3.6 s: "One scan. Still linked." phone → QR code → their laptop · STILL LINKED
-- 9.2 s: "Check it right now." 1 Open WhatsApp · 2 Settings · 3 Linked devices
-- 13.9 s: "Don't know it? Log out." device list, unknown Windows laptop → Log out → Logged out ✓ · Done.
-- 18.2 s: Comment "LINKED" and I'll send you the steps (full frame)
-- 20.6 s: SHARE THIS with your family group + One scam a day · Follow → Following
-- 24.8 s to end: TOMORROW · The scam hitting people selling on Marketplace
+- 4.2 s: "One scan. Still linked." phone → QR code → their laptop · STILL LINKED
+- 10.5 s: "Check it right now." 1 Open WhatsApp · 2 Settings · 3 Linked devices
+- 16.0 s: "Don't know it? Log out." device list, unknown Windows laptop → Log out → Logged out ✓ · Done.
+- 21.1 s: Comment "LINKED" and I'll send you the steps (full frame)
+- 23.9 s: SHARE THIS with your family group + One scam a day · Follow → Following
+- 28.6 s to end: TOMORROW · The scam hitting people selling on Marketplace
