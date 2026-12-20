@@ -703,5 +703,48 @@
    "https://www.gov.uk/government/publications/phishing-and-bogus-emails-hm-revenue-and-customs-examples/phishing-emails-and-bogus-contact-hm-revenue-and-customs-examples",
    "https://breachnews.com/breaches/hmrc-data-breach-8-5-million-ico-reprimand/"
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "carousel",
+  "id": "incident-booking-id-check-breach",
+  "topic": "Booking.com third-party identity verification (KYC) provider breach (customers notified ~16-18 Dec): personal info from ID documents, images submitted during verification and check results may have been accessed; Booking.com's own systems not affected; provider unnamed (AU10TIX link reported, unconfirmed); route, date and number not disclosed; no group claim; passwords, cards, reservations not listed; don't re-upload ID from links",
+  "headline": "Booking.com says an outsider may have accessed ID details and photos some customers uploaded to verify their identity, after a breach at its ID-check company. Never re-upload ID from a link.",
+  "sources": [
+   "https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details",
+   "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
+   "https://www.scworld.com/brief/booking-com-reports-data-breach-at-third-party-identity-verification-provider",
+   "https://allaboutcookies.org/booking-com-id-verification-data-breach"
+  ],
+  "slot": "2026-12-20 15:00 TikTok (notification)"
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "reel",
+  "id": "reel-day15-privacy-checkup",
+  "topic": "Secure Yourself Day 15: who can see your Facebook and Instagram? Emma's public profile (birthday, town, mum's name) read by a scammer who messages her mum; Facebook Menu > Settings & privacy > Privacy Checkup, posts and look-up to Friends; Instagram Private account",
+  "headline": "Would you tell a stranger your birthday, your town, and your mum's name?",
+  "dm_keyword": "PRIVATE",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://about.fb.com/news/2020/01/privacy-checkup/",
+   "https://www.meta.com/en-gb/safety/topics/safety-basics/tools/privacy/",
+   "https://www.teksure.com/guides/social-media-privacy-checkup",
+   "https://www.techlicious.com/tip/complete-guide-to-facebook-privacy-settings"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "reel",
+  "id": "reel-fake-kids-apps",
+  "topic": "fake Roblox / kids' game apps on Google Play (McAfee, 13 Dec 2026): ~1,900 fake apps, 500,000 devices, 10,500+ UK, nearly 1 in 5 aimed at children; full-screen ads then 'free trial' card page billing monthly; Google removed them; fix: parental controls (Family Link purchase approvals, Ask to Buy)",
+  "headline": "Would you let your kid download this Roblox app?",
+  "dm_keyword": "APPS",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://www.discoverbrum.com/news/parents-warned-over-1900-fake-apps-that-copied-roblox-paypal-and-netflix-to-steal-card-details",
+   "https://ukpulse.co.uk/news/fake-google-play-apps-used-in-large-scale-scam-campaign",
+   "https://www.world-today-news.com/mcafee-says-1900-fraudulent-google-play-apps-mimicked-roblox-and-paypal/"
+  ]
  }
 ]

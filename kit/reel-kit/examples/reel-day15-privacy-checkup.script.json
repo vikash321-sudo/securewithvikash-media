@@ -1,0 +1,23 @@
+{
+ "title": "Day 15/30: Who can see your Facebook and Instagram? (Privacy Checkup)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.4, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Meta, 'Guiding You Through Your Privacy Choices' (about.fb.com, Jan 2020): Privacy Checkup topics: Who can see what you share (profile info like phone and email, and posts), How to keep your account secure, How people can find you on Facebook (who can look you up, who can send friend requests), Your data settings.",
+  "TekSure, 'Privacy Checkup for Facebook, Instagram, and X' (updated Apr 2026): Facebook: profile/menu, Settings & Privacy, Privacy Checkup; Instagram: Settings, Account privacy, choose Private.",
+  "Techlicious (Feb 2024) and Consumer NZ (2022): app Menu, Settings and privacy, Privacy Checkup; set most 'Who can see what you share' items to Friends; 'How people can find you': choose who can look you up by phone number or email.",
+  "Meta Safety Center, 'Protect personal information': on Instagram you can require approval of new followers.",
+  "Emma and her mum are a made-up example of family impersonation (Ofcom festive scams warning on 'Mum, I've broken my phone' messages)."
+ ],
+ "lines": [
+  {"text": "Would you tell a stranger your birthday, your town, and your mum's name?", "caps": "Would you | tell a *stranger | your *birthday, | your *town, | and your | mum's *name?"},
+  {"text": "Emma's Facebook did. It was public.", "caps": "Emma's *Facebook | did. | It was | *public."},
+  {"text": "A scammer read it all, then messaged her mum, pretending to be Emma.", "caps": "A *scammer | read it all, | then messaged | her *mum, | *pretending | to be Emma."},
+  {"text": "The fix. In Facebook, tap Menu, Settings and privacy, then Privacy Checkup.", "caps": "The *fix. | In Facebook, | tap *Menu, | *Settings | and privacy, | then *Privacy | Checkup."},
+  {"text": "Set your posts, and who can look you up, to Friends.", "caps": "Set your *posts, | and who can | *look you up, | to *Friends."},
+  {"text": "On Instagram, switch on Private account.", "caps": "On *Instagram, | switch on | *Private | account."},
+  {"text": "Comment PRIVATE, and I'll send you the steps.", "caps": "Comment *PRIVATE, | and I'll send you | the *steps."},
+  {"text": "That's Day fifteen. Tomorrow: your photos show where you live. Follow for more.", "caps": "That's *Day fifteen. | *Tomorrow: | your *photos | show where | you *live. | *Follow | for more."}
+ ]
+}

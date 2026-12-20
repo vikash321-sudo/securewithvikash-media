@@ -28,7 +28,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 12 | Your router still has the default password | Change router admin + Wi-Fi password | router settings, NCSC guidance | 2026-12-18 (reel-day12-router, keyword ROUTER) |
 | 13 | Lose your phone, keep your photos | Turn on automatic backup | iCloud / Google One built-in | 2026-12-19 (reel-day13-backup, keyword BACKUP) |
 | 14 | Remove your number and address from Google | Request removal of personal info | Google "Results about you" | 2026-12-20 (reel-day14-results-about-you, keyword REMOVE) |
-| 15 | Who can see your Instagram and Facebook? | Run the privacy checkup | Meta Privacy Center / Privacy Checkup | |
+| 15 | Who can see your Instagram and Facebook? | Run the privacy checkup | Meta Privacy Center / Privacy Checkup | 2026-12-21 (reel-day15-privacy-checkup, keyword PRIVATE) |
 | 16 | Your photos show where you live | Check and strip location data | Jimpl / phone camera location setting | |
 | 17 | Find (or wipe) a lost phone | Turn on Find My / Find My Device | built-in | |
 | 18 | Block dangerous websites for the whole house | Switch to a safe DNS | Quad9 | |

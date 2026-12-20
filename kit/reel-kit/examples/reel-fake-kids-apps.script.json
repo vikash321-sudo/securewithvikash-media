@@ -1,0 +1,21 @@
+{
+ "title": "Scam alert: fake Roblox app on your kid's phone (free trial that bills monthly)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.4, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "McAfee research reported 13 Dec 2026 (Guardian, via Discover Brum, UKPulse, World Today News): about 1,900 fake apps on Google Play copying Roblox, Minecraft, PayPal, Netflix, Xbox Game Pass and others; ~500,000 devices worldwide, more than 10,500 in the UK; almost one in five aimed at children; apps show full-screen ads, then a page asking for card details for a 'free' trial that then bills monthly; Google suspended the apps McAfee highlighted.",
+  "Advice (Discover Brum, 13 Dec 2026): set up parental controls so purchases and downloads need a parent's approval; check icons; if card details were entered, contact the bank and Report Fraud.",
+  "Jake and his son are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you let your kid download this Roblox app?", "caps": "Would you | let your *kid | download this | *Roblox app?"},
+  {"text": "Jake's son did. Same logo, same colours.", "caps": "Jake's *son | did. | Same *logo, | same *colours."},
+  {"text": "But it just showed ads, then a free trial page asking for a card.", "caps": "But it | just showed *ads, | then a | *free trial | page | asking for | a *card."},
+  {"text": "And that free trial bills every month.", "caps": "And that | free trial | *bills | every *month."},
+  {"text": "Security firm McAfee found nineteen hundred fake apps like this. Nearly one in five were aimed at kids.", "caps": "Security firm | *McAfee found | *nineteen hundred | fake apps | like this. | Nearly | *one in five | were aimed | at *kids."},
+  {"text": "The fix. Turn on parental controls, so every download and purchase needs your OK.", "caps": "The *fix. | Turn on | *parental | controls, | so every | *download | and purchase | needs your *OK."},
+  {"text": "Comment APPS, and I'll send you how.", "caps": "Comment *APPS, | and I'll | send you *how."},
+  {"text": "Send this to a parent, and follow for more.", "caps": "Send this | to a *parent, | and *follow | for more."}
+ ]
+}
