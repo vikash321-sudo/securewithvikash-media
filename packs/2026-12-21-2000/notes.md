@@ -1,17 +1,19 @@
-# Edit notes: AI PIN face video (pack 2026-12-21-2000)
+# Edit notes: AI PIN face video v2 (pack 2026-12-21-2000)
 
-- Final: final.mp4, 1080x1920, 30 fps, H.264 + AAC, 31.6 s, -14 LUFS.
+- v2 re-edit of Vikash's higher-quality original (original-1080.mp4, 720x1280). Replaces v1, which was cut from the
+  nine low-res raw clips (still in git history, commit f992d7d).
+- Final: final.mp4, 1080x1920, 30 fps, H.264 + AAC 48 kHz stereo, 32.4 s, -14 LUFS.
 - Style matches the 14-17 Dec face videos: full-frame hook with a big caption on frame 1, navy split layout with a
   graphic card, word-by-word captions (active word blue) and the face in a glowing rounded box, then full frame for
   the CTA, ending on the "One scam a day · Follow" chip.
-- Ending: follow + share only. No "Tomorrow" teaser (Vikash asked on 20 Dec not to use teasers for now).
-- Length is 31.6 s, a little over the 30 s brief but inside the 25-32 s from the shoot-1 lessons. Getting under 30 s
-  would mean dropping a spoken line or speeding up beyond 1.12x.
-- The raw clips are 478x850, so the full-frame parts are upscaled (sharpened); next shoot, export at 1080x1920 if the
-  phone allows it.
-- Last ~2 s of the spoken CTA ("...and share this ...") is unclear in both transcripts, so it is not captioned;
-  the end card's "Share this with someone who types their PIN in public" covers it. Worth a quick listen.
-- Comment keyword PIN: the one-page guide for the "full list" is not made yet; it needs doing before the reply
-  automation is switched on for this video.
-- No ChatGPT or Astra mentioned anywhere (video, captions, description).
-- Rebuild: tools/ has the scripts (tr.py transcription, edl.py cut list, cut.py audio/cut pass, render.py graphics).
+- Added this time: music bed under the voice, whooshes on every layout change, pops on reveals, ticks on the
+  4-in-10 tiles, a ding on Follow. Music and sounds are generated in code (original, royalty-free). If Vikash has
+  a music track he used on the earlier videos, send it and it can be swapped in; it's a 2-minute change.
+- Ending: follow + share only. No "Tomorrow" teaser (Vikash, 20 Dec).
+- Kept Vikash's "Guess what?" from his cut. Pauses tightened and sped up 1.12x: his cut was 38.6 s, final is 32.4 s,
+  inside the 25-32 s target from shoot-1 lessons (rounded).
+- Last phrase captioned "to understand one scam a day" (transcript: "to understand a one is camera day"). Worth a quick listen.
+- Comment keyword PIN: the one-page "full list" guide is not made yet.
+- No ChatGPT or Astra mentioned anywhere.
+- Rebuild: tools/ has edl2.py (cut list), cut2.py (cut + voice), render2.py (graphics, needs Poppins from kit/fonts),
+  audio.py (music + SFX), and the timeline/cue files.

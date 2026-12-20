@@ -1,35 +1,28 @@
-# Edit decision list: AI PIN (final.mp4, 31.6 s)
+# Edit decision list: AI PIN v2 (final.mp4, 32.4 s)
 
-Source clips: raw-01 to raw-09 (all nine are this script, recorded line by line with retakes; in project uploads).
-Transcribed offline with Vosk (en-us-0.22-lgraph), cross-checked against Muse's Whisper transcript.
-Cuts are taken from word timings; pauses over 0.2 s inside a line are removed. Whole edit sped up 1.12x (pitch kept).
-Times: source in/out in seconds of the raw clip; "at" = position in final.mp4.
+Source: original-1080.mp4 from Vikash (720x1280, 60 fps, 38.6 s, his own rough cut of the best takes).
+Transcribed offline with Vosk. Pauses over 0.22 s between words cut to ~0.1 s; whole edit sped up 1.12x (pitch kept); output 30 fps.
+Times: source in/out in seconds of original-1080.mp4; "at" = position in final.mp4.
 
-| # | Clip | In | Out | At (final) |
+| # | Source | In | Out | At (final) |
 |---|---|---|---|---|
-| 1 | raw-01 | 2.88 | 5.12 | 0.00 |
-| 2 | raw-01 | 5.28 | 6.86 | 2.00 |
-| 3 | raw-03 | 2.66 | 6.47 | 3.41 |
-| 4 | raw-03 | 6.57 | 8.27 | 6.81 |
-| 5 | raw-04 | 3.57 | 5.12 | 8.33 |
-| 6 | raw-04 | 5.19 | 5.90 | 9.71 |
-| 7 | raw-04 | 5.97 | 8.24 | 10.35 |
-| 8 | raw-05 | 2.28 | 4.31 | 12.37 |
-| 9 | raw-06 | 3.93 | 6.44 | 14.19 |
-| 10 | raw-06 | 6.63 | 8.27 | 16.43 |
-| 11 | raw-06 | 8.43 | 10.52 | 17.89 |
-| 12 | raw-06 | 10.65 | 12.95 | 19.76 |
-| 13 | raw-08 | 7.92 | 12.77 | 21.81 |
-| 14 | raw-09 | 5.85 | 7.79 | 26.14 |
-| 15 | raw-09 | 7.86 | 9.20 | 27.87 |
-| 16 | raw-09 | 9.34 | 12.05 | 29.07 |
-## Takes used and rejected
-- Hook: raw-01 (clean take, eyes open on the first word). raw-02 rejected: two stumbled takes.
-- Research line: raw-03, cut before the trailing "guess what" (it is repeated at the start of raw-04).
-- Stat line: raw-04 from "Even with the hand covered" (its "guess what" dropped to save time) + raw-05 "and within three tries only".
-- Fixes: raw-06 (cleaner than raw-07, which adds "please" and has a softer "keypad").
-- Phone line: raw-08 from 7.9 s (the false start at 3.4 s dropped).
-- CTA: raw-09 second take from 5.85 s (first "Comment PIN" at 3.5 s was abandoned).
+| 1 | original-1080 | 0.21 | 3.98 | 0.00 |
+| 2 | original-1080 | 4.19 | 10.64 | 3.37 |
+| 3 | original-1080 | 10.80 | 12.32 | 9.12 |
+| 4 | original-1080 | 12.42 | 13.10 | 10.48 |
+| 5 | original-1080 | 13.20 | 15.44 | 11.09 |
+| 6 | original-1080 | 15.75 | 20.24 | 13.09 |
+| 7 | original-1080 | 20.52 | 22.16 | 17.10 |
+| 8 | original-1080 | 22.35 | 24.41 | 18.56 |
+| 9 | original-1080 | 24.54 | 26.84 | 20.40 |
+| 10 | original-1080 | 27.03 | 31.88 | 22.45 |
+| 11 | original-1080 | 32.10 | 36.08 | 26.78 |
+| 12 | original-1080 | 36.18 | 38.30 | 30.34 |
 
-## Audio
-High-pass 80 Hz, light compression, loudness normalised to -14 LUFS (measured -14.1), 12-15 ms fades on every cut.
+## Sound
+- Voice: high-pass 80 Hz, light compression, 12-15 ms fades on every cut.
+- Music: original synth bed made in code (tools/audio.py: A minor, 100 bpm, pad + bass + soft kick + arp), ducked under the voice with a sidechain compressor. No third-party music, so no copyright claims.
+- SFX (also made in code): soft hit on frame 1, whoosh on every layout change (3.3, 9.0, 14.8, 26.7, 29.5 s), pops on graphic reveals, rising ticks as the 4 PIN tiles turn red, ding when Follow turns to Following.
+- Mix loudness normalised to -14 LUFS (measured -14.0).
+
+v1 (from the nine 478x850 raw clips) is in git history (commit f992d7d).

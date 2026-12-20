@@ -1,8 +1,8 @@
 import json,subprocess,sys,math
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-B='/home/user/work/build/';F='/home/user/securewithvikash-media/kit/fonts/'
+B='/home/user/work2/';F='/home/user/securewithvikash-media/kit/fonts/'
 T=json.load(open(B+'timeline.json'));caps=T['caps'];DUR=T['dur']
-W,H=1080,1920;SW,SH=478,850;FPS=30
+W,H=1080,1920;SW,SH=720,1280;FPS=30
 def font(n,s): return ImageFont.truetype(F+n,s)
 PB=lambda s:font('Poppins-Bold.ttf',s); PM=lambda s:font('Poppins-Medium.ttf',s); PR=lambda s:font('Poppins-Regular.ttf',s)
 SERIF=lambda s:ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf',s)
@@ -11,9 +11,11 @@ def cs(w): return next(c['s'] for c in caps if c['w'].strip('.,').lower()==w)
 def csn(w,n):
     m=[c['s'] for c in caps if c['w'].strip('.,').lower()==w]; return m[n]
 t_res=cs('researchers'); t_even2=csn('even',1); t_so=cs('so'); t_comment=cs('comment')
-t_end=csn('and',-1)+0.25  # end card start (around "and share this")
+t_end=cs('share')-0.1
 t_tap=cs('tap'); t_cover=csn('cover',1); t_phone=cs('phone'); t_within=cs('within'); t_four=cs('four')
 print('sections',t_res,t_even2,t_so,t_comment,t_end,DUR)
+cues={'hit':[0.0],'whoosh':[t_res-0.15,t_even2-0.15,t_so-0.15,t_comment-0.15,t_end-0.15],'pop':[cs('trained'),cs('cash'),t_within,t_tap,t_cover,t_phone,t_comment+0.05],'tick':[t_four+0.12*i for i in range(4)],'ding':[t_end+1.0]}
+json.dump(cues,open(B+'cues.json','w'))
 # ---------- caption groups ----------
 groups=[];cur=[]
 for c in caps:
@@ -181,15 +183,15 @@ def end_card(im,t):
 def compose(fr,t):
     split= t_res-0.02<=t<t_comment-0.02
     if not split:
-        im=fr.resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,60,2)).convert('RGBA')
+        im=fr.resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2,40,2)).convert('RGBA')
         if t<t_res: hook_title(im,t); caption(im,t,1430,True)
         else:
             if t<t_end: comment_badge(im,t); caption(im,t,1430,True)
-            else: end_card(im,t)
+            else: end_card(im,t); caption(im,t,1330,True)
         return im
     im=BG.copy().convert('RGBA')
-    k=BW/SW;ch=int(BH/k);cy=100
-    crop=fr.crop((0,cy,SW,cy+ch)).resize((BW,BH),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,60,2))
+    k=BW/SW;ch=int(BH/k);cy=150
+    crop=fr.crop((0,cy,SW,cy+ch)).resize((BW,BH),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2,40,2))
     im.alpha_composite(glowl)
     im.paste(crop,(BOX[0],BOX[1]),BMASK)
     if t<t_even2: panel_research(im,t)
@@ -204,7 +206,7 @@ if __name__=='__main__':
             compose(Image.frombytes('RGB',(SW,SH),raw),ts).convert('RGB').save(B+f'st_{ts}.jpg',quality=85)
         sys.exit()
     dec=subprocess.Popen(['ffmpeg','-v','error','-i',B+'base.mp4','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)
-    enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',B+'base.mp4','-map','0:v','-map','1:a','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-profile:v','high','-c:a','copy','-movflags','+faststart','-shortest',B+'final.mp4'],stdin=subprocess.PIPE)
+    enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-map','0:v','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-profile:v','high',B+'video.mp4'],stdin=subprocess.PIPE)
     i=0;n=SW*SH*3
     while True:
         b=dec.stdout.read(n)
