@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-20 | APPS, apps, Apps, app, 📲 | Scam alert: fake Roblox app on your kid's phone (Mon 21 Dec 18:00) | toolkit/guides/2026-12-21-fake-kids-apps.pdf | to set up |
+| 2026-12-20 | PRIVATE, private, Private, privacy, 🔐 | Day 15/30: who can see your Facebook and Instagram? (Mon 21 Dec 12:00) | toolkit/guides/2026-12-21-privacy-checkup.pdf | to set up |
 | 2026-12-19 | REFUND, refund, Refund, refunds, 💷 | Scam alert: fake HMRC tax refund text (Sun 20 Dec 18:00) | toolkit/guides/2026-12-20-fake-hmrc-refund-text.pdf | to set up |
 | 2026-12-19 | REMOVE, remove, Remove, removal, 🧹 | Day 14/30: get your address off Google (Sun 20 Dec 12:00) | toolkit/guides/2026-12-20-results-about-you.pdf | to set up |
 | 2026-12-18 | CALLBACK, callback, Callback, call back, 📞 | Scam alert: the caller who knows your details (Sat 19 Dec 18:00) | toolkit/guides/2026-12-19-caller-knows-your-details.pdf | to set up |
