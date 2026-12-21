@@ -746,5 +746,48 @@
    "https://ukpulse.co.uk/news/fake-google-play-apps-used-in-large-scale-scam-campaign",
    "https://www.world-today-news.com/mcafee-says-1900-fraudulent-google-play-apps-mimicked-roblox-and-paypal/"
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "carousel",
+  "id": "incident-eurostar-supplier-app",
+  "topic": "Eurostar data security incident at a supplier's app (17 Dec, disclosed 20 Dec 2026): names, emails, travel dates, booking references reported exposed; phone numbers for some; no payment, passport or password data; number affected and supplier not disclosed; watch for fake refund/rebooking messages",
+  "headline": "Eurostar says some passengers' data was caught up in a security incident at a supplier's app. No passwords, passports or card details. Watch for fake refund messages.",
+  "sources": [
+   "https://wkzo.com/2026/12/20/eurostar-reports-data-security-incident-involving-supplier-app/",
+   "https://www.arabnews.com/world/eurostar-reports-data-security-incident-involving-supplier-app-3017210",
+   "https://www.express-gazette.com/technology-ai/eurostar-confirms-cyber-attack-through-supplier-app-304419",
+   "https://tickernews.co/eurostar-discloses-data-breach-involving-supplier-app/"
+  ],
+  "slot": "2026-12-21 15:00 TikTok (notification)"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "reel",
+  "id": "reel-day16-photo-location",
+  "topic": "Secure Yourself Day 16: photo location metadata; Sophie sells her bike and emails a photo that contains her front door's location; iPhone Share > Options > Location off; Android camera Location tags / Save location off",
+  "headline": "Would you email this photo to a stranger?",
+  "dm_keyword": "PHOTO",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://support.apple.com/en-ie/guide/personal-safety/ips0d7a5df82/web",
+   "https://support.google.com/photos/answer/9921876",
+   "https://www.consumerreports.org/privacy/what-can-you-tell-from-photo-exif-data-a2386546443/",
+   "https://jimpl.com/"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "reel",
+  "id": "reel-fake-helpline",
+  "topic": "fake customer helpline numbers planted online and shown by search or AI (Virgin Media O2: 1 in 8 Brits; Google advisory 10 Dec 2026); Dave's cancelled flight, card details for a 'refund'; only use the number in the app, on the bill or on the back of the card",
+  "headline": "Would you call the first number you find online?",
+  "dm_keyword": "HELPLINE",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://news.virginmediao2.co.uk/virgin-media-o2-issues-new-fraud-warning-after-millions-served-fake-customer-service-phone-numbers-by-ai/",
+   "https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/",
+   "https://www.netz-trends.de/uk/google-festive-scam-warning-uk-fraud-figures/"
+  ]
  }
 ]

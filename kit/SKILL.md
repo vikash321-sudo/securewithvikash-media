@@ -297,6 +297,10 @@ import them instead of pasting them into every shots.js. `cyber.js` gained `rout
 of about 18 words; a 4th runs into the footer.
 **Sound test is finished (reels of 15-17 Dec): reels are calm again from 18 Dec. The 18 Dec run still does the comparison described in section 2.**
 
+**More shared sets (21 Dec):** `cyber.js` gained `bicycle(col)`, `suitcase(col)`, `airport(E)` (departures hall; `.board(fn)`, hide it with `.boardGroup.visible = false`
+behind pills, dark on dark is unreadable) and `station(E)` (platform + unbranded high-speed train, for travel news stills). Phone-to-ear pose and the headset are in
+`examples/reel-fake-helpline.shots.js`. `commentCard` now shrinks long keywords to fit. Openverse throttled this workspace on 21 Dec (about 7 h), so that cover used a 3D still.
+
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
 "content YYYY-MM-DD", push. Public URL: `https://raw.githubusercontent.com/<user>/securewithvikash-media/main/<path>`.

@@ -271,3 +271,60 @@ export function cafe(E) {
   const fill = new THREE.DirectionalLight('#FFF3E6', 1.4); fill.position.set(2, 3, 5); scene.add(fill);
   return { scene, lights: L, cups };
 }
+
+// ═════════ BICYCLE + AIRPORT + STATION PLATFORM (added 21 Dec 2026: Day 16 photo location, fake helpline reel, train still) ═════════
+/** a city bike, 1.7 m long along x, wheels on y 0 */
+export function bicycle(col = '#D9483B') {
+  const g = new THREE.Group(), paint = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.3, clearcoat: 1 }), dk = std('#22252A', 0.6), al = std('#C9CED6', 0.3, { metalness: 0.8 });
+  const tube = (a, b, r, m) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A); const c = sh(new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 14), m)); c.position.copy(A).addScaledVector(d, 0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); g.add(c); };
+  for (const x of [-0.53, 0.53]) { const t = sh(new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.022, 12, 48), dk)); t.position.set(x, 0.345, 0); g.add(t); const r = new THREE.Mesh(new THREE.TorusGeometry(0.295, 0.01, 8, 48), al); r.position.copy(t.position); g.add(r);
+    for (let i = 0; i < 9; i++) { const a = i * Math.PI / 9; tube([x + Math.cos(a) * 0.29, 0.345 + Math.sin(a) * 0.29, 0], [x - Math.cos(a) * 0.29, 0.345 - Math.sin(a) * 0.29, 0], 0.0025, al); } }
+  tube([-0.53, 0.345, 0], [-0.08, 0.3, 0], 0.016, paint); tube([-0.53, 0.345, 0], [-0.2, 0.78, 0], 0.013, paint); tube([-0.08, 0.3, 0], [-0.22, 0.86, 0], 0.019, paint); tube([-0.08, 0.3, 0], [0.36, 0.74, 0], 0.021, paint); tube([-0.2, 0.76, 0], [0.34, 0.82, 0], 0.019, paint);
+  tube([0.53, 0.345, 0], [0.33, 0.9, 0], 0.017, paint); tube([0.33, 0.9, 0], [0.31, 0.98, 0], 0.014, al); tube([0.31, 0.98, -0.27], [0.31, 0.98, 0.27], 0.013, al); tube([0.31, 0.98, 0.17], [0.31, 0.98, 0.29], 0.02, dk); tube([0.31, 0.98, -0.17], [0.31, 0.98, -0.29], 0.02, dk);
+  const s = sh(new THREE.Mesh(new THREE.SphereGeometry(0.1, 20, 14), dk)); s.scale.set(1.4, 0.35, 0.8); s.position.set(-0.23, 0.9, 0); g.add(s);
+  const cr = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.012, 24), al)); cr.rotation.x = Math.PI / 2; cr.position.set(-0.08, 0.3, 0.03); g.add(cr);
+  // front basket
+  const bm = std('#B98A5E', 0.8); g.add(box(0.24, 0.17, 0.3, bm, 0.5, 0.9, 0)); return g;
+}
+/** wheeled suitcase, 0.62 m tall */
+export function suitcase(col = '#2F8F9D') { const g = new THREE.Group(); const m = std(col, 0.45); g.add(sh(new THREE.Mesh(mesh((p) => rbox(p, [0, 0.35, 0], [0.19, 0.27, 0.11], 0.05), [[-0.25, 0.02, -0.17], [0.25, 0.68, 0.17]], 0.012), m))); for (const x of [-0.11, 0, 0.11]) g.add(box(0.012, 0.42, 0.005, std('#1E2229', 0.5), x, 0.35, 0.112));
+  const al = std('#C9CED6', 0.3, { metalness: 0.8 }); for (const x of [-0.09, 0.09]) g.add(box(0.014, 0.36, 0.014, al, x, 0.78, -0.07)); g.add(box(0.21, 0.025, 0.03, std('#22252A', 0.5), 0, 0.965, -0.07)); for (const x of [-0.13, 0.13]) for (const z of [-0.07, 0.07]) g.add(box(0.03, 0.06, 0.04, std('#22252A', 0.6), x, 0.03, z)); return g; }
+/** bright departures hall: window wall with sky (+ a parked plane tail) and a big live board (.board(fn), 1200x600) at y 2.9. Hero stands at (0,0,0) */
+export function airport(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.5; scene.background = new THREE.Color('#E8EEF3');
+  const ft = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#D9DDE0'; g.fillRect(0, 0, w, h); g.strokeStyle = '#C2C7CC'; g.lineWidth = 4; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * 128, 0); g.lineTo(i * 128, h); g.moveTo(0, i * 128); g.lineTo(w, i * 128); g.stroke(); } }, [7, 7]);
+  const fl = sh(new THREE.Mesh(new THREE.PlaneGeometry(26, 22), std('#ffffff', 0.35, { map: ft }))); fl.rotation.x = -Math.PI / 2; scene.add(fl);
+  const sky = new THREE.Mesh(new THREE.PlaneGeometry(24, 6), new THREE.MeshBasicMaterial({ map: skyTex() })); sky.position.set(0, 3, -7.2); scene.add(sky);
+  const frm = std('#F4F6F8', 0.4); for (let i = -6; i <= 6; i++) scene.add(box(0.12, 6, 0.16, frm, i * 1.9, 3, -7)); for (const y of [0.3, 2.2, 5.6]) scene.add(box(24, 0.12, 0.16, frm, 0, y, -7));
+  const pl = std('#FFFFFF', 0.35); const fus = sh(new THREE.Mesh(new THREE.CapsuleGeometry(0.75, 6, 12, 28), pl)); fus.rotation.z = Math.PI / 2; fus.position.set(4.6, 1.5, -7.08); fus.scale.z = 0.02; scene.add(fus); // parked plane outside, flattened against the glass
+  for (let i = 0; i < 9; i++) scene.add(box(0.2, 0.24, 0.02, std('#4C7DB0', 0.3), 1.9 + i * 0.6, 1.65, -7.04));
+  const bg = new THREE.Group(); scene.add(bg); const navy = std('#22355A', 0.55); bg.add(box(4.6, 2.35, 0.16, navy, 0, 3.0, -3.4)); for (const x of [-2.1, 2.1]) bg.add(box(0.1, 4, 0.1, std('#9AA3AE', 0.4, { metalness: 0.6 }), x, 2, -3.45));
+  const c = document.createElement('canvas'); c.width = 1200; c.height = 600; const sg = c.getContext('2d'), tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(4.36, 2.18), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); scr.position.set(0, 3.0, -3.31); bg.add(scr);
+  const seat = std('#3E7CC9', 0.5), al = std('#AEB6BF', 0.3, { metalness: 0.7 }); for (const [x, z] of [[-3.3, -1.6], [3.3, -1.8], [3.6, 0.6]]) for (let i = 0; i < 3; i++) { scene.add(box(0.5, 0.07, 0.48, seat, x + (i - 1) * 0.56, 0.44, z)); scene.add(box(0.5, 0.48, 0.06, seat, x + (i - 1) * 0.56, 0.74, z - 0.24)); scene.add(box(0.05, 0.42, 0.4, al, x + (i - 1) * 0.56, 0.21, z)); }
+  const L = lightRig(scene, { key: '#FFF1DC', keyI: 3.4, keyPos: [-3, 6, 5], target: [0, 1, 0], rimCol: '#DCE8FF', rimI: 1.2, hemiI: 1.1, shadowBox: 5 });
+  return { scene, lights: L, boardGroup: bg, board(fn) { sg.setTransform(1, 0, 0, 1, 0, 0); fn(sg, 1200, 600); tex.needsUpdate = true; } };
+}
+/** sunny train platform: an unbranded high-speed train along x at z -2.6, platform z > -1.1 */
+export function station(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.45; scene.background = skyTex();
+  const pv = std('#ffffff', 0.7, { map: pavingTex() }); pv.map.repeat.set(10, 3); const fl = sh(new THREE.Mesh(new THREE.PlaneGeometry(40, 10), pv)); fl.rotation.x = -Math.PI / 2; fl.position.set(0, 0, 3.9); scene.add(fl);
+  const yl = new THREE.Mesh(new THREE.PlaneGeometry(40, 0.12), std('#F5C518', 0.6)); yl.rotation.x = -Math.PI / 2; yl.position.set(0, 0.006, -0.55); scene.add(yl);
+  scene.add(box(40, 1, 0.1, std('#8C8F94', 0.8), 0, -0.5, -1.12)); scene.add(box(40, 0.1, 8, std('#6E665C', 0.95), 0, -1.0, -4));
+  // train: superellipse sections lofted along x, nose at x 5; the livery is one side-projected canvas texture
+  const X0 = -16, X1 = 5, HT = 3.1, tx = canvasTex(4096, 640, (g, w, h) => { const px = (x) => (x - X0) / (X1 - X0) * w, py = (y) => h - y / HT * h; g.fillStyle = '#F4F6F8'; g.fillRect(0, 0, w, h); g.fillStyle = '#C9D2DB'; g.fillRect(0, py(0.42), w, h);
+    g.fillStyle = '#1F4E8C'; g.beginPath(); g.moveTo(0, py(0.95)); g.lineTo(px(2.2), py(0.95)); g.quadraticCurveTo(px(4), py(0.9), px(5), py(0.55)); g.lineTo(px(5), py(0.42)); g.lineTo(0, py(0.42)); g.fill();
+    g.fillStyle = '#17222F'; for (let x = X0 + 0.4; x < -2.4; x += 1.75) { g.beginPath(); g.roundRect(px(x), py(2.25), px(x + 1.35) - px(x), py(1.42) - py(2.25), 26); g.fill(); }
+    g.strokeStyle = '#8FA0B2'; g.lineWidth = 7; g.fillStyle = '#E3E9EF'; g.beginPath(); g.roundRect(px(-1.7), py(2.45), px(-0.75) - px(-1.7), py(0.42) - py(2.45), 20); g.fill(); g.stroke(); g.fillStyle = '#17222F'; g.beginPath(); g.roundRect(px(-1.5), py(2.2), px(-0.95) - px(-1.5), py(1.45) - py(2.2), 18); g.fill();
+    g.beginPath(); g.moveTo(px(1.0), py(2.35)); g.quadraticCurveTo(px(2.0), py(2.5), px(3.2), py(1.62)); g.lineTo(px(1.55), py(1.62)); g.closePath(); g.fill(); });
+  const N = 150, K = 56, pos = [], uv = [], idx = []; for (let i = 0; i <= N; i++) { const x = X0 + (X1 - X0) * i / N, q = Math.max(0, (x - 0.6) / 4.4), top = 2.9 - 2.05 * Math.pow(q, 1.75), hw = 1.38 * Math.pow(Math.max(0.0001, 1 - Math.pow(q, 3.2)), 0.5) + 0.02, bot = 0.16 + 0.16 * q; for (let j = 0; j <= K; j++) { const a = j / K * Math.PI * 2, c = Math.cos(a), v = Math.sin(a), e = 0.5 + 0.2 * q, y = (top + bot) / 2 + (top - bot) / 2 * Math.sign(v) * Math.pow(Math.abs(v), e); pos.push(x, y, hw * Math.sign(c) * Math.pow(Math.abs(c), e)); uv.push((x - X0) / (X1 - X0), y / HT); } }
+  for (let i = 0; i < N; i++) for (let j = 0; j < K; j++) { const a = i * (K + 1) + j, b = a + K + 1; idx.push(a, a + 1, b, b, a + 1, b + 1); }
+  const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); tg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); tg.setIndex(idx); tg.computeVertexNormals();
+  const body = sh(new THREE.Mesh(tg, new THREE.MeshPhysicalMaterial({ map: tx, roughness: 0.28, clearcoat: 1, side: THREE.DoubleSide }))); body.position.set(0, -0.12, -2.65); scene.add(body);
+  for (const z of [-1.98, -3.32]) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshStandardMaterial({ color: '#FFF6D8', emissive: '#FFF0C0', emissiveIntensity: 1.4 })); l.position.set(4.35, 0.78, z); l.scale.set(1.4, 0.7, 0.8); scene.add(l); }
+  // canopy with columns, a clock-style platform sign
+  scene.add(box(40, 0.14, 3.2, std('#E6EBEF', 0.6), -14, 4.1, 0.9)); for (const x of [-9, -5.2, -1.6]) scene.add(box(0.14, 4.1, 0.14, std('#2F4A63', 0.5, { metalness: 0.4 }), x, 2.05, 2.4));
+  const ps = canvasTex(512, 160, (g, w, h) => { g.fillStyle = '#1F3A5F'; g.fillRect(0, 0, w, h); g.fillStyle = '#FFF'; g.font = '900 92px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('Platform 5', w / 2, h / 2 + 4); }); const sgn = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 0.6), new THREE.MeshStandardMaterial({ map: ps, side: THREE.DoubleSide })); sgn.position.set(-2.6, 3.55, 1.2); scene.add(sgn);
+  const L = lightRig(scene, { key: '#FFF1D6', keyI: 4.4, keyPos: [5, 8, 7], target: [0, 1, 0], rimCol: '#D7E8FF', rimI: 1.0, sky: '#CFE6FF', ground: '#B8AD9A', hemiI: 1.1, shadowBox: 7 });
+  return { scene, lights: L };
+}

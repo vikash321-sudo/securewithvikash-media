@@ -1,0 +1,22 @@
+{
+ "title": "Scam alert: the fake helpline number you found online",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Virgin Media O2, 24 Apr 2026: around 1 in 8 (13%) Brits have been presented with a fake customer service number via search engines or AI tools; use numbers only from official company websites, apps or your bill. https://news.virginmediao2.co.uk/virgin-media-o2-issues-new-fraud-warning-after-millions-served-fake-customer-service-phone-numbers-by-ai/",
+  "Google fraud and scams advisory, 10 Dec 2026, reported by PPC Land: fraud rings put fake helpline numbers on compromised third-party pages and forums, incl. hidden PDF brochures listing fake airline rebooking and bank fraud desk numbers. https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/",
+  "Net Trends UK, 11 Dec 2026: for a cancelled flight, open the company's own website or app and use the contact details there. https://www.netz-trends.de/uk/google-festive-scam-warning-uk-fraud-figures/",
+  "Dave, the airline and the numbers shown are a made-up example (numbers use Ofcom's drama range)."
+ ],
+ "lines": [
+  {"text": "Would you call the first number you find online?", "caps": "Would you | *call the | *first number | you find | *online?"},
+  {"text": "Dave's flight is cancelled. He searches for the airline's helpline, and calls.", "caps": "Dave's flight | is *cancelled. | He *searches | for the airline's | *helpline, | and *calls."},
+  {"text": "A friendly voice says: I can sort your refund. I just need your card details.", "caps": "A *friendly | voice says: | I can sort | your *refund. | I just need | your *card | details."},
+  {"text": "But it wasn't the airline. Scammers had planted that number online.", "caps": "But it *wasn't | the airline. | *Scammers | had *planted | that number | *online."},
+  {"text": "One in eight Brits have been shown a fake helpline by search or AI.", "caps": "*One in eight | Brits have | been shown | a *fake | helpline | by *search | or *AI."},
+  {"text": "The fix. Only use the number in the company's own app, on your bill, or on the back of your card.", "caps": "The *fix. | Only use | the number | in the company's | *own app, | on your *bill, | or on the | *back of | your card."},
+  {"text": "Comment HELPLINE, and I'll send you the checklist.", "caps": "Comment | *HELPLINE, | and I'll send | you the | *checklist."},
+  {"text": "Send this to someone flying home for Christmas. And follow for more.", "caps": "*Send this | to someone | *flying home | for Christmas. | And *follow | for more."}
+ ]
+}

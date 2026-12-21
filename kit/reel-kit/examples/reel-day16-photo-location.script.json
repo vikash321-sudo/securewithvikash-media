@@ -1,0 +1,23 @@
+{
+ "title": "Day 16/30: Your photos show where you live (photo location)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Apple Personal Safety User Guide, 'Manage location metadata in Photos' (Sept 2026): select photo, Share button, Options, turn off Location; Settings > Privacy & Security > Location Services > Camera > Never; Adjust Info > Adjust Location > No Location. https://support.apple.com/en-ie/guide/personal-safety/ips0d7a5df82/web",
+  "Google Photos Help, 'Change your camera location settings': in the camera's settings turn off 'Save location' (Google devices) or 'Location tags' (Samsung). https://support.google.com/photos/answer/9921876",
+  "Consumer Reports, 'What Can You Tell From Photo Exif Data?': 'If you email or text a photo, the Exif data will typically travel with it'; people viewing photos on Facebook, Instagram, WhatsApp can't see it. https://www.consumerreports.org/privacy/what-can-you-tell-from-photo-exif-data-a2386546443/",
+  "Jimpl (free viewer, shows GPS, removes EXIF, says uploads are deleted within 24 hours). https://jimpl.com/",
+  "Sophie, the buyer and the address are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you email this photo to a stranger?", "caps": "Would you | email this *photo | to a *stranger?"},
+  {"text": "Sophie's selling her bike. The buyer asks her to email a photo.", "caps": "Sophie's | selling her *bike. | The *buyer | asks her | to *email | a photo."},
+  {"text": "But hidden inside that photo is the exact spot where it was taken. Her front door.", "caps": "But *hidden | inside | that photo | is the | *exact spot | where it | was *taken. | Her *front | *door."},
+  {"text": "Facebook and Instagram hide that from other people. Email usually doesn't.", "caps": "*Facebook | and *Instagram | *hide that | from other | people. | *Email usually | *doesn't."},
+  {"text": "The fix. On iPhone, tap Share, then Options, and switch off Location.", "caps": "The *fix. | On *iPhone, | tap *Share, | then *Options, | and switch off | *Location."},
+  {"text": "On Android, open your camera settings, and turn off location tags.", "caps": "On *Android, | open your | *camera | settings, | and turn off | *location tags."},
+  {"text": "Comment PHOTO, and I'll send you the steps.", "caps": "Comment *PHOTO, | and I'll send | you the *steps."},
+  {"text": "That's Day sixteen. Tomorrow: find a lost phone, or wipe it. Follow for more.", "caps": "That's | *Day sixteen. | *Tomorrow: | find a | *lost phone, | or *wipe it. | *Follow | for more."}
+ ]
+}

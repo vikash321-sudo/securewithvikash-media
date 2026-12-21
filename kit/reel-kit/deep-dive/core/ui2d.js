@@ -27,8 +27,8 @@ export function commentCard(word, k, sub = "I'll DM you the guide") {
   if (k <= 0) return; ctx.save(); const y = lerp(1120, 820, eo(clamp(k * 2))); ctx.globalAlpha = clamp(k * 3);
   ctx.fillStyle = '#FFFFFF'; ctx.shadowColor = 'rgba(0,0,0,0.3)'; ctx.shadowBlur = 40; ctx.beginPath(); ctx.roundRect(120, y - 260, 840, 520, 46); ctx.fill(); ctx.shadowBlur = 0;
   T(ctx, 'COMMENT', 540, y - 165, 64, INK, 900, 'center');
-  const n = Math.ceil(word.length * clamp((k - 0.15) * 3)); ctx.fillStyle = YEL; ctx.font = font(900, 150); const ww = ctx.measureText(word).width + 90; ctx.beginPath(); ctx.roundRect(540 - ww / 2, y - 95, ww, 190, 40); ctx.fill();
-  T(ctx, word.slice(0, n), 540, y + 4, 150, INK, 900, 'center');
+  const n = Math.ceil(word.length * clamp((k - 0.15) * 3)); ctx.fillStyle = YEL; let ks = 150; ctx.font = font(900, ks); while (ctx.measureText(word).width > 660 && ks > 60) { ks -= 2; ctx.font = font(900, ks); } const ww = ctx.measureText(word).width + 90; ctx.beginPath(); ctx.roundRect(540 - ww / 2, y - 95, ww, 190, 40); ctx.fill();
+  T(ctx, word.slice(0, n), 540, y + 4, ks, INK, 900, 'center');
   T(ctx, sub, 540, y + 170, 46, '#5B6577', 700, 'center'); ctx.restore();
 }
 
