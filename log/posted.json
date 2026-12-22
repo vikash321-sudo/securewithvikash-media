@@ -789,5 +789,43 @@
    "https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/",
    "https://www.netz-trends.de/uk/google-festive-scam-warning-uk-fraud-figures/"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "carousel",
+  "id": "incident-rolex-customer-data",
+  "topic": "Rolex SA customer data breach (confirmed early Dec, notices from 18 Dec, Rolex Australia 21 Dec 2026): unauthorised access to Rolex systems, names and emails copied (Australia notice also phone numbers and postal addresses); no passwords or payment data; number and route not disclosed; reported to Swiss regulator; expect phishing using Rolex's name",
+  "headline": "Rolex has confirmed someone broke into its systems and copied customer data, including names and email addresses. No passwords or payment details were taken. Expect scam emails using its name.",
+  "sources": [
+   "https://www.vol.at/hacker-attackieren-schweizer-uhrenriesen/11684417",
+   "https://cybersecuritynews.com/rolex-australia-data-breach/"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "reel",
+  "id": "reel-day17-find-phone",
+  "topic": "Secure Yourself Day 17: find or wipe a lost phone; Tom leaves his phone on a café table, Find My was off so he can't see, lock or wipe it; iPhone Settings > your name > Find My > Find My iPhone on; Android Find Hub, check your phone is listed",
+  "headline": "If your phone vanished right now, could you find it?",
+  "dm_keyword": "FIND",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://support.apple.com/102648",
+   "https://support.apple.com/en-uk/HT201472",
+   "https://support.google.com/accounts/answer/6160491"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "reel",
+  "id": "reel-free-gift-survey",
+  "topic": "fake shop feedback survey email (Which? 21 Dec 2026: fake Sainsbury's email, four questions, pick a gift, pay 99p); small delivery fee validates the card for later fraud (Mimecast); a real free gift never needs your card; paid already, call 159",
+  "headline": "Would you pay 99p for a free gift?",
+  "dm_keyword": "GIFT",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
+   "https://www.mimecast.com/resources/threat-intelligence/uk-consumer-survey-scam-campaign/"
+  ]
  }
 ]
