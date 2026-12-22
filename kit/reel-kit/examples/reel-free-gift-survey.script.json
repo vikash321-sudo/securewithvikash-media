@@ -1,0 +1,21 @@
+{
+ "title": "Scam alert: the 99p 'free gift' survey email (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Which? 'The latest scam alerts' (21 Dec 2026): Sainsbury's scam email and website, a fake feedback email leads to a copycat site that asks four questions, offers gifts, then 'you're then asked to pay 99p'. https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
+  "Mimecast threat intelligence, 'UK Consumer Survey Scam Campaign Impersonates Major Retail Brands' (16 Apr 2026): survey, pick a free gift, card form for a small delivery payment (£2.95), used to 'validate stolen payment card details for future fraudulent use'. https://www.mimecast.com/resources/threat-intelligence/uk-consumer-survey-scam-campaign/",
+  "Stop Scams UK: call 159 to reach your bank's fraud team. Report scam emails to report@phishing.gov.uk.",
+  "Priya and the gifts shown are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you pay ninety-nine pence for a free gift?", "caps": "Would you *pay | *99p | for a | *free gift?"},
+  {"text": "Priya gets a Sainsbury's email: four quick questions, then pick a free gift.", "caps": "Priya gets a | *Sainsbury's | email: | *four quick | questions, | then pick a | *free gift."},
+  {"text": "She picks one. Then: just ninety-nine pence for delivery. Card details, please.", "caps": "She *picks one. | Then: just | *99p | for *delivery. | *Card details, | please."},
+  {"text": "But it isn't Sainsbury's. That tiny payment tests her card, so scammers can use it later.", "caps": "But it *isn't | Sainsbury's. | That *tiny | payment | *tests her card, | so *scammers | can use it | *later."},
+  {"text": "The fix. A real free gift never needs your card. Paid already? Call one five nine.", "caps": "The *fix. | A real | *free gift | *never needs | your card. | *Paid already? | Call *159."},
+  {"text": "Comment GIFT, and I'll send you the checklist.", "caps": "Comment *GIFT, | and I'll send | you the | *checklist."},
+  {"text": "Send this to someone who loves a freebie. And follow for more.", "caps": "*Send this | to someone | who loves | a *freebie. | And *follow | for more."}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Day 17/30: Could you find your phone if it vanished? (Find My / Find Hub)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Apple Support, 'Set up Find My on your iPhone, iPad, or Mac' (published 14 Sept 2026): Settings, tap your name, then tap Find My; tap Find My [device], then turn on Find My [device]; Find My network; Send Last Location. https://support.apple.com/102648",
+  "Apple Support, 'How to find your lost iPhone or iPad': if Find My wasn't turned on before it was lost, it won't appear at icloud.com/find and you can't mark it as lost or remotely erase it; play a sound, Mark as Lost, erase. https://support.apple.com/en-uk/HT201472",
+  "Google Android Help, 'Find, secure or erase a lost Android device': Find Hub is automatically turned on once a Google Account is added; play sound (5 minutes, even on silent), mark as lost (locks with PIN), factory reset; web at google.com/android/find. https://support.google.com/accounts/answer/6160491",
+  "Tom and the café are a made-up example."
+ ],
+ "lines": [
+  {"text": "If your phone vanished right now, could you find it?", "caps": "If your *phone | *vanished | right now, | could you | *find it?"},
+  {"text": "Tom leaves his phone on a café table. When he goes back, it's gone.", "caps": "Tom *leaves | his phone | on a *café | table. | When he | goes back, | it's *gone."},
+  {"text": "But Find My was off. So he can't see it, lock it, or wipe it.", "caps": "But *Find My | was *off. | So he can't | *see it, | *lock it, | or *wipe it."},
+  {"text": "The fix. On iPhone: Settings, tap your name, Find My, and turn on Find My iPhone.", "caps": "The *fix. | On *iPhone: | *Settings, | tap your *name, | *Find My, | and turn on | *Find My | iPhone."},
+  {"text": "On Android, it's called Find Hub. Check your phone is listed there.", "caps": "On *Android, | it's called | *Find Hub. | Check your | phone is | *listed there."},
+  {"text": "Comment FIND, and I'll send you the steps.", "caps": "Comment *FIND, | and I'll send | you the *steps."},
+  {"text": "That's Day seventeen. Tomorrow: block dangerous websites for the whole house. Follow for more.", "caps": "That's | *Day seventeen. | *Tomorrow: | block *dangerous | websites | for the | *whole house. | *Follow | for more."}
+ ]
+}
