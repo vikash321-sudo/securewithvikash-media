@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Day 18: Block Scam Websites with Quad9</title>
+<style>
+@page{size:A4;margin:12mm 13mm 10mm}
+body{font-family:Poppins,Arial,sans-serif;color:#111;font-size:10.2pt;line-height:1.36}
+h1{font-size:23pt;margin:0 0 2px}.sub{color:#555;margin:0 0 10px}
+.bar{height:5px;background:#d62828;width:70px;margin:8px 0 12px}
+h2{font-size:12pt;margin:9px 0 2px;color:#d62828}
+ol{margin:0;padding-left:18px}li{margin:2px 0}
+.box{border:2px solid #d62828;border-radius:8px;padding:8px 12px;margin-top:12px}
+.box h2{margin-top:2px}
+code{background:#f1f1f1;padding:0 4px;border-radius:3px}
+.foot{margin-top:12px;color:#555;font-size:9pt;border-top:1px solid #ddd;padding-top:6px}
+</style></head><body>
+</head><body>
+<h1>Day 18: Block scam websites with Quad9</h1>
+<p class="sub">Free from <b>@SecureWithVikash</b>. Quad9 is a free, non-profit "DNS" service. Every time a phone or laptop opens a website, it checks the address against lists of known scam and malware sites and refuses to open the bad ones. Takes about 5 minutes.</p>
+<div class="bar"></div>
+<h2>Option 1: the whole house (your router)</h2>
+<ol><li>Sign in to your router's settings page (the address and admin password are usually on the card or sticker on the router; see our Day 12 guide).</li>
+<li>Find the <b>DNS</b> settings (often under Internet, WAN or Advanced).</li>
+<li>Set Primary DNS to <code>9.9.9.9</code> and Secondary DNS to <code>149.112.112.112</code>, then Save.</li>
+<li>Some broadband routers don't let you change DNS. If yours doesn't, use options 2 and 3 on each phone instead.</li></ol>
+<h2>Option 2: Android phone (Android 9 or newer)</h2>
+<ol><li>Open <b>Settings</b> and search for <b>Private DNS</b>.</li>
+<li>Choose <b>Private DNS provider hostname</b>.</li>
+<li>Type <code>dns.quad9.net</code> and tap <b>Save</b>.</li></ol>
+<h2>Option 3: iPhone or iPad</h2>
+<ol><li>In <b>Safari</b>, open <b>docs.quad9.net</b>, go to Setup Guides › iOS, and download the recommended profile (9.9.9.9, Threat-Blocking).</li>
+<li>Open <b>Settings</b>, tap <b>Profile Downloaded</b>, then <b>Install</b> and enter your passcode.</li>
+<li>Quad9 says these profiles expire on <b>19 January 2027</b>: set a reminder to download a new one.</li></ol>
+<div class="box"><h2>Check it works</h2>
+<p style="margin:2px 0">Visit <b>on.quad9.net</b>: it tells you if you're using Quad9. A VPN or iCloud Private Relay can bypass it. Quad9 blocks known bad sites, not every scam, so still think before you tap a link.</p></div>
+<p class="foot">Sources: Quad9 FAQ and service addresses (quad9.net); Quad9 setup guides for Android 9+ and iOS 14+ (docs.quad9.net), checked 23 Dec 2026. Quad9 is free; we are not paid by Quad9.<br>Tomorrow, Day 19: the bank will never ask you this. Follow <b>@SecureWithVikash</b>.</p></body></html>

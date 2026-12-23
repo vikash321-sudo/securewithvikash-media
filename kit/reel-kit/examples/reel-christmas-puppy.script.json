@@ -1,0 +1,23 @@
+{
+ "title": "The Christmas puppy scam (UK): would you pay a deposit for this puppy?",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Santander UK via The Independent/AOL ('Scam warning as major bank reports surge in fake pet adverts', 2026): nearly £160,000 stolen from Santander customers through pet scams in Q1 2026 (vs £29,735 in Q4 2025); fake adverts on social media and online platforms; scammers typically demand upfront deposits, fees for pet delivery, or payments for vet bills and immunisations; reverse-image-search photos; ask to see the animal in person before committing. https://www.aol.com/news/major-uk-bank-issues-warning-230100119.html",
+  "Defra / Get Your Pet Safely S.P.O.T. advice: see the puppies and kittens in their home with their parents, especially the mother. https://www.yourdog.co.uk/the-your-dog-blog/dont-get-petfished-this-christmas-chief-veterinary-officer-warns-th",
+  "Dogs Trust / Pet Advertising Advisory Group: insist on a photo of the young animal with its mother; avoid buying via social media. https://www.vetclick.com/news/beware-of-the-red-flags-warning-for-anyone-looking-to-buy-a-pet-online-this-christmas-p11628.php",
+  "Amy is a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you pay a deposit for this puppy?", "caps": "Would you | pay a *deposit | for this *puppy?"},
+  {"text": "Amy finds the perfect puppy online, just in time for Christmas.", "caps": "Amy finds | the *perfect puppy | *online, | just in time | for *Christmas."},
+  {"text": "The seller can't do a visit. Pay a deposit, and he'll deliver.", "caps": "The seller | *can't | do a *visit. | Pay a *deposit, | and he'll | *deliver."},
+  {"text": "Then a delivery fee. Then a vet bill for vaccinations.", "caps": "Then a | *delivery fee. | Then a | *vet bill | for *vaccinations."},
+  {"text": "But there is no puppy. The photos were copied from someone else.", "caps": "But there is | *no puppy. | The photos | were *copied | from *someone else."},
+  {"text": "So never pay a penny until you've seen the puppy, in person, with its mum.", "caps": "So *never | pay a penny | until you've | *seen the puppy, | in *person, | with its *mum."},
+  {"text": "One bank says its customers lost nearly a hundred and sixty thousand pounds to pet scams in just three months.", "caps": "One bank says | its customers | lost nearly | *£160,000 | to *pet scams | in just | *three months."},
+  {"text": "Comment PUPPY, and I'll send you the checklist.", "caps": "Comment *PUPPY, | and I'll send | you the *checklist."},
+  {"text": "Send this to anyone buying a pet for Christmas. Follow for more.", "caps": "*Send this | to anyone | buying a *pet | for Christmas. | *Follow | for more."}
+ ]
+}

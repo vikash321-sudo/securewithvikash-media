@@ -1,0 +1,24 @@
+{
+ "title": "Day 18/30: Would your home Wi-Fi stop a scam link? (Quad9, free safe DNS)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Quad9 FAQ: Quad9 blocks lookups of malicious domains (phishing, malware, exploit kits) using threat intelligence aggregated from public and private sources; blocked domains return NXDOMAIN; 'Quad9 is completely free for everyone'. https://quad9.net/faq/",
+  "Quad9 service addresses: recommended resolver 9.9.9.9 and 149.112.112.112 (malware blocking, DNSSEC); DoT hostname dns.quad9.net. https://quad9.net/service/service-addresses-and-features/",
+  "Quad9 docs, Android 9+ (Encrypted): Settings, search Private DNS, Private DNS provider hostname, enter dns.quad9.net, Save; verify at on.quad9.net. https://docs.quad9.net/Setup_Guides/Android/Android_9+_(Encrypted)/",
+  "Quad9 docs, iOS 14 and later (Encrypted): download the Quad9 profile in Safari, Settings > Profile Downloaded > Install; profiles expire 19 Jan 2027 and need re-downloading. https://docs.quad9.net/Setup_Guides/iOS/iOS_14_and_later_(Encrypted)",
+  "Some ISP routers do not let you change DNS, hence 'if it lets you'. Leo and the game chat are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would your home Wi-Fi stop this link?", "caps": "Would your | *home Wi-Fi | *stop | this link?"},
+  {"text": "Leo taps a link in a game chat. Free coins.", "caps": "Leo *taps | a link | in a *game chat. | *Free coins."},
+  {"text": "But it's a known scam site, and it just opens.", "caps": "But it's a | known *scam site, | and it just | *opens."},
+  {"text": "One free setting could have stopped it.", "caps": "One *free | setting could | have *stopped it."},
+  {"text": "It checks every website against lists of known scam sites, and blocks the bad ones.", "caps": "It *checks | every website | against lists | of known | *scam sites, | and *blocks | the bad ones."},
+  {"text": "It's called Quad9. In your router settings, if it lets you, set the DNS to nine, nine, nine, nine.", "caps": "It's called | *Quad9. | In your | *router settings, | if it | lets you, | set the *DNS | to *9.9.9.9"},
+  {"text": "On Android, search Settings for Private DNS, and type dns dot quad9 dot net.", "caps": "On *Android, | search Settings | for *Private DNS, | and | type *dns.quad9.net"},
+  {"text": "Comment SHIELD, and I'll send you the steps, iPhone too.", "caps": "Comment *SHIELD, | and I'll send | you the *steps, | *iPhone too."},
+  {"text": "That's Day eighteen. Tomorrow: the bank will never ask you this. Follow for more.", "caps": "That's | *Day eighteen. | *Tomorrow: | the bank | will *never | ask you this. | *Follow | for more."}
+ ]
+}

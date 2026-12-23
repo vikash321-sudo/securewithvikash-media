@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-23 | PUPPY, puppy, Puppy, puppies, 🐶 | Scam alert: the Christmas puppy scam (Thu 24 Dec 18:00) | toolkit/guides/2026-12-24-christmas-puppy.pdf | to set up |
+| 2026-12-23 | SHIELD, shield, Shield, shields, 🛡️ | Day 18/30: block scam websites with Quad9 (Thu 24 Dec 12:00) | toolkit/guides/2026-12-24-safe-dns.pdf | to set up |
 | 2026-12-22 | GIFT, gift, Gift, gifts, 🎁 | Scam alert: the 99p "free gift" survey email (Wed 23 Dec 18:00) | toolkit/guides/2026-12-23-free-gift-survey.pdf | to set up |
 | 2026-12-22 | FIND, find, Find, finds, 📱 | Day 17/30: find (or wipe) a lost phone (Wed 23 Dec 12:00) | toolkit/guides/2026-12-23-find-my-phone.pdf | to set up |
 | 2026-12-21 | HELPLINE, helpline, Helpline, help line, 🆘 | Scam alert: the fake helpline you found online (Tue 22 Dec 18:00) | toolkit/guides/2026-12-22-fake-helpline.pdf | to set up |
