@@ -827,5 +827,44 @@
    "https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
    "https://www.mimecast.com/resources/threat-intelligence/uk-consumer-survey-scam-campaign/"
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "carousel",
+  "id": "incident-iphone-zero-day-fix",
+  "topic": "Apple iOS/iPadOS 27.3.1 (and iOS 18.7.13 for older devices) fixes CVE-2026-145459 in MobileBackup: a maliciously crafted SQLite database could run code during backup; Apple says it may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions before iOS 27.3; reported by Citizen Lab and Maddie Stone; update via Settings > General > Software Update, turn on Automatic Updates",
+  "headline": "Apple has fixed an iPhone flaw it says may have been used in an extremely sophisticated attack on specific people. Update to iOS 27.3.1 now.",
+  "sources": [
+   "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "reel",
+  "id": "reel-day18-safe-dns",
+  "topic": "Secure Yourself Day 18: block scam websites for the whole house with Quad9; Leo taps a 'free coins' link in a game chat that opens a known scam site; Quad9 checks sites against threat lists and blocks known bad ones; router DNS 9.9.9.9 / 149.112.112.112 if the router allows; Android Settings > Private DNS > dns.quad9.net; iPhone profile in the guide",
+  "headline": "Day 18/30: Would your home Wi-Fi stop this scam link?",
+  "sources": [
+   "https://quad9.net/faq/",
+   "https://quad9.net/service/service-addresses-and-features/",
+   "https://docs.quad9.net/Setup_Guides/Android/Android_9+_(Encrypted)/",
+   "https://docs.quad9.net/Setup_Guides/iOS/iOS_14_and_later_(Encrypted)"
+  ],
+  "dm_keyword": "SHIELD"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "reel",
+  "id": "reel-christmas-puppy",
+  "topic": "Christmas puppy/pet scam: fake advert, seller can't do a visit, deposit then delivery fee then vet bill for vaccinations, photos copied; never pay until you've seen the puppy in person with its mum (Defra Get Your Pet Safely); Santander customers lost nearly £160,000 to pet scams in Q1 2026",
+  "headline": "The Christmas puppy scam (UK): would you pay a deposit for this puppy?",
+  "sources": [
+   "https://www.aol.com/news/major-uk-bank-issues-warning-230100119.html",
+   "https://www.yourdog.co.uk/the-your-dog-blog/dont-get-petfished-this-christmas-chief-veterinary-officer-warns-th",
+   "https://www.vetclick.com/news/beware-of-the-red-flags-warning-for-anyone-looking-to-buy-a-pet-online-this-christmas-p11628.php"
+  ],
+  "dm_keyword": "PUPPY"
  }
 ]
