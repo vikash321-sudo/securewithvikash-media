@@ -1,0 +1,51 @@
+[
+ {
+  "id": "incident-fidelity-personal-investing",
+  "image": "incident-photo.jpg",
+  "crop_y": 360,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "UK",
+  "date": "24 DEC 2026",
+  "headline": "Fidelity says hackers got some UK investors' names, emails, dates of birth and postcodes from a platform it uses to email customers. It says money is safe. Watch for fake Fidelity messages.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On *23 December* Fidelity said an *unauthorised third party* got some customers' details.",
+     "They came from a *platform used to email customers*, not where investments are held.",
+     "Fidelity says that access was *removed immediately*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "*Not disclosed*: Fidelity hasn't said how it happened, or who did it.",
+     "It hasn't named the email platform, or said whether a *supplier* runs it.",
+     "*No hacking group* has publicly claimed it so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Some *UK Personal Investing* customers. Fidelity *hasn't said how many*.",
+     "*Taken*: name, email address, *date of birth* and *postcode*.",
+     "Fidelity says your *money and investments* remain safe and secure."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Expect *fake Fidelity* emails, calls or texts, especially about *passwords, codes or money*.",
+     "Fidelity says it will *never* ask for your *login details* by phone, email or message.",
+     "Not sure? Contact Fidelity using the details on its *official website*, not the message."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.fidelity.co.uk/customer-communication/",
+   "https://breachnews.com/breaches/fidelity-international-confirms-data-breach-uk-personal-investing-customers/",
+   "https://www.ipcrime.com/2026/12/23/fidelity-international-uk-personal-investing-email-platform-data-breach-december-2026/",
+   "https://www.nacionale.com/en/articles/fidelity-data-breach-was-my-data-stolen-uk-personal-investing-what-to-do"
+  ]
+ }
+]
