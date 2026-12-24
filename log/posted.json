@@ -866,5 +866,43 @@
    "https://www.vetclick.com/news/beware-of-the-red-flags-warning-for-anyone-looking-to-buy-a-pet-online-this-christmas-p11628.php"
   ],
   "dm_keyword": "PUPPY"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "carousel",
+  "id": "incident-fidelity-personal-investing",
+  "topic": "Fidelity International UK Personal Investing data incident (notice 23 Dec 2026): unauthorised third party obtained name, email address, date of birth and postcode through a platform used to email customers, separate from investment platforms; access removed; money and investments safe; number, route and vendor not disclosed; no group claim; Fidelity never asks for login details by phone, email or message",
+  "headline": "Fidelity says hackers got some UK investors' names, emails, dates of birth and postcodes from a platform it uses to email customers. It says money is safe. Watch for fake Fidelity messages.",
+  "sources": [
+   "https://www.fidelity.co.uk/customer-communication/",
+   "https://breachnews.com/breaches/fidelity-international-confirms-data-breach-uk-personal-investing-customers/",
+   "https://www.ipcrime.com/2026/12/23/fidelity-international-uk-personal-investing-email-platform-data-breach-december-2026/"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "reel",
+  "id": "reel-day19-bank-never-asks",
+  "topic": "Secure Yourself Day 19: the bank will never ask you this; caller ID shows the bank's real number (spoofed), 'suspicious payment, act now'; your bank never asks you to move money or read out a code; hang up and dial 159 (Stop Scams UK, can't be spoofed); save 159",
+  "headline": "Day 19/30: Your bank's number is calling. Would you trust it?",
+  "sources": [
+   "https://www.stopscamsuk.org.uk/159",
+   "https://www.lloydsbank.com/security/idaware.asp",
+   "https://malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas"
+  ],
+  "dm_keyword": "BANK"
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "reel",
+  "id": "reel-fake-payment-screenshot",
+  "topic": "selling unwanted Christmas gifts: fake buyer sends a fake 'payment sent' screenshot and pushes you to post today; no money arrives; never trust a screenshot or confirmation email, check your own bank or app and only post once the money is really there; keep chat and payment in the app",
+  "headline": "Selling an unwanted Christmas gift? The fake payment screenshot scam (UK)",
+  "sources": [
+   "https://www.express-gazette.com/business-markets/sell-it-straight-away-how-to-turn-unwanted-christmas-presents-into-cash-305506",
+   "https://beatthescam.com/guides/facebook-marketplace-fake-buyer-scam-uk/"
+  ],
+  "dm_keyword": "SOLD"
  }
 ]
