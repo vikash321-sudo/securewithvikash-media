@@ -1,0 +1,21 @@
+{
+ "title": "Day 19/30: Your bank's number is calling. Would you trust it? (159)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Malwarebytes, 17 Dec 2026, 'Scammers are planning a wave of fake bank calls this Christmas' (Resecurity): calls appear to come from the bank's real number; caller says there is 'a suspicious purchase on your account and you need to act now'; red flags: read out a one-time code, move money to a 'safe' account; 'Your bank will never need you to share a security code to cancel a transaction.' Hang up, contact your bank yourself. https://malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+  "Lloyds Bank scam calls page: 'We'll never call to tell you to move money to another account.' 'If anyone calls to ask for this code, hang up, it's a scam.' 'To check that we called you, hang up then dial 159 to talk with us.' https://www.lloydsbank.com/security/idaware.asp",
+  "Stop Scams UK 159: connects customers of more than 99% of UK retail bank current accounts safely and directly with their bank; '159 cannot be spoofed or impersonated'. https://www.stopscamsuk.org.uk/159",
+  "Raj is a made-up example."
+ ],
+ "lines": [
+  {"text": "Your bank's number is calling. Would you trust it?", "caps": "Your *bank's number | is *calling. | Would you | *trust it?"},
+  {"text": "Raj answers. \"Suspicious payment. We need to act now.\"", "caps": "Raj *answers. | \"*Suspicious payment. | We need | to act *now.\""},
+  {"text": "But scammers can fake the number on your screen.", "caps": "But scammers | can *fake | the number | on your *screen."},
+  {"text": "Your bank will never ask you to move money, or read out a code.", "caps": "Your bank | will *never | ask you | to *move money, | or read out | a *code."},
+  {"text": "So hang up, and dial one five nine. It puts you through to your real bank.", "caps": "So *hang up, | and dial | *159. | It puts you | through to | your *real bank."},
+  {"text": "Comment BANK for the never-ask list.", "caps": "Comment *BANK | for the | *never-ask list."},
+  {"text": "That's Day nineteen. Tomorrow: AI can clone your voice. Follow for more.", "caps": "That's | *Day nineteen. | *Tomorrow: | AI can | *clone | your voice. | *Follow | for more."}
+ ]
+}

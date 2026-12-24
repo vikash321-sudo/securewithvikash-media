@@ -1,0 +1,21 @@
+{
+ "title": "Selling an unwanted Christmas gift? The fake payment screenshot scam (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "BBC via Express Gazette, 22 Dec 2026, 'Sell it straight away: how to turn unwanted Christmas presents into cash': Jasmine Birtles (MoneyMagpie) warns of buyers who email or text a screenshot claiming they have paid, payment links, and moving the chat to email or WhatsApp; 'don't hand over goods until the payment has cleared'; platforms eBay, Vinted, Facebook Marketplace, Gumtree. https://www.express-gazette.com/business-markets/sell-it-straight-away-how-to-turn-unwanted-christmas-presents-into-cash-305506",
+  "Beat the Scam, Facebook Marketplace fake buyer scam UK (updated 18 Jul 2026): fake screenshot or email claiming payment, then pressure to ship before payment clears ('can you post it today please'); 'Only trust money you can see has genuinely arrived in your own bank or payment account'; ignore payment screenshots and confirmation emails. https://beatthescam.com/guides/facebook-marketplace-fake-buyer-scam-uk/",
+  "Report Fraud 0300 123 2040 / reportfraud.police.uk; bank fraud line 159.",
+  "Mia is a made-up example."
+ ],
+ "lines": [
+  {"text": "They've sent proof they paid. Would you post the parcel?", "caps": "They've sent | *proof | they paid. | Would you | *post | the parcel?"},
+  {"text": "Mia lists an unwanted Christmas present. A buyer messages within minutes.", "caps": "Mia lists | an *unwanted | Christmas present. | A *buyer | messages | within *minutes."},
+  {"text": "\"I've paid. Here's the screenshot. Can you post it today?\"", "caps": "\"I've *paid. | Here's the | *screenshot. | Can you post it | *today?\""},
+  {"text": "But the screenshot is fake. No money ever arrived.", "caps": "But the | screenshot | is *fake. | *No money | ever arrived."},
+  {"text": "Never trust a screenshot. Open your own bank or app, and only post once the money is really there.", "caps": "*Never trust | a screenshot. | Open your *own | bank or app, | and only post | once the money | is *really there."},
+  {"text": "Comment SOLD for the seller's checklist.", "caps": "Comment *SOLD | for the seller's | *checklist."},
+  {"text": "Send this to anyone selling gifts this week. Follow for more.", "caps": "*Send this | to anyone | *selling gifts | this week. | *Follow | for more."}
+ ]
+}
