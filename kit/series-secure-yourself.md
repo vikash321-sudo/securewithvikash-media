@@ -33,7 +33,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 17 | Find (or wipe) a lost phone | Turn on Find My / Find My Device | built-in | 2026-12-23 (reel-day17-find-phone, keyword FIND) |
 | 18 | Block dangerous websites for the whole house | Switch to a safe DNS | Quad9 | 2026-12-24 (reel-day18-safe-dns, keyword SHIELD) |
 | 19 | The bank will never ask you this | Know the "bank never asks" rules; save 159 | Stop Scams UK 159 | 2026-12-25 (reel-day19-bank-never-asks, keyword BANK) |
-| 20 | AI can clone your voice | Set a family safe word | (no tool; NCSC / Which? advice) | |
+| 20 | AI can clone your voice | Set a family safe word | (no tool; NCSC / Which? advice) | 2026-12-26 (reel-day20-safe-word, keyword SAFEWORD) |
 | 21 | Apps that spy on you | Review app permissions (location, mic, contacts) | phone settings | |
 | 22 | Never give your real email again | Use email aliases for sign-ups | Firefox Relay | |
 | 23 | How much does your browser leak? | Test your browser's tracking protection | EFF Cover Your Tracks | |

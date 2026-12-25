@@ -904,5 +904,40 @@
    "https://beatthescam.com/guides/facebook-marketplace-fake-buyer-scam-uk/"
   ],
   "dm_keyword": "SOLD"
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "carousel",
+  "id": "incident-itchio-old-database",
+  "topic": "itch.io indie game store breach (BleepingComputer 23 Dec 2026): attackers used old access data to copy a database from an old server with accounts registered before April 2015 plus website source code; usernames, emails, password hashes, purchase history, some names/addresses/partial card numbers, seller payout records; 10 accounts accessed via old email verification links; about 43,000 old passwords disabled, keys cancelled; no group claim; change reused old passwords, turn on 2FA, watch for phishing",
+  "headline": "Game store itch.io says hackers stole an old database of accounts made before April 2015, and it disabled about 43,000 old passwords. Still use that password anywhere? Change it now.",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "reel",
+  "id": "reel-day20-safe-word",
+  "topic": "Secure Yourself Day 20: AI can clone your voice; Linda's 'son' calls crying, crashed the car, needs £500 now; AI can copy a voice from three seconds of audio (Starling 2024); agree a family safe word face to face, never text it; if the caller can't say it, hang up and ring back yourself",
+  "headline": "Your son is calling, crying. Would you send the money?",
+  "sources": [
+   "https://www.starlingbank.com/news/starling-bank-launches-safe-phrases-campaign/",
+   "https://www.starlingbank.com/safe-phrases/"
+  ],
+  "dm_keyword": "SAFEWORD"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "reel",
+  "id": "reel-checkout-skimmer",
+  "topic": "checkout card skimmer on real websites (Sansec, 21-22 Dec 2026: DigiCert checkout via third-party translation script, Barnes & Noble via Clarip scripts; QuickFetch group): hidden code copies card number, expiry and CVV on a real shop's checkout during Boxing Day sales; use a one-time virtual card or set a spending limit (BleepingComputer)",
+  "headline": "Real shop, real website. Would you type your card in here?",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "https://cybernews.com/security/digicert-credit-card-skimmer-supply-chain-attack/"
+  ],
+  "dm_keyword": "CHECKOUT"
  }
 ]

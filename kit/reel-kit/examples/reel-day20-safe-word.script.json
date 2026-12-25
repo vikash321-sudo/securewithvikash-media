@@ -1,0 +1,20 @@
+{
+ "title": "Day 20/30: Your son is calling, crying. Would you send the money? (family safe word)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Starling Bank, 18 Sep 2024, Safe Phrases campaign (Mortar Research, 3,010 UK adults): 'as little as three seconds of audio' is enough to clone a voice; 28% say they were targeted by an AI voice cloning scam at least once in the past year; a Safe Phrase agreed with close friends and family that no one else knows, 'which you never share digitally'. https://www.starlingbank.com/news/starling-bank-launches-safe-phrases-campaign/",
+  "Starling Bank Safe Phrases page: share it with friends and family in person; don't save it anywhere digitally; if the caller can't give the phrase, end the call, make no payments and contact the person another way; victims call 159. https://www.starlingbank.com/safe-phrases/",
+  "Linda and her son are made-up examples."
+ ],
+ "lines": [
+  {"text": "Your son is calling, crying. Would you send the money?", "caps": "Your *son | is calling, | *crying. | Would you | send the *money?"},
+  {"text": "Linda answers. \"Mum, I've crashed the car. I need five hundred pounds now.\"", "caps": "Linda *answers. | \"Mum, I've | *crashed | the car. | I need | *£500 now.\""},
+  {"text": "But it isn't him. AI can copy a voice from just three seconds of audio.", "caps": "But it | *isn't him. | AI can | *copy a voice | from just | *three seconds | of audio."},
+  {"text": "So agree a family safe word, face to face. Never text it.", "caps": "So agree | a family | *safe word, | *face to face. | Never | *text it."},
+  {"text": "If the caller can't say it, hang up and ring them back yourself.", "caps": "If the caller | *can't say it, | *hang up | and ring them | back *yourself."},
+  {"text": "Comment SAFEWORD for the guide.", "caps": "Comment | *SAFEWORD | for the guide."},
+  {"text": "That's Day twenty. Tomorrow: apps that spy on you. Follow for more.", "caps": "That's | *Day twenty. | *Tomorrow: | apps that | *spy on you. | *Follow | for more."}
+ ]
+}
