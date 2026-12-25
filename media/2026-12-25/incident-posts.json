@@ -1,0 +1,51 @@
+[
+ {
+  "id": "incident-itchio-old-database",
+  "image": "incident-photo.jpg",
+  "crop_y": 360,
+  "tag": "INCIDENT OF THE DAY · DATA BREACH",
+  "place": "WORLDWIDE",
+  "stat": "43K",
+  "stat_label": "PASSWORDS",
+  "date": "25 DEC 2026",
+  "headline": "Game store itch.io says hackers stole an old database of accounts made before April 2015, and it disabled about 43,000 old passwords. Still use that password anywhere? Change it now.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "itch.io, a popular *indie game store*, says attackers copied a database from an *old server*.",
+     "It held accounts *registered before April 2015*, plus some of the website's *source code*.",
+     "itch.io says there's *no evidence* its current systems or database were accessed."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "The attackers *used old access data*, itch.io says. It hasn't given more detail.",
+     "They also opened *10 accounts* through old email verification links, without changing them.",
+     "*No hacking group* has publicly claimed the attack so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Mainly people with itch.io accounts made *before April 2015*, and guest buyers from then.",
+     "*Taken*: usernames, emails, *password hashes*, purchases; for some, addresses and *partial card numbers*.",
+     "itch.io *switched off old passwords* on about *43,000 accounts* and cancelled exposed keys."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Had an itch.io account years ago? *Change that password* anywhere you still use it.",
+     "Turn on *two-step verification* on itch.io and on your *main email*.",
+     "Expect *fake emails* about itch.io or old game purchases. Don't click their links."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "https://itch.io/docs/general/security-incident-2026"
+  ]
+ }
+]
