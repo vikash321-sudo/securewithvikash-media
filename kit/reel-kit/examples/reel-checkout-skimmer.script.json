@@ -1,0 +1,20 @@
+{
+ "title": "Scam alert: real shop, real website, stolen card (Boxing Day sales checkout skimmer)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "BleepingComputer, 23 Dec 2026, 'DigiCert, Barnes & Noble sites compromised to steal credit cards': on 22 Dec Sansec found a payment card skimmer on DigiCert's shopping cart injected through a third-party translation service; on 21 Dec the attacker compromised two third-party scripts affecting Barnes & Noble and other sites; steals card numbers, expiry dates, CVVs, names, addresses, phone numbers, emails; 'Consumers can protect their funds by using one-time virtual cards when shopping online or by setting a spending limit.' https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+  "Cybernews, 23 Dec 2026, 'Credit card skimmer hits DigiCert website in supply chain attack' (Sansec; QuickFetch group). https://cybernews.com/security/digicert-credit-card-skimmer-supply-chain-attack/",
+  "Amy and the shop are made-up examples."
+ ],
+ "lines": [
+  {"text": "Real shop, real website. Would you type your card in here?", "caps": "*Real shop, | *real website. | Would you | type your *card | in here?"},
+  {"text": "Amy spots a Boxing Day deal, and types her card at checkout.", "caps": "Amy spots | a *Boxing Day | deal, and | types her card | at *checkout."},
+  {"text": "But hidden code on the page copies every number, even the code on the back.", "caps": "But *hidden code | on the page | *copies | every number, | even the code | on the *back."},
+  {"text": "It's not a fake shop. Researchers found this on big, real websites this week.", "caps": "It's *not | a fake shop. | Researchers | found this | on *big, real | websites | *this week."},
+  {"text": "So use a one-time virtual card from your bank app, or set a spending limit.", "caps": "So use | a *one-time | *virtual card | from your | bank app, | or set a | *spending limit."},
+  {"text": "Comment CHECKOUT and I'll show you how.", "caps": "Comment | *CHECKOUT | and I'll | show you *how."},
+  {"text": "Send this to someone hitting the sales. Follow for more.", "caps": "*Send this | to someone | hitting | the *sales. | *Follow | for more."}
+ ]
+}
