@@ -1,0 +1,44 @@
+{
+ "title": "The fake Apple Pay 'restricted' text (UK scam alert)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.0,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Which? latest scam alerts, 16 Dec 2026: a text sent from a spoofed mobile number says your Apple Pay wallet has been restricted and links to 'verify your details' on a malicious site that steals personal information; forward scam texts to 7726, report scam websites to the NCSC. https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
+  "Apple Support 102568: 'Apple will never ask you to log in to any website ... or to provide your password, device passcode, or two-factor authentication code'; don't follow links in suspicious or unsolicited messages; Messages: tap Report Junk; forward to reportphishing@apple.com. https://support.apple.com/102568",
+  "Sam is a made-up example."
+ ],
+ "lines": [
+  {
+   "text": "\"Your Apple Pay has been restricted.\" Would you tap the link?",
+   "caps": "\"Your *Apple Pay | has been | *restricted.\" | Would you | tap the *link?"
+  },
+  {
+   "text": "Sam got a new iPhone for Christmas. Then this text arrives.",
+   "caps": "Sam got | a *new iPhone | for Christmas. | Then this | *text arrives."
+  },
+  {
+   "text": "The page looks just like Apple, and asks her to verify her details.",
+   "caps": "The page | looks just | like *Apple, | and asks her | to *verify | her details."
+  },
+  {
+   "text": "But it's a scam. Apple never asks you to log in to a website.",
+   "caps": "But it's | a *scam. | Apple *never | asks you | to *log in | to a website."
+  },
+  {
+   "text": "Don't tap. Open the Wallet app yourself, and forward the text to seven seven two six.",
+   "caps": "*Don't tap. | Open the | *Wallet app | yourself, | and forward it | to *7726."
+  },
+  {
+   "text": "Comment APPLE and I'll send you the checklist.",
+   "caps": "Comment | *APPLE | and I'll send you | the *checklist."
+  },
+  {
+   "text": "Send this to anyone with a new iPhone. Follow for more.",
+   "caps": "Send this | to anyone | with a *new iPhone. | *Follow | for more."
+  }
+ ]
+}

@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-26 | APPLE, apple, Apple, apples, 🍎 | Scam alert: the fake "Apple Pay restricted" text (Sun 27 Dec 18:00) | https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-27-apple-pay-text.pdf | to set up |
+| 2026-12-26 | SPY, spy, Spy, spies, 🕵️ | Day 21/30: apps that spy on you, app permissions (Sun 27 Dec 12:00) | https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-27-app-permissions.pdf | to set up |
 | 2026-12-25 | CHECKOUT, checkout, Checkout, check out, 💳 | Scam alert: real shop, stolen card (Sat 26 Dec 18:00) | toolkit/guides/2026-12-26-checkout-skimmer.pdf | to set up |
 | 2026-12-25 | SAFEWORD, safeword, Safeword, safe word, 🤫 | Day 20/30: AI can clone your voice, family safe word (Sat 26 Dec 12:00) | toolkit/guides/2026-12-26-family-safe-word.pdf | to set up |
 | 2026-12-24 | SOLD, sold, Sold, SOLD!, 💷 | Scam alert: the fake payment screenshot (Fri 25 Dec 18:00) | toolkit/guides/2026-12-25-fake-payment-screenshot.pdf | to set up |

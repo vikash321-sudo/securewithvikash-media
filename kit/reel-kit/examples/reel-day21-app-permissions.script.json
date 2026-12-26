@@ -1,0 +1,20 @@
+{
+ "title": "Day 21/30: Why does a torch app need your contacts? (check app permissions)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Google Android Help, Change app permissions on your Android phone: Settings > Apps > the app > Permissions, choose Allow or Don't allow; location/camera/microphone options All the time, Allow only while using the app, Ask every time, Don't allow; by type: Security and privacy > Privacy > Permission manager. https://support.google.com/android/answer/9431959?hl=en-GB",
+  "Apple iPhone User Guide, Control access to information in apps on iPhone: Settings > Privacy & Security, tap a category, turn access on or off for each app. https://support.apple.com/en-ge/guide/iphone/iph251e92810/ios",
+  "Jess and the torch app are made-up examples."
+ ],
+ "lines": [
+  {"text": "Why would a torch app need your contacts?", "caps": "Why would | a *torch app | need your | *contacts?"},
+  {"text": "Jess downloads a free one. Location? Allow. Microphone? Allow. Contacts? Allow.", "caps": "Jess downloads | a *free one. | *Location? | Allow. | *Microphone? | Allow. | *Contacts? | Allow."},
+  {"text": "Now a torch can track where she goes, and read everyone she knows.", "caps": "Now a torch | can *track | where she goes, | and read | *everyone | she knows."},
+  {"text": "Here's the fix. On iPhone, open Settings, then Privacy and Security.", "caps": "Here's | the *fix. | On *iPhone, | open Settings, | then *Privacy | and Security."},
+  {"text": "On Android, find Permission manager. Switch off anything an app doesn't need.", "caps": "On *Android, | find *Permission | manager. | *Switch off | anything | it doesn't *need."},
+  {"text": "Comment SPY and I'll send you the two-minute guide.", "caps": "Comment | *SPY | and I'll send you | the *guide."},
+  {"text": "That's Day twenty-one. Tomorrow: never give your real email again. Follow for more.", "caps": "That's | *Day 21. | *Tomorrow: | never give | your *real email | again. | *Follow | for more."}
+ ]
+}

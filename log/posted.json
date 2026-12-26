@@ -939,5 +939,43 @@
    "https://cybernews.com/security/digicert-credit-card-skimmer-supply-chain-attack/"
   ],
   "dm_keyword": "CHECKOUT"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "carousel",
+  "id": "incident-hellofresh-ai-access",
+  "topic": "HelloFresh Group security incident (aware 21 Dec, confirmed 24 Dec 2026): unauthorised actors used AI-powered methods to access some customer information across all brands: names, emails, phone numbers, mailing and billing addresses, order info; full payment details and passwords not exposed; number and countries not disclosed; investigation ongoing; customers notified directly; watch for fake order/refund messages",
+  "headline": "HelloFresh says attackers using AI-powered methods accessed some customers' names, contact details, addresses and orders. Passwords and full card details weren't exposed. Expect fake \"order problem\" messages.",
+  "sources": [
+   "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+   "https://lalibre.be/economie/entreprises-startup/2026/12/24/les-clients-francais-dhellofresh-cibles-par-une-cyberattaque-et-les-clients-belges-VGWWHNM2BZBZZCKVJPDDI7JUII"
+  ],
+  "slot": "2026-12-26 15:00 TikTok"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "reel",
+  "id": "reel-day21-app-permissions",
+  "topic": "Secure Yourself Day 21: apps that spy on you; Jess's free torch app gets location, microphone and contacts; iPhone Settings > Privacy & Security > category; Android Settings > Security and privacy > Privacy > Permission manager > Don't allow",
+  "headline": "Why would a torch app need your contacts?",
+  "dm_keyword": "SPY",
+  "sources": [
+   "https://support.google.com/android/answer/9431959?hl=en-GB",
+   "https://support.apple.com/en-ge/guide/iphone/iph251e92810/ios"
+  ],
+  "slot": "2026-12-27 12:00"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "reel",
+  "id": "reel-apple-pay-restricted",
+  "topic": "fake 'Apple Pay wallet has been restricted' text from a spoofed mobile number with a 'verify your details' link to a malicious site (Which? 16 Dec 2026); Apple never asks you to log in to a website or give password/2FA code (Apple 102568); don't tap, open Wallet yourself, forward to 7726",
+  "headline": "\"Your Apple Pay has been restricted.\" Would you tap the link?",
+  "dm_keyword": "APPLE",
+  "sources": [
+   "https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
+   "https://support.apple.com/102568"
+  ],
+  "slot": "2026-12-27 18:00"
  }
 ]
