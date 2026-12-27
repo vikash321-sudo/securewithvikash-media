@@ -301,6 +301,10 @@ of about 18 words; a 4th runs into the footer.
 behind pills, dark on dark is unreadable) and `station(E)` (platform + unbranded high-speed train, for travel news stills). Phone-to-ear pose and the headset are in
 `examples/reel-fake-helpline.shots.js`. `commentCard` now shrinks long keywords to fit. Openverse throttled this workspace on 21 Dec (about 7 h), so that cover used a 3D still.
 
+**Captions with web addresses (27 Dec):** `deep-dive/core/captions.js` now matches a caption chunk that starts with an address
+(`*relay.firefox.com`, `*report@phishing.gov.uk`) by its first part, so it lands on the spoken word "relay" / "report". Copy it over
+the project's `src/core/captions.js` with the other core files.
+
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
 "content YYYY-MM-DD", push. Public URL: `https://raw.githubusercontent.com/<user>/securewithvikash-media/main/<path>`.

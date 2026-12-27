@@ -1,0 +1,19 @@
+{
+ "title": "Day 22/30: Never give a shop your real email (free email masks with Firefox Relay)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Mozilla Firefox Relay Help, Create an email mask through Firefox Relay (updated 21 Apr 2026): go to relay.firefox.com, select Generate new mask, copy it and paste it into the site's email field; free users can create up to 50 masks; delete existing masks. https://support.mozilla.org/en-US/kb/create-email-mask-through-firefox-relay",
+  "Sam, the shop and the 10% off sign-up are made-up examples."
+ ],
+ "lines": [
+  {"text": "Would you give a random shop your real email, for ten percent off?", "caps": "Would you give | a *random shop | your *real email | for *10% off?"},
+  {"text": "Sam did. The shop got hacked, and now scam emails flood his real inbox.", "caps": "Sam *did. | The shop | got *hacked, | and now | *scam emails | flood his | real *inbox."},
+  {"text": "Here's the fix: a free email mask from Firefox Relay.", "caps": "Here's | the *fix: | a free | *email mask | from *Firefox Relay."},
+  {"text": "Go to relay dot firefox dot com, click Generate new mask, and sign up with that.", "caps": "Go to | *relay.firefox.com, | click | *Generate | new mask, | and *sign up | with that."},
+  {"text": "Mail still reaches you. If a mask leaks, just delete it.", "caps": "Mail still | *reaches you. | If a mask | *leaks, | just *delete it."},
+  {"text": "Comment MASK and I'll send you the link.", "caps": "Comment | *MASK | and I'll send you | the *link."},
+  {"text": "That's Day twenty-two. Tomorrow: how much does your browser leak? Follow for more.", "caps": "That's | *Day 22. | *Tomorrow: | how much | does your *browser | leak? | *Follow | for more."}
+ ]
+}

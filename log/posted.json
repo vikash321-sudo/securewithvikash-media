@@ -977,5 +977,42 @@
    "https://support.apple.com/102568"
   ],
   "slot": "2026-12-27 18:00"
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "carousel",
+  "id": "incident-coinbase-christmas-bug",
+  "topic": "Coinbase Christmas Day (25 Dec 2026) deposit-processing bug exploited to take corporate cash; patched same day; analysts (Lookonchain) estimate about $86M (USDC, cbBTC, swapped to ETH/DAI); Coinbase gave no figure; customer funds not affected per Coinbase; mechanism not disclosed; advice: Coinbase hasn't asked anyone to move crypto, 'safe wallet' calls are scams, check in the app yourself",
+  "headline": "Coinbase says attackers exploited a deposit bug on Christmas Day to take company cash. Analysts put it at about $86 million. Coinbase says customer funds weren't affected.",
+  "sources": [
+   "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says",
+   "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-christmas-day-bug-151230321.html",
+   "https://blog.gridinsoft.com/coinbase-christmas-deposit-bug/"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "reel",
+  "id": "reel-day22-email-mask",
+  "topic": "Secure Yourself Day 22: never give your real email again; Sam gives a shop his real email for 10% off, the shop gets hacked and scam emails flood his inbox; Firefox Relay: relay.firefox.com > Generate new mask, sign up with it, mail still forwards, delete a leaked mask",
+  "headline": "Day 22/30: Never give a shop your real email (free email masks)",
+  "sources": [
+   "https://support.mozilla.org/en-US/kb/create-email-mask-through-firefox-relay"
+  ],
+  "dm_keyword": "MASK"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "reel",
+  "id": "reel-tv-licence-email",
+  "topic": "fake TV Licence 'payment failed' email: 'Dear Customer' not your name, link not tvlicensing.co.uk, copycat page asks for bank/card details; don't click, type tvlicensing.co.uk yourself and sign in; forward to report@phishing.gov.uk; bank 159",
+  "headline": "The fake TV Licence 'payment failed' email (UK)",
+  "sources": [
+   "https://www.tvlicensing.co.uk/scams",
+   "https://www.which.co.uk/news/article/tv-licence-scams-are-soaring-how-to-spot-a-dodgy-message-aAagk1z9ZZPm",
+   "https://www.actionfraud.police.uk/alert/action-fraud-warns-against-fake-tv-licensing-emails-as-over-2500-reports-are-made-in-two-months-alone"
+  ],
+  "dm_keyword": "TELLY"
  }
 ]

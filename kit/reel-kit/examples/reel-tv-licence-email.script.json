@@ -1,0 +1,22 @@
+{
+ "title": "The fake TV Licence 'payment failed' email (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "TV Licensing, How to spot and report TV Licence scams: scam emails often ask for an urgent payment or promise refunds; many just use your email address or say 'Dear Customer', real emails use your title and last name; links must go to tvlicensing.co.uk (or tvl.co.uk, spp.tvlicensing.co.uk, 75plan.tvlicensing.co.uk); forward scam emails to report@phishing.gov.uk; check your licence by signing in at tvlicensing.co.uk; if you entered details, contact your bank and Report Fraud. https://www.tvlicensing.co.uk/scams",
+  "Which?, TV Licence scams are soaring (9 May 2023): fake Direct Debit email 'As we couldn't take the latest payment from your bank account...' with a 'Setup a new direct debit' link. https://www.which.co.uk/news/article/tv-licence-scams-are-soaring-how-to-spot-a-dodgy-message-aAagk1z9ZZPm",
+  "Action Fraud alert: TV Licensing will never email customers, unprompted, to ask for bank details or personal information, or say you may be entitled to a refund. https://www.actionfraud.police.uk/alert/action-fraud-warns-against-fake-tv-licensing-emails-as-over-2500-reports-are-made-in-two-months-alone",
+  "Dave is a made-up example."
+ ],
+ "lines": [
+  {"text": "Your TV Licence payment failed. Would you click to fix it?", "caps": "Your *TV Licence | payment *failed. | Would you | *click | to fix it?"},
+  {"text": "Dave gets this email, with a link to update his bank details.", "caps": "Dave gets | this *email, | with a link | to update | his *bank details."},
+  {"text": "It looks real. But two things give it away.", "caps": "It looks | *real. | But *two things | give it *away."},
+  {"text": "It says Dear Customer, not his name. And the link isn't TV Licensing's own site.", "caps": "It says | *Dear Customer, | not his *name. | And the *link | isn't TV Licensing's | *own site."},
+  {"text": "Don't click. Go to tvlicensing dot co dot uk yourself and sign in.", "caps": "*Don't click. | Go to | *tvlicensing.co.uk | *yourself | and sign in."},
+  {"text": "Forward the email to report at phishing dot gov dot uk.", "caps": "*Forward | the email to | *report@phishing.gov.uk"},
+  {"text": "Comment TELLY for the checklist, and send this to someone with a new TV.", "caps": "Comment | *TELLY | for the *checklist, | and *send this | to someone | with a *new TV."},
+  {"text": "Follow for more.", "caps": "*Follow | for more."}
+ ]
+}
