@@ -1,0 +1,49 @@
+{
+ "title": "Day 23/30: How much does your browser leak? (EFF Cover Your Tracks)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 1.0,
+ "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "EFF Cover Your Tracks homepage: 'Test your browser to see how well you are protected from tracking and fingerprinting', button 'Test Your Browser'. https://coveryourtracks.eff.org/",
+  "EFF Cover Your Tracks About: the test simulates loading trackers and checks if they load; browser fingerprinting tracks browsers by configuration visible to websites; logs screen resolution, time zone, installed fonts; recommends Privacy Badger. https://coveryourtracks.eff.org/about",
+  "EFF Cover Your Tracks Learn: fingerprint examples screen resolution and installed fonts. https://coveryourtracks.eff.org/learn",
+  "Priya and the trainers are a made-up example of tracking ads."
+ ],
+ "lines": [
+  {
+   "text": "Would you let a stranger follow you into every shop?",
+   "caps": "Would you let | a *stranger | follow you | into *every shop?"
+  },
+  {
+   "text": "Priya looks at trainers once. Now they follow her everywhere.",
+   "caps": "Priya looks at | *trainers once. | Now they | *follow her | everywhere."
+  },
+  {
+   "text": "That's trackers. Your browser also leaves a fingerprint: screen size, fonts, time zone.",
+   "caps": "That's | *trackers. | Your browser | also leaves a | *fingerprint: | *screen size, | *fonts, | *time zone."
+  },
+  {
+   "text": "Want to see what they see?",
+   "caps": "Want to see | what *they see?"
+  },
+  {
+   "text": "Go to cover your tracks dot E F F dot org, and tap Test Your Browser.",
+   "caps": "Go to | *coveryourtracks | .eff.org, | and tap | *Test Your | Browser."
+  },
+  {
+   "text": "If trackers get through, add EFF's free Privacy Badger.",
+   "caps": "If trackers | get *through, | add EFF's free | *Privacy Badger."
+  },
+  {
+   "text": "Comment TRACKS and I'll send you the link.",
+   "caps": "Comment | *TRACKS | and I'll send you | the *link."
+  },
+  {
+   "text": "That's Day twenty-three. Tomorrow: stop SIM-swap fraud. Follow for more.",
+   "caps": "That's | *Day 23. | *Tomorrow: | stop | *SIM-swap | fraud. | *Follow | for more."
+  }
+ ]
+}

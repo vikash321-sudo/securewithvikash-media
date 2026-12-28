@@ -328,3 +328,39 @@ export function station(E) {
   const L = lightRig(scene, { key: '#FFF1D6', keyI: 4.4, keyPos: [5, 8, 7], target: [0, 1, 0], rimCol: '#D7E8FF', rimI: 1.0, sky: '#CFE6FF', ground: '#B8AD9A', hemiI: 1.1, shadowBox: 7 });
   return { scene, lights: L };
 }
+
+/** NEW YEAR'S EVE event gate (28 Dec 2026): dusk-blue evening plaza (story = New Year's Eve, kept clearly visible), paving, two rows of
+ *  crowd barriers leading to an ENTRY arch with string lights, a ticket-check post, a lit city skyline, and fireworks.
+ *  Gate opening at z -1 (x -2..2); people walk the lane along -z. `.fireworks(t)` animates the bursts (call every frame). */
+export function eventGate(E) {
+  const scene = new THREE.Scene(); scene.environment = E.envMap; scene.environmentIntensity = 0.55;
+  scene.background = canvasTex(64, 512, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#26336E'); gr.addColorStop(0.5, '#4A4F9A'); gr.addColorStop(0.82, '#9C78B8'); gr.addColorStop(1, '#E8A57E'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  const pv = std('#A9A6B8', 0.85, { map: pavingTex() }); pv.map.repeat.set(8, 10); const fl = sh(new THREE.Mesh(new THREE.PlaneGeometry(40, 40), pv)); fl.rotation.x = -Math.PI / 2; fl.position.z = 4; scene.add(fl);
+  const metal = std('#B9C0C9', 0.35, { metalness: 0.7 });
+  const barrier = (x, z) => { const b = new THREE.Group(); const bar = (w, h, d, px, py, pz) => b.add(box(w, h, d, metal, px, py, pz)); bar(0.04, 1.1, 0.04, 0, 0.55, -1.0); bar(0.04, 1.1, 0.04, 0, 0.55, 1.0); bar(0.04, 0.04, 2.0, 0, 1.08, 0); bar(0.04, 0.04, 2.0, 0, 0.25, 0); for (let i = -4; i <= 4; i++) bar(0.02, 0.83, 0.02, 0, 0.66, i * 0.22); bar(0.5, 0.03, 0.05, 0, 0.015, -1.0); bar(0.5, 0.03, 0.05, 0, 0.015, 1.0); b.position.set(x, 0, z); return b; };
+  for (let z = 0.2; z < 14; z += 2.05) { scene.add(barrier(-1.7, z)); scene.add(barrier(1.7, z)); }
+  // ENTRY arch
+  const navy = std('#1F2F66', 0.5); scene.add(box(0.5, 3.6, 0.5, navy, -2.3, 1.8, -1)); scene.add(box(0.5, 3.6, 0.5, navy, 2.3, 1.8, -1));
+  const sign = canvasTex(1024, 200, (g, w, h) => { g.fillStyle = '#1F2F66'; g.fillRect(0, 0, w, h); g.fillStyle = '#FFD166'; g.font = '900 96px Inter, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('ENTRY', w / 2, 80); g.fillStyle = '#FFFFFF'; g.font = '800 46px Inter, Arial'; g.fillText("NEW YEAR'S EVE · TICKETS ONLY", w / 2, 160); });
+  const top = box(5.1, 0.9, 0.3, std('#ffffff', 0.5, { map: sign }), 0, 3.9, -1); scene.add(top);
+  // string lights over the lane
+  const bulb = new THREE.SphereGeometry(0.045, 10, 8); const cols = ['#FFE6A8', '#FFD27A', '#FFF2CC'];
+  for (let s = 0; s < 4; s++) { const z0 = -1 + s * 3.2; for (let i = 0; i <= 14; i++) { const u = i / 14, x = lerpN(-2.3, 2.3, u), y = 3.4 - Math.sin(u * Math.PI) * 0.45; const m = new THREE.Mesh(bulb, new THREE.MeshStandardMaterial({ color: cols[i % 3], emissive: cols[i % 3], emissiveIntensity: 2.2 })); m.position.set(x, y, z0 + 0.6); scene.add(m); } if (s) { scene.add(box(0.08, 3.4, 0.08, navy, -2.3, 1.7, z0 + 0.6)); scene.add(box(0.08, 3.4, 0.08, navy, 2.3, 1.7, z0 + 0.6)); } }
+  // ticket check post (podium with a scanner light)
+  scene.add(box(0.5, 1.05, 0.45, std('#2B3A6B', 0.5), 1.15, 0.525, -0.6)); const scan = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.04, 0.2), new THREE.MeshStandardMaterial({ color: '#9CF0B0', emissive: '#5BE08A', emissiveIntensity: 1.2 })); scan.position.set(1.15, 1.07, -0.6); scene.add(scan);
+  // skyline with lit windows
+  const win = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#1C2447'; g.fillRect(0, 0, w, h); for (let y = 12; y < h; y += 26) for (let x = 10; x < w; x += 22) if (rnd(x * 7 + y) > 0.45) { g.fillStyle = rnd(x + y * 3) > 0.5 ? '#FFD98A' : '#FFF1C9'; g.fillRect(x, y, 10, 14); } });
+  for (let i = 0; i < 16; i++) { const hgt = 3 + rnd(i * 3) * 5, wd = 3 + rnd(i * 5) * 4; const m = new THREE.Mesh(new THREE.BoxGeometry(wd, hgt, 3), new THREE.MeshStandardMaterial({ color: '#ffffff', map: win, emissive: '#ffffff', emissiveMap: win, emissiveIntensity: 0.6 })); m.position.set(-40 + i * 5 + rnd(i) * 2, hgt / 2, -48 - rnd(i + 9) * 6); scene.add(m); }
+  // fireworks: bursts of glowing points that expand and fade, each on its own 2.4 s cycle
+  const dot = canvasTex(64, 64, (g, w, h) => { const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.4, 'rgba(255,255,255,0.8)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  const FW = [], fcols = ['#FF5A7A', '#FFD166', '#6FE3FF', '#B98CFF', '#7CFF9E'];
+  for (let b = 0; b < 7; b++) { const n = 90, geo = new THREE.BufferGeometry(), dirs = new Float32Array(n * 3); for (let i = 0; i < n; i++) { const th = rnd(b * 100 + i) * Math.PI * 2, ph = Math.acos(2 * rnd(b * 300 + i) - 1); dirs[i * 3] = Math.sin(ph) * Math.cos(th); dirs[i * 3 + 1] = Math.cos(ph); dirs[i * 3 + 2] = Math.sin(ph) * Math.sin(th); }
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(n * 3), 3)); const mat = new THREE.PointsMaterial({ color: fcols[b % 5], map: dot, size: 1.3, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false });
+    const p = new THREE.Points(geo, mat); p.frustumCulled = false; scene.add(p); FW.push({ p, dirs, n, c: [-12 + b * 4 + rnd(b) * 2, 7 + rnd(b + 4) * 5, -24 - rnd(b + 7) * 4], off: rnd(b + 11) * 2.4, R: 2.5 + rnd(b + 2) * 2 }); }
+  const fireworks = (t) => { for (const f of FW) { const k = ((t + f.off) % 2.4) / 2.4, r = f.R * (1 - Math.pow(1 - Math.min(1, k * 1.6), 3)), a = f.p.geometry.attributes.position; for (let i = 0; i < f.n; i++) a.setXYZ(i, f.c[0] + f.dirs[i * 3] * r, f.c[1] + f.dirs[i * 3 + 1] * r - k * k * 2.5, f.c[2] + f.dirs[i * 3 + 2] * r); a.needsUpdate = true; f.p.material.opacity = k < 0.08 ? k / 0.08 : Math.max(0, 1 - (k - 0.08) / 0.8); } };
+  fireworks(0);
+  const warm = new THREE.PointLight('#FFD9A0', 14, 12, 1.6); warm.position.set(0, 3.2, 1.5); scene.add(warm);
+  const L = lightRig(scene, { key: '#FFE3C0', keyI: 2.6, keyPos: [4, 7, 8], target: [0, 1, 0], rimCol: '#9DB2FF', rimI: 1.6, sky: '#9AA6E8', ground: '#6E5E56', hemiI: 1.25, shadowBox: 8 });
+  return { scene, lights: L, fireworks };
+}
+const lerpN = (a, b, k) => a + (b - a) * k;
