@@ -1,0 +1,52 @@
+[
+ {
+  "id": "incident-vodafone-uk-bank-details",
+  "image": "incident-photo.jpg",
+  "crop_y": 480,
+  "tag": "INCIDENT OF THE DAY \u00b7 DATA BREACH",
+  "place": "UK",
+  "stat": "<25K",
+  "stat_label": "CUSTOMERS",
+  "date": "28 DEC 2026",
+  "headline": "Vodafone says hackers accessed details of fewer than 25,000 UK customers. For some, that includes bank account numbers and sort codes. Expect calls and texts that already know your details.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "Vodafone found *unauthorised access* to parts of its systems on *22 December* and took them offline.",
+     "It confirmed it on *27 December*, after customers started getting *warning emails*.",
+     "Calls, texts and data are *not affected*, Vodafone says. It has told the *ICO*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Vodafone *hasn't said* how the attackers got in, or who they were.",
+     "*No criminal group* has claimed it so far.",
+     "Vodafone says it has seen *no further suspicious activity* since."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*Fewer than 25,000* Vodafone UK customers. They're being *emailed directly*.",
+     "The email lists contact details and, for some, *bank account number, sort code* and *part of the card*.",
+     "*Not included*, the email says: *passwords, PINs* or online banking logins."
+    ]
+   },
+   {
+    "title": "What you should do now",
+    "points": [
+     "A caller who knows your *sort code* can still be a *scammer*. Hang up.",
+     "Vodafone never asks you to read out a *one-time code*. Banks don't either.",
+     "Check with your bank on *159* or the number on your card. Watch your *statements*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "https://www.sixtownsdaily.co.uk/stoke/vodafone-cyber-attack-some-customers-bank-details-accessed-as-firm-with-major-stoke-on-trent-base-confirms-breach",
+   "https://www.vodafone.co.uk/newscentre/features/fraudsters-will-ask-you-for-these-details-but-vodafone-never-will/"
+  ]
+ }
+]

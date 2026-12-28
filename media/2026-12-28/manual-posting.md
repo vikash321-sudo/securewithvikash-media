@@ -49,3 +49,6 @@ After 18:00: share tonight's scam reel from the Page into 2 groups from kit/face
 
 ## Today (Sun 27 Dec), 15:00 TikTok: Cyber incident of the day carousel
 Coinbase Christmas Day deposit bug, 6 slides, in Buffer as a TikTok photo post (notification mode: add a trending sound when Buffer pings you).
+
+## Today (Mon 28 Dec), 15:00 TikTok: Cyber incident of the day carousel
+Vodafone UK breach (fewer than 25,000 customers; bank account numbers and sort codes for some), 6 slides, in Buffer as a TikTok photo post (notification mode: add a trending sound when Buffer pings you).
