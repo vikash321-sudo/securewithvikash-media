@@ -1,0 +1,22 @@
+{
+ "title": "The New Year's Eve fireworks ticket scam (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Mayor of London / City Hall: 'only tickets bought from the authorised outlet Ticketmaster will be accepted'; 'anyone who has bought a ticket from anywhere else will not be allowed entry'; 'Each year disappointed people are turned away at the gates'; City of London Police: 'Avoid offers or deals of tickets on social media or online marketplaces - these are likely to be fake, especially if you're requested to pay via bank transfer.' https://www.london.gov.uk/city-hall-warns-those-wanting-enjoy-londons-new-years-eve-fireworks-avoid-online-ticket-scams",
+  "2026 event (31 Dec 2026): tickets sold only at ticketmaster.co.uk; City Hall says tickets sold anywhere else will not be valid and will be refused entry (Crouch End News, 14 Dec 2026). https://crouchendnews.co.uk/london-new-years-eve-fireworks-national-lottery/",
+  "Ticket prices £20-£55 and Fan-to-Fan resale at face value (London Streets, 14 Dec 2026). https://londonstreets.uk/london-new-years-eve-fireworks-national-lottery-final-tickets/",
+  "Tom is a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you buy New Year's fireworks tickets from this post?", "caps": "Would you buy | *New Year's | fireworks *tickets | from this *post?"},
+  {"text": "Tom finds two on social media, and pays by bank transfer.", "caps": "Tom finds *two | on *social media, | and pays by | *bank transfer."},
+  {"text": "New Year's Eve, he reaches the gate. Turned away.", "caps": "*New Year's Eve, | he reaches | the *gate. | *Turned away."},
+  {"text": "The catch? London's fireworks only accept tickets from Ticketmaster.", "caps": "The *catch? | London's fireworks | only accept | tickets from | *Ticketmaster."},
+  {"text": "Police say social media ticket deals are likely fake.", "caps": "*Police say | social media | ticket deals | are likely *fake."},
+  {"text": "So buy only from the official seller, and never pay a stranger by bank transfer.", "caps": "So buy only | from the *official | seller, | and *never | pay a stranger | by *bank transfer."},
+  {"text": "Comment TICKET for the checklist, and send this to whoever's planning New Year.", "caps": "Comment | *TICKET | for the *checklist, | and *send this | to whoever's | planning *New Year."},
+  {"text": "Follow for more.", "caps": "*Follow | for more."}
+ ]
+}

@@ -1014,5 +1014,46 @@
    "https://www.actionfraud.police.uk/alert/action-fraud-warns-against-fake-tv-licensing-emails-as-over-2500-reports-are-made-in-two-months-alone"
   ],
   "dm_keyword": "TELLY"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "carousel",
+  "id": "incident-vodafone-uk-bank-details",
+  "topic": "Vodafone UK data breach (found 22 Dec, confirmed 27 Dec 2026): fewer than 25,000 UK customers; notification lists contact details and, for some, bank account numbers, sort codes and partial card details, plus account info; not passwords, PINs or online banking logins; method not disclosed; no group claim; ICO told; advice: callers who know your details can be scammers, Vodafone never asks you to read out a one-time code, check with bank on 159",
+  "headline": "Vodafone says hackers accessed details of fewer than 25,000 UK customers. For some, that includes bank account numbers and sort codes. Expect calls and texts that already know your details.",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "https://www.sixtownsdaily.co.uk/stoke/vodafone-cyber-attack-some-customers-bank-details-accessed-as-firm-with-major-stoke-on-trent-base-confirms-breach",
+   "https://www.vodafone.co.uk/newscentre/features/fraudsters-will-ask-you-for-these-details-but-vodafone-never-will/"
+  ],
+  "dm_keyword": null
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "reel",
+  "id": "reel-day23-cover-your-tracks",
+  "topic": "Secure Yourself Day 23: how much does your browser leak; Priya looks at trainers once and the same ad follows her onto every site; trackers + browser fingerprint (screen size, fonts, time zone); coveryourtracks.eff.org > Test Your Browser; if trackers get through add EFF's free Privacy Badger",
+  "headline": "Why the same advert follows you everywhere Day 23/30",
+  "sources": [
+   "https://coveryourtracks.eff.org/",
+   "https://coveryourtracks.eff.org/about",
+   "https://coveryourtracks.eff.org/learn"
+  ],
+  "dm_keyword": "TRACKS",
+  "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "reel",
+  "id": "reel-nye-fireworks-tickets",
+  "topic": "New Year's Eve fireworks ticket scam: Tom buys 2 tickets from a social media post by bank transfer and is turned away at the gate; City Hall: only Ticketmaster tickets accepted for London's fireworks, others refused entry; City of London Police: social media/marketplace ticket deals likely fake, especially bank transfer; buy only from the official seller, never pay a stranger by bank transfer",
+  "headline": "The New Year's Eve fireworks ticket scam (UK)",
+  "sources": [
+   "https://www.london.gov.uk/city-hall-warns-those-wanting-enjoy-londons-new-years-eve-fireworks-avoid-online-ticket-scams",
+   "https://crouchendnews.co.uk/london-new-years-eve-fireworks-national-lottery/",
+   "https://londonstreets.uk/london-new-years-eve-fireworks-national-lottery-final-tickets/"
+  ],
+  "dm_keyword": "TICKET",
+  "voice": "elevenlabs:Miles"
  }
 ]

@@ -36,7 +36,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 20 | AI can clone your voice | Set a family safe word | (no tool; NCSC / Which? advice) | 2026-12-26 (reel-day20-safe-word, keyword SAFEWORD) |
 | 21 | Apps that spy on you | Review app permissions (location, mic, contacts) | phone settings | 2026-12-27 (reel-day21-app-permissions, keyword SPY) |
 | 22 | Never give your real email again | Use email aliases for sign-ups | Firefox Relay | 2026-12-28 (reel-day22-email-mask, keyword MASK) |
-| 23 | How much does your browser leak? | Test your browser's tracking protection | EFF Cover Your Tracks | |
+| 23 | How much does your browser leak? | Test your browser's tracking protection | EFF Cover Your Tracks | 2026-12-29 (reel-day23-cover-your-tracks, keyword TRACKS) |
 | 24 | Stop SIM-swap fraud | Add a password / PIN to your mobile account | your mobile network | |
 | 25 | Old accounts are open doors | Delete accounts you don't use | JustDeleteMe | |
 | 26 | Private chats should be private | Use end-to-end encrypted messaging | Signal | |

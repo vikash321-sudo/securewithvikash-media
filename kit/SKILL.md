@@ -305,6 +305,9 @@ behind pills, dark on dark is unreadable) and `station(E)` (platform + unbranded
 (`*relay.firefox.com`, `*report@phishing.gov.uk`) by its first part, so it lands on the spoken word "relay" / "report". Copy it over
 the project's `src/core/captions.js` with the other core files.
 
+**New Year's Eve set (28 Dec):** `cyber.js` gained `eventGate(E)` (evening event lane with crowd barriers, ENTRY arch, string lights, ticket-check
+post, lit skyline; call `.fireworks(t)` every frame for the bursts). Good for any ticket, concert or event story.
+
 ## 3. Upload the files
 Copy into the media repo as `media/YYYY-MM-DD/<id>.png|mp4` (plus `<id>-cover.jpg` for reels), commit
 "content YYYY-MM-DD", push. Public URL: `https://raw.githubusercontent.com/<user>/securewithvikash-media/main/<path>`.
