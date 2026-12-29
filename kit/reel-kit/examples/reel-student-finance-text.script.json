@@ -1,0 +1,19 @@
+{
+ "title": "The fake Student Finance text (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "GOV.UK, 22 Dec 2026, 'SLC issues New Year scam warning to students': criminals impersonate SLC by text, email or phone, claiming 'there is an issue with an upcoming payment that needs urgent action', timed to payments (January starters' first payment, second payments for September starters); example urgent deadline 'failure to respond in 24 hours will result in your account being closed'; 'SLC will never ask you to confirm your personal or banking details by text message or email'; check by logging into your online account; forward scam texts free to 7726, emails to report@phishing.gov.uk; SLC and SFE don't provide services through WhatsApp. https://www.gov.uk/government/news/slc-issues-new-year-scam-warning-to-students",
+  "Maya is a made-up example; the text in the reel is a made-up example based on SLC's description, with a dummy link."
+ ],
+ "lines": [
+  {"text": "Student Finance texts about your January payment. Would you tap it?", "caps": "*Student Finance | texts about | your *January | payment. | Would you | *tap it?"},
+  {"text": "Maya's phone buzzes: a problem with her payment. Fix it in twenty-four hours, or the account closes.", "caps": "Maya's phone | *buzzes: | a *problem | with her payment. | Fix it in | *24 hours, | or the account | *closes."},
+  {"text": "The page looks real. It's a copy, built to grab her bank details.", "caps": "The page | looks *real. | It's a *copy, | built to grab | her *bank details."},
+  {"text": "Student Finance never asks for your bank details by text or email.", "caps": "Student Finance | *never asks | for your | *bank details | by *text | or *email."},
+  {"text": "Don't tap. Log in to your account yourself, and forward the text to seven seven two six.", "caps": "*Don't tap. | Log in to | your account | *yourself, | and forward | the text to | *7726."},
+  {"text": "Comment LOAN for the checklist, and send this to a student.", "caps": "Comment *LOAN | for the | checklist, | and *send this | to a *student."},
+  {"text": "Follow for more.", "caps": "*Follow | for more."}
+ ]
+}

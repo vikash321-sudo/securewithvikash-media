@@ -1,0 +1,21 @@
+{
+ "title": "Day 24/30: Your phone says SOS only. SIM-swap fraud (add a PIN to your mobile account)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "NCSC blog, 8 Dec 2026, 'SIM swap fraud: how criminals use phone numbers to access your online accounts': a technique criminals use to take control of someone's mobile number, abusing the process that moves a number to a new SIM or eSIM, typically by impersonating the victim to the provider; warning sign 'your phone suddenly losing signal or displaying SOS Only, despite normally having coverage'; advice: passkeys, 'choose app-based authentication rather than phone-based authentication', contact your mobile provider immediately if you suspect it. https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "Police Scotland, SIM swapping: 'ask your provider what extra protection they offer', turn on two-factor authentication for your phone provider and accounts. https://www.scotland.police.uk/advice/scams-and-frauds/sim-swapping",
+  "Cifas, Fraudscape 2025: unauthorised SIM swaps up 1,055% in 2024, nearly 3,000 cases; consumers should look out for notifications recommending security PINs or passwords from their telco providers. https://www.cifas.org.uk/newsroom/huge-surge-see-sim-swaps-hit-telco-and-mobile",
+  "Emma is a made-up example."
+ ],
+ "lines": [
+  {"text": "Your phone suddenly says SOS only. Would you ignore it?", "caps": "Your phone | *suddenly says | *SOS only. | Would you | *ignore it?"},
+  {"text": "Emma's signal just vanished. Across town, a scammer has moved her number onto his SIM.", "caps": "Emma's *signal | just *vanished. | Across town, | a *scammer | has moved | her *number | onto *his SIM."},
+  {"text": "He pretended to be her. Now her bank codes go to him.", "caps": "He *pretended | to be her. | Now her | *bank codes | go to *him."},
+  {"text": "Stop it today. Ask your network to add a PIN or password to your account.", "caps": "Stop it | *today. | Ask your | *network | to add a | *PIN or | *password | to your account."},
+  {"text": "Where you can, get codes from an app, not by text.", "caps": "Where you can, | get codes | from an *app, | *not by text."},
+  {"text": "Comment SIM and I'll send you the guide.", "caps": "Comment | *SIM | and I'll send you | the *guide."},
+  {"text": "That's Day twenty-four. Tomorrow: delete old accounts. Follow for more.", "caps": "That's | *Day 24. | *Tomorrow: | delete | *old accounts. | *Follow | for more."}
+ ]
+}

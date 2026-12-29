@@ -1055,5 +1055,44 @@
   ],
   "dm_keyword": "TICKET",
   "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "carousel",
+  "id": "incident-blackboard-offline",
+  "topic": "Blackboard (Anthology) learning platform taken offline worldwide from 26 Dec 2026 after unauthorised access to a limited number of customers' LMS via a single sign-on (SSO) configuration issue; ~1,000 institutions in 70+ countries use it; named: Boston, Syracuse (US), KU Leuven, Antwerp (Belgium); data at those may have been accessed, type not disclosed; no group claim; restoration began 27 Dec (24-36 h); advice: expect fake 'reset your password' emails, type your uni's address yourself, unique password + 2-step, check uni's own updates",
+  "headline": "Blackboard, the course website many universities use, went offline worldwide after hackers got into some schools' systems. Expect fake \"reset your password\" emails: don't click the links.",
+  "sources": [
+   "https://status.blackboard.com/",
+   "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "https://www.lalibre.be/belgique/enseignement/2026/12/27/panne-de-blackboard-en-plein-blocus-les-etudiants-vont-devoir-prendre-leur-mal-en-patience-VH7JCQYNTBDF5OEQAYHQ4CTUPQ/",
+   "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "reel",
+  "id": "reel-day24-sim-swap",
+  "topic": "Secure Yourself Day 24: stop SIM-swap fraud; Emma's phone shows SOS only, a scammer pretended to be her in the network's live chat and moved her number to his SIM, her bank codes go to him; ask your network to add a PIN or password to your account; where you can, get codes from an app not by text (NCSC 8 Dec 2026)",
+  "headline": "Your phone says SOS only. Would you ignore it? Day 24/30",
+  "sources": [
+   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+   "https://www.scotland.police.uk/advice/scams-and-frauds/sim-swapping",
+   "https://www.cifas.org.uk/newsroom/huge-surge-see-sim-swaps-hit-telco-and-mobile"
+  ],
+  "dm_keyword": "SIM",
+  "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "reel",
+  "id": "reel-student-finance-text",
+  "topic": "fake Student Finance text before the January payment (SLC warning 22 Dec 2026): 'problem with your January payment, update bank details in 24 hours or account closed', copycat page grabs bank details; SLC never asks for personal or bank details by text or email; don't tap, log in to your account yourself, forward to 7726",
+  "headline": "The fake Student Finance text (UK)",
+  "sources": [
+   "https://www.gov.uk/government/news/slc-issues-new-year-scam-warning-to-students"
+  ],
+  "dm_keyword": "LOAN",
+  "voice": "elevenlabs:Miles"
  }
 ]

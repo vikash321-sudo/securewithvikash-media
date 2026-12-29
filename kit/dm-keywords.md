@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-29 | LOAN, loan, Loan, loans, 🎓 | Scam alert: fake Student Finance text (Wed 30 Dec 18:00) | toolkit/guides/2026-12-30-student-finance-text.pdf | to set up |
+| 2026-12-29 | SIM, sim, Sim, sims, 📶 | Day 24/30: stop SIM-swap fraud (Wed 30 Dec 12:00) | toolkit/guides/2026-12-30-sim-swap.pdf | to set up |
 | 2026-12-28 | TICKET, ticket, Ticket, tickets, 🎟️ | Scam alert: the New Year's Eve fireworks ticket scam (Tue 29 Dec 18:00) | https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-29-nye-fireworks-tickets.pdf | to set up |
 | 2026-12-28 | TRACKS, tracks, Tracks, track, 👣 | Day 23/30: how much does your browser leak? EFF Cover Your Tracks (Tue 29 Dec 12:00) | https://coveryourtracks.eff.org (guide: https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-29-cover-your-tracks.pdf) | to set up |
 | 2026-12-27 | TELLY, telly, Telly, tellies, 📺 | Scam alert: the fake TV Licence "payment failed" email (Mon 28 Dec 18:00) | https://github.com/vikash321-sudo/securewithvikash-media/raw/main/toolkit/guides/2026-12-28-tv-licence-email.pdf | to set up |
