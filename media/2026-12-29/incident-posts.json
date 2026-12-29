@@ -1,0 +1,53 @@
+[
+ {
+  "id": "incident-blackboard-offline",
+  "image": "incident-photo.jpg",
+  "crop_y": 600,
+  "tag": "INCIDENT OF THE DAY \u00b7 DATA BREACH",
+  "place": "WORLDWIDE",
+  "stat": "70+",
+  "stat_label": "COUNTRIES",
+  "date": "29 DEC 2026",
+  "headline": "Blackboard, the course website many universities use, went offline worldwide after hackers got into some schools' systems. Expect fake \"reset your password\" emails: don't click the links.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "Blackboard took its learning platform *offline worldwide* on *26 December* after *unauthorised access*.",
+     "It's used by *nearly 1,000* universities and colleges in *70+ countries*.",
+     "It began *restoring service* on 27 December, for most within *24-36 hours*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Blackboard says attackers got in through a *single sign-on (SSO) setup problem* at some customers.",
+     "Only a *limited number* of institutions were reached, it says. It hasn't named them all.",
+     "*No criminal group* has claimed the attack so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "Named so far: *Boston* and *Syracuse* universities (US), *KU Leuven* and *Antwerp* (Belgium).",
+     "Data at those schools *may have been accessed*. Blackboard hasn't said *what data*.",
+     "Students everywhere *lost access* to notes and assignments during the outage."
+    ]
+   },
+   {
+    "title": "What you should do now",
+    "points": [
+     "Expect *fake \"reset your password\"* emails. Type your uni's web address *yourself*.",
+     "Use a *different password* for your uni account and turn on *two-step sign-in*.",
+     "Check your *uni's own updates* for deadlines and exams, not links in messages."
+    ]
+   }
+  ],
+  "sources": [
+   "https://status.blackboard.com/",
+   "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "https://www.lalibre.be/belgique/enseignement/2026/12/27/panne-de-blackboard-en-plein-blocus-les-etudiants-vont-devoir-prendre-leur-mal-en-patience-VH7JCQYNTBDF5OEQAYHQ4CTUPQ/",
+   "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026"
+  ]
+ }
+]
