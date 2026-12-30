@@ -1,0 +1,22 @@
+{
+ "title": "Day 25/30: You forgot this account. Hackers didn't (delete old accounts with JustDeleteMe)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Privacy Guides, Account Deletion: 'dormant accounts are vulnerable to data breaches'; find old accounts in your password manager or by searching your email for 'verify' or 'welcome'; check JustDeleteMe for how to delete; 'It can often be much harder to delete an account than to create one.' https://www.privacyguides.org/en/basics/account-deletion/",
+  "JustDeleteMe (justdeleteme.xyz, open source, MIT): 'A directory of direct links to delete your account from web services', each site rated easy / medium / hard / impossible. https://github.com/ryand56/jdm",
+  "NCSC: use a strong, separate password for your email account; reused passwords let criminals get into other accounts. https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
+  "itch.io breach (BleepingComputer, 23 Dec 2026): an old database of accounts registered before April 2015 was copied (already logged as the 25 Dec incident carousel; background only).",
+  "Ben and the shopping site are a made-up example."
+ ],
+ "lines": [
+  {"text": "A forgotten account can still be hacked. Would you even notice?", "caps": "A *forgotten | account | can still be | *hacked. | Would you | even *notice?"},
+  {"text": "Ben joined a shopping site years ago, and forgot it.", "caps": "Ben joined a | *shopping site | *years ago, | and *forgot it."},
+  {"text": "It got breached. Same password as his email, so they got in there too.", "caps": "It got | *breached. | *Same password | as his *email, | so they | got in | there *too."},
+  {"text": "Stop it today. Search your inbox for \"welcome\" to find old sign-ups.", "caps": "Stop it | *today. | Search your | *inbox | for *welcome | to find | old *sign-ups."},
+  {"text": "Then open JustDeleteMe, for the direct link to delete each one.", "caps": "Then open | *JustDeleteMe, | for the | *direct link | to *delete | each one."},
+  {"text": "Comment DELETE, and I'll send you the link.", "caps": "Comment | *DELETE, | and I'll send you | the *link."},
+  {"text": "That's Day twenty-five. Tomorrow: Day twenty-six, private chats. Follow for more.", "caps": "That's | *Day 25. | *Tomorrow: | Day 26, | *private chats. | *Follow | for more."}
+ ]
+}

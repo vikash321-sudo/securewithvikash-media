@@ -1,0 +1,22 @@
+{
+ "title": "Fake £20 notes: the cash buyer scam when you sell online (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "PSNI, 22 Dec 2026, 'Warning issued over circulation of counterfeit banknotes' (with the NCA's National Counterfeit Currency Unit): people selling on Facebook Marketplace and similar sites; 'Items such as mobile phones, tablets, laptops, and gaming systems may be targeted'; mainly Bank of England £20; 'If you accept cash, take time to check the notes before completing the sale.' https://www.psni.police.uk/latest-news/warning-issued-over-circulation-counterfeit-banknotes",
+  "Deeside.com, 23 Dec 2026: Cheshire Police warn Facebook Marketplace sellers of fake £20 notes used to buy phones, laptops and consoles; tilt: hologram changes between 'Twenty' and 'Pounds'; 'Bank of England' should feel raised; purple foil patch; the Bank of England does not refund fake notes. https://www.deeside.com/facebook-marketplace-sellers-warned-to-check-for-fake-20-notes/",
+  "Bank of England, How to check your banknotes: hologram words change between the value and 'Pounds' when tilted; raised print on 'Bank of England'; see-through windows; 'We cannot reimburse you for counterfeit banknotes. If you suspect that you have a counterfeit banknote, please contact the police.' https://www.bankofengland.co.uk/banknotes/counterfeit-banknotes/how-to-check-your-banknotes",
+  "Avon and Somerset Police (via Peekray, 22 Dec 2026): 'We encourage the public to use online banking when receiving payment for goods.'",
+  "Jack, the phone and the amount are a made-up example."
+ ],
+ "lines": [
+  {"text": "Someone pays cash for your old phone. Would you check it?", "caps": "Someone pays | *cash | for your | old *phone. | Would you | *check it?"},
+  {"text": "Jack sells his phone. The buyer counts out ten twenties, and leaves fast.", "caps": "Jack *sells | his phone. | The buyer | counts out | ten *twenties, | and leaves | *fast."},
+  {"text": "At the bank: fake. And the Bank of England won't refund fake notes.", "caps": "At the *bank: | *fake. | And the | Bank of England | *won't refund | fake notes."},
+  {"text": "Police warned sellers this month. Tilt each twenty: \"Twenty\" should flip to \"Pounds\".", "caps": "*Police warned | *sellers | this month. | *Tilt | each twenty: | *Twenty | should flip | to *Pounds."},
+  {"text": "Feel for raised print. Or ask for a bank transfer, and wait until it lands.", "caps": "Feel for | *raised print. | Or ask for a | *bank transfer, | and *wait | until it | *lands."},
+  {"text": "Comment CASH, and I'll send you the checklist.", "caps": "Comment | *CASH, | and I'll send you | the *checklist."},
+  {"text": "Send this to anyone selling online. Follow for more.", "caps": "Send this | to anyone | *selling online. | *Follow | for more."}
+ ]
+}
