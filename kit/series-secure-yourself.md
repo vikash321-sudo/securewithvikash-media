@@ -38,7 +38,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 22 | Never give your real email again | Use email aliases for sign-ups | Firefox Relay | 2026-12-28 (reel-day22-email-mask, keyword MASK) |
 | 23 | How much does your browser leak? | Test your browser's tracking protection | EFF Cover Your Tracks | 2026-12-29 (reel-day23-cover-your-tracks, keyword TRACKS) |
 | 24 | Stop SIM-swap fraud | Add a password / PIN to your mobile account | your mobile network | 2026-12-30 (reel-day24-sim-swap, keyword SIM) |
-| 25 | Old accounts are open doors | Delete accounts you don't use | JustDeleteMe | |
+| 25 | Old accounts are open doors | Delete accounts you don't use | JustDeleteMe | 2026-12-31 (reel-day25-old-accounts, keyword DELETE) |
 | 26 | Private chats should be private | Use end-to-end encrypted messaging | Signal | |
 | 27 | What did you just agree to? | Check an app's terms in plain English | ToS;DR | |
 | 28 | A stolen laptop shouldn't mean stolen files | Turn on disk encryption | BitLocker / FileVault | |

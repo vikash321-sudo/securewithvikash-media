@@ -1094,5 +1094,45 @@
   ],
   "dm_keyword": "LOAN",
   "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "carousel",
+  "id": "incident-google-gemini-code",
+  "topic": "Google Gemini AI model code theft (disclosed 29 Dec 2026): attacker broke into a standalone cloud testing environment on 24-25 Dec and copied code from two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon, via a vulnerability involving an employee credential; Google blocked access, no sign of model tampering, insider involvement or access to customer, user or training data; no group named; working with law enforcement; advice: expect fake 'your Google account was breached' messages, check myaccount.google.com yourself, 2-step verification or passkey",
+  "headline": "Google says a hacker copied code from two Gemini AI models over Christmas by abusing an employee's access. User data wasn't touched, it says. Ignore \"breach\" messages asking you to sign in.",
+  "sources": [
+   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "https://www.deccanherald.com/technology/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach-4271625",
+   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "reel",
+  "id": "reel-day25-old-accounts",
+  "topic": "Secure Yourself Day 25: delete old accounts; Ben joined a shopping site in 2015 and forgot it, it got breached and his old password matched his email's so his email was broken into too; search your inbox for 'welcome' to find old sign-ups, then JustDeleteMe (justdeleteme.xyz) gives the direct link to delete each one",
+  "headline": "You forgot this account. Hackers didn't. Day 25/30",
+  "sources": [
+   "https://www.privacyguides.org/en/basics/account-deletion/",
+   "https://github.com/ryand56/jdm",
+   "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online"
+  ],
+  "dm_keyword": "DELETE",
+  "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "reel",
+  "id": "reel-fake-banknotes",
+  "topic": "fake £20 notes when selling online (PSNI + NCA 22 Dec 2026, Cheshire Police 23 Dec 2026): buyer pays cash for a phone with counterfeit £20s; Bank of England can't refund fake notes; tilt the note (hologram changes between Twenty and Pounds), feel raised print, check more than one feature; or take a bank transfer and hand over only when it shows in your own banking app",
+  "headline": "Selling online? The fake £20 note scam (UK)",
+  "sources": [
+   "https://www.psni.police.uk/latest-news/warning-issued-over-circulation-counterfeit-banknotes",
+   "https://www.deeside.com/facebook-marketplace-sellers-warned-to-check-for-fake-20-notes/",
+   "https://www.bankofengland.co.uk/banknotes/counterfeit-banknotes/how-to-check-your-banknotes"
+  ],
+  "dm_keyword": "CASH",
+  "voice": "elevenlabs:Miles"
  }
 ]
