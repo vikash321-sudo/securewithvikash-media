@@ -1,0 +1,52 @@
+[
+ {
+  "id": "incident-rs-group-cyber",
+  "image": "incident-photo.jpg",
+  "crop_y": 680,
+  "tag": "INCIDENT OF THE DAY · CYBER ATTACK",
+  "place": "UK",
+  "stat": "£100M",
+  "stat_label": "SALES AT RISK",
+  "date": "31 DEC 2026",
+  "headline": "UK electronics supplier RS Group says a cyber incident forced its websites in Europe and Asia offline and could cost up to £100m in sales. Watch for fake order emails.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "*RS Group*, the UK firm behind *RS Components*, reported a *cyber incident* on *30 December*.",
+     "It hit *Europe, the Middle East, Africa* and *Asia Pacific*. RS says it's *contained*.",
+     "Websites there went *offline* and are *back*. Other services return *over the coming weeks*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "RS *hasn't said* how the attackers got in, or *when* it started.",
+     "It hasn't said who was behind it, or whether it was *ransomware*.",
+     "*Outside cyber security specialists* have been brought in to investigate."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*RS customers* who order parts online: some are being sent to *other ways to order*.",
+     "RS says *all its distribution centres* are still working.",
+     "It expects up to *£100m* in lost sales and *hasn't said* if customer data was taken."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Expect *fake \"problem with your order\"* or *\"update your payment\"* emails using RS's name.",
+     "Don't click their links. Go to the *website yourself* or use the number on your *account*.",
+     "Forward scam emails to *report@phishing.gov.uk*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.investegate.co.uk/announcement/rns/rs-group--rs1/statement-regarding-cyber-security-incident/9947372",
+   "https://bmmagazine.co.uk/news/rs-group-cyber-incident-100m-revenue/",
+   "https://breachnews.com/cyber-attacks/rs-group-cyber-incident-emea-asia-pacific/"
+  ]
+ }
+]
