@@ -1,0 +1,21 @@
+{
+ "title": "The £199 holiday deal scam (UK): check before Sunshine Saturday",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "UK Civil Aviation Authority warning ahead of Sunshine Saturday (2 Jan 2027), as reported by Wales 247 (30 Dec 2026) and West Wales Chronicle (29 Dec 2026): Tim Johnson, CAA Consumer Director: 'Sunshine Saturday is one of the biggest days in the holiday booking calendar'; advice: research the company, check the web address is genuine (fraudsters copy travel sites with small changes to the domain name), ignore unexpected deals by email/text/social media, check for ATOL protection with the CAA's Check an ATOL tool, pay by credit card for possible Section 75 protection, take out travel insurance. https://www.wales247.co.uk/holidaymakers-warned-over-scams-and-hidden-costs-ahead-of-sunshine-saturday https://www.westwaleschronicle.co.uk/blog/2026/12/29/sunshine-saturday-set-to-be-a-busy-day-for-bookings-as-uk-holidaymakers-plan-their-2027-getaway/",
+  "CAA Check an ATOL tool: https://www.caa.co.uk/atol-protection/check-an-atol/",
+  "Jade, the £199 price and the website are a made-up example."
+ ],
+ "lines": [
+  {"text": "A week in Majorca for two, just one hundred and ninety-nine pounds. Would you book it?", "caps": "A week | in *Majorca | for two, | just *£199. | Would you | *book it?"},
+  {"text": "Jade spots the deal on social media. The website looks real, but one tiny detail gives it away.", "caps": "Jade spots | the *deal | on *social media. | The website | looks *real, | but one | *tiny detail | gives it *away."},
+  {"text": "She pays by bank transfer.", "caps": "She pays | by *bank transfer."},
+  {"text": "At the airport, the check-in desk has never heard of her booking.", "caps": "At the *airport, | the *check-in desk | has *never heard | of her *booking."},
+  {"text": "The web address was one letter off. The holiday never existed.", "caps": "The *web address | was *one letter | off. | The holiday | *never existed."},
+  {"text": "Before you book a package holiday, check it's ATOL protected on the CAA's website, and pay by credit card.", "caps": "Before you book | a *package holiday, | check it's | *ATOL protected | on the *CAA's | website, | and pay by | *credit card."},
+  {"text": "Comment HOLIDAY and I'll send you the checklist. Send this to someone booking this weekend.", "caps": "Comment | *HOLIDAY | and I'll send you | the *checklist. | *Send this | to someone | booking | this *weekend."},
+  {"text": "Follow for more.", "caps": "*Follow | for more."}
+ ]
+}
