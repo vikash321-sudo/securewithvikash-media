@@ -1134,5 +1134,45 @@
   ],
   "dm_keyword": "CASH",
   "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "carousel",
+  "id": "incident-rs-group-cyber",
+  "topic": "RS Group (RS Components, UK, LSE:RS1) cyber security incident disclosed 30 Dec 2026: affected EMEA and Asia Pacific operations, contained; websites taken offline as a precaution and restored, other services back over coming weeks; distribution centres operating; one-off revenue hit unlikely above £100m; no detail on how attackers got in, ransomware or customer data; advice: expect fake RS order/payment emails, go to the site yourself, report@phishing.gov.uk",
+  "headline": "UK electronics supplier RS Group says a cyber incident forced its websites in Europe and Asia offline and could cost up to £100m in sales. Watch for fake order emails.",
+  "sources": [
+   "https://www.investegate.co.uk/announcement/rns/rs-group--rs1/statement-regarding-cyber-security-incident/9947372",
+   "https://bmmagazine.co.uk/news/rs-group-cyber-incident-100m-revenue/",
+   "https://breachnews.com/cyber-attacks/rs-group-cyber-incident-emea-asia-pacific/"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "reel",
+  "id": "reel-day26-signal",
+  "topic": "Secure Yourself Day 26: private chats should be private; a scammer has Leo's number on his SIM and tries to set up Leo's chat app on his own phone, Registration Lock asks for the PIN; Signal always end-to-end encrypted; Signal settings > Account > Registration Lock",
+  "headline": "Day 26/30: A scammer has your number. Can he open your chats?",
+  "dm_keyword": "SIGNAL",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://support.signal.org/hc/en-us/articles/10223569377562-Automatic-Key-Verification",
+   "https://ssd.eff.org/module/how-to-use-signal",
+   "https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "reel",
+  "id": "reel-fake-holiday-deal",
+  "topic": "fake holiday deal before Sunshine Saturday (2 Jan 2027, CAA warning): Jade books a £199 Majorca week for two from a social media ad, copycat site one letter off, pays by bank transfer, no booking at check-in; fix: check ATOL on the CAA's website, type the address yourself, pay by credit card (Section 75)",
+  "headline": "The £199 holiday deal scam (UK)",
+  "dm_keyword": "HOLIDAY",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://www.wales247.co.uk/holidaymakers-warned-over-scams-and-hidden-costs-ahead-of-sunshine-saturday",
+   "https://www.westwaleschronicle.co.uk/blog/2026/12/29/sunshine-saturday-set-to-be-a-busy-day-for-bookings-as-uk-holidaymakers-plan-their-2027-getaway/",
+   "https://www.caa.co.uk/atol-protection/check-an-atol/"
+  ]
  }
 ]

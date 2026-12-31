@@ -1,0 +1,22 @@
+{
+ "title": "Day 26/30: A scammer has your number. Can he open your chats? (Signal Registration Lock)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Signal Support, Automatic Key Verification: 'Signal is always end-to-end encrypted.' https://support.signal.org/hc/en-us/articles/10223569377562-Automatic-Key-Verification",
+  "EFF Surveillance Self-Defense, How to: Use Signal (reviewed 15 Jun 2026): calls have the same end-to-end encryption as messages; group chats end-to-end encrypted; 'Enabling Registration Lock prevents your phone number from being registered on a different device without the PIN'; Android: profile picture > Account > Registration Lock; iPhone: profile picture > Settings > Account > Registration Lock; 'the best way to protect against account takeovers'. https://ssd.eff.org/module/how-to-use-signal",
+  "Signal Support, Set and manage disappearing messages: Settings > Privacy > Disappearing messages > Default timer for new chats. https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages",
+  "NCSC blog 8 Dec 2026, SIM swap fraud (context for 'number on a stranger's SIM'). https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "Leo is a made-up example."
+ ],
+ "lines": [
+  {"text": "A scammer has stolen your phone number. Can he open your chats too?", "caps": "A *scammer | has stolen | your *phone number. | Can he | *open | your *chats too?"},
+  {"text": "Leo's number is on a stranger's SIM now. He tries it in a chat app on his own phone.", "caps": "Leo's *number | is on a | *stranger's SIM | now. | He *tries it | in a *chat app | on his | *own phone."},
+  {"text": "But Leo uses Signal, with Registration Lock switched on. No PIN, no way in.", "caps": "But Leo | uses *Signal, | with *Registration | *Lock | switched on. | *No PIN, | no *way in."},
+  {"text": "And every Signal chat is end-to-end encrypted, so only Leo and the person he's messaging can read it.", "caps": "And *every | Signal chat | is *end-to-end | *encrypted, | so *only | Leo and | the person | he's *messaging | can *read it."},
+  {"text": "Set it up: in Signal settings, tap Account, and switch on Registration Lock.", "caps": "Set it *up: | in Signal | *settings, | tap *Account, | and switch on | *Registration | *Lock."},
+  {"text": "Comment SIGNAL and I'll send you the steps.", "caps": "Comment | *SIGNAL | and I'll send you | the *steps."},
+  {"text": "That's Day twenty-six. Tomorrow: what did you just agree to? Follow for more.", "caps": "That's | *Day 26. | *Tomorrow: | what did you | *just agree to? | *Follow | for more."}
+ ]
+}

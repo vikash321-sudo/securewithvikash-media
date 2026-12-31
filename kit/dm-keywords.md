@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2026-12-31 | HOLIDAY, holiday, Holiday, holidays, 🏖️ | Scam alert: the £199 holiday deal (Fri 1 Jan 18:00) | toolkit/guides/2027-01-01-holiday-booking-checklist.pdf | to set up |
+| 2026-12-31 | SIGNAL, signal, Signal, signals, 🔐 | Day 26/30: private chats, Signal + Registration Lock (Fri 1 Jan 12:00) | toolkit/guides/2027-01-01-signal-registration-lock.pdf | to set up |
 | 2026-12-30 | CASH, cash, Cash, 💷, 💵 | Scam alert: fake £20 notes when you sell online (Thu 31 Dec 18:00) | toolkit/guides/2026-12-31-check-the-cash.pdf | to set up |
 | 2026-12-30 | DELETE, delete, Delete, deleted, 🗑️ | Day 25/30: delete old accounts (Thu 31 Dec 12:00) | toolkit/guides/2026-12-31-delete-old-accounts.pdf | to set up |
 | 2026-12-29 | LOAN, loan, Loan, loans, 🎓 | Scam alert: fake Student Finance text (Wed 30 Dec 18:00) | toolkit/guides/2026-12-30-student-finance-text.pdf | to set up |
