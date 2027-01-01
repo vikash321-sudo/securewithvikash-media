@@ -1,0 +1,50 @@
+[
+ {
+  "id": "incident-tui-airways-booking",
+  "image": "incident-photo.jpg",
+  "crop_y": 330,
+  "tag": "INCIDENT OF THE DAY \u00b7 DATA BREACH",
+  "place": "UK",
+  "date": "1 JAN 2027",
+  "headline": "TUI Airways says hackers got into its flight booking system through a supplier, taking passenger details and, for some, passport and partial bank details. Check your statements.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "TUI emailed customers on *30 December*: an *unauthorised third party* got into its *flight reservation system*.",
+     "The access happened between *6 and 11 December 2026*. TUI says it's now *contained*.",
+     "TUI says it told *data protection authorities* and brought in *independent cyber specialists*."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Through an *external supplier* that TUI uses to *manage flight bookings*.",
+     "TUI *hasn't named* the supplier or said *how* the attacker got in.",
+     "*No hacker group* has claimed the attack so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*TUI passengers* with bookings in that system. TUI *hasn't said how many*.",
+     "Taken: *contact details* and *booking information*.",
+     "For some: *passport details* (number, expiry, date of birth) and *partial bank details*."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Check your *card and bank statements*. Call your bank on *159* if anything looks wrong.",
+     "Expect *fake emails, texts or calls* about your *flight, a refund or a booking change*.",
+     "Check bookings only in the *TUI app* or by typing the *website yourself*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://breachnews.com/breaches/tui-airways-flight-reservation-data-breach/",
+   "https://simpleflying.com/airline-hackers-breach-booking-system/",
+   "https://beinsure.com/news/tui-airways-data-breach-exposes-passenger-passport-and-banking-details/"
+  ]
+ }
+]
