@@ -103,7 +103,7 @@ export function buildShots(E) {
     add({ id: 'S04', at: st, note: 'front door soft; the pen turns to x-ray glass (cyan) with a red glowing "?" inside on "danger"; stamps FAKE? on "fake", WRONG DOSE? on "wrong"; pill WHAT\'S REALLY INSIDE?', draw(lt, d, t) {
       doorBlur(t + 2); ctx.save(); ctx.fillStyle = 'rgba(12,18,30,0.55)'; ctx.fillRect(0, 0, 1080, 1920); ctx.restore();
       pen(ctx, 540, 860, 820, -0.12, seg(lt, 0.3, 0.8)); pill("WHAT'S REALLY INSIDE?", 540, 380, eob(seg(lt, 0.05, 0.35)), '#FFFFFF', DARK, 56);
-      stamp('FAKE?', 330, 1170, seg(lt, fk - 0.1, fk + 0.25), 96, RED, -0.1); stamp('WRONG DOSE?', 700, 1300, seg(lt, wr - 0.1, wr + 0.25), 80, RED, 0.06);
+      stamp('FAKE?', 330, 1110, seg(lt, fk - 0.1, fk + 0.25), 96, RED, -0.1); stamp('WRONG DOSE?', 700, 1230, seg(lt, wr - 0.1, wr + 0.25), 80, RED, 0.06);
     } });
     cue(st, 'whoosh', { gain: 0.45 }); cue(st + 0.35, 'zip', { gain: 0.35 }); cue(st + fk, 'tock', { gain: 0.45 }); cue(st + wr, 'tock', { gain: 0.45 }); }
 
