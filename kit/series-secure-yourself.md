@@ -40,7 +40,7 @@ Mark a day posted by filling in its date. Never skip or repeat a day. Comment-to
 | 24 | Stop SIM-swap fraud | Add a password / PIN to your mobile account | your mobile network | 2026-12-30 (reel-day24-sim-swap, keyword SIM) |
 | 25 | Old accounts are open doors | Delete accounts you don't use | JustDeleteMe | 2026-12-31 (reel-day25-old-accounts, keyword DELETE) |
 | 26 | Private chats should be private | Use end-to-end encrypted messaging | Signal | 2027-01-01 (reel-day26-signal, keyword SIGNAL) |
-| 27 | What did you just agree to? | Check an app's terms in plain English | ToS;DR | |
+| 27 | What did you just agree to? | Check an app's terms in plain English | ToS;DR | 2027-01-02 (reel-day27-terms, keyword AGREE) |
 | 28 | A stolen laptop shouldn't mean stolen files | Turn on disk encryption | BitLocker / FileVault | |
 | 29 | Is this shop real? | Check a website before you buy | Get Safe Online "Check a website" | |
 | 30 | You did it: your security plan | Recap the 30 days + make a personal plan | NCSC Cyber Aware action plan | |

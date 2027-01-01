@@ -1174,5 +1174,46 @@
    "https://www.westwaleschronicle.co.uk/blog/2026/12/29/sunshine-saturday-set-to-be-a-busy-day-for-bookings-as-uk-holidaymakers-plan-their-2027-getaway/",
    "https://www.caa.co.uk/atol-protection/check-an-atol/"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "carousel",
+  "id": "incident-tui-airways-booking",
+  "topic": "TUI Airways passenger data breach (customer email 30 Dec 2026): unauthorised third party got into TUI's flight reservation system through an unnamed external supplier used to manage flight bookings, 6-11 Dec 2026; contact details and booking info taken, for some passport details (number, expiry, date of birth) and partial bank details; number not disclosed; contained, data protection authorities told, independent specialists; no group claim; advice: check card/bank statements (159), expect fake flight/refund/booking-change messages, check bookings in the TUI app or typed website",
+  "headline": "TUI Airways says hackers got into its flight booking system through a supplier, taking passenger details and, for some, passport and partial bank details. Check your statements.",
+  "dm_keyword": null,
+  "sources": [
+   "https://breachnews.com/breaches/tui-airways-flight-reservation-data-breach/",
+   "https://simpleflying.com/airline-hackers-breach-booking-system/",
+   "https://beinsure.com/news/tui-airways-data-breach-exposes-passenger-passport-and-banking-details/"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "reel",
+  "id": "reel-day27-terms",
+  "topic": "Secure Yourself Day 27: what did you just agree to; Mia taps I agree on a free photo app's 40 pages of terms, page 30 lets it share her photos and data with partners (made-up example); Terms of Service; Didn't Read grades terms and privacy policies A (best) to E (worst); add the browser extension, tap the grade to see the bad points",
+  "headline": "You tapped \"I agree\". What did you just agree to? Day 27/30",
+  "dm_keyword": "AGREE",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read",
+   "https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg",
+   "https://addons.mozilla.org/en-GB/firefox/addon/terms-of-service-didnt-read/"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "reel",
+  "id": "reel-fake-weight-loss-jabs",
+  "topic": "fake weight-loss jabs from social media ads in January (MHRA warnings): Priya sees an ad, no prescription, half price, pen arrives in a plain envelope, no leaflet, not kept cold; could be fake or the wrong dose; MHRA seized 5,851 falsified or unlicensed weight-loss injections in 2025 (FOI via The Independent); fix: prescription from a registered pharmacy, check the GPhC register first",
+  "headline": "The fake weight-loss jab scam (UK)",
+  "dm_keyword": "JAB",
+  "voice": "elevenlabs:Miles",
+  "sources": [
+   "https://www.aol.com/news/fake-weight-loss-jab-warning-155912678.html",
+   "https://www.yahoo.com/news/articles/beware-fake-fat-jabs-lose-123436144.html",
+   "https://healthcare-management.uk/news/mhra-urges-public-avoid-illegal-online-weight-loss-medicines/"
+  ]
  }
 ]

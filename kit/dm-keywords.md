@@ -4,6 +4,8 @@ One keyword per reel, never reused within 60 days. Newest first. Paused ones sta
 
 | date set up | keyword(s) | reel | sends | status |
 |---|---|---|---|---|
+| 2027-01-01 | JAB, jab, Jab, jabs, 💉 | Scam alert: fake weight-loss jabs from social media ads (Sat 2 Jan 18:00) | toolkit/guides/2027-01-02-weight-loss-jab-checklist.pdf | to set up |
+| 2027-01-01 | AGREE, agree, Agree, agreed, 📜 | Day 27/30: what did you just agree to? ToS;DR (Sat 2 Jan 12:00) | toolkit/guides/2027-01-02-terms-didnt-read.pdf | to set up |
 | 2026-12-31 | HOLIDAY, holiday, Holiday, holidays, 🏖️ | Scam alert: the £199 holiday deal (Fri 1 Jan 18:00) | toolkit/guides/2027-01-01-holiday-booking-checklist.pdf | to set up |
 | 2026-12-31 | SIGNAL, signal, Signal, signals, 🔐 | Day 26/30: private chats, Signal + Registration Lock (Fri 1 Jan 12:00) | toolkit/guides/2027-01-01-signal-registration-lock.pdf | to set up |
 | 2026-12-30 | CASH, cash, Cash, 💷, 💵 | Scam alert: fake £20 notes when you sell online (Thu 31 Dec 18:00) | toolkit/guides/2026-12-31-check-the-cash.pdf | to set up |

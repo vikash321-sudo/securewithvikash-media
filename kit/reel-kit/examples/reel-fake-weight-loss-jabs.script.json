@@ -1,0 +1,23 @@
+{
+ "title": "Fake weight-loss jabs sold on social media (UK)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "The Independent via AOL (Tara Cobham), MHRA figures from FOI by Quick Meds: 5,851 falsified or unlicensed weight-loss injections seized by the MHRA in 2025 (407 in 2023); sold on social media, messaging apps, unverified websites; warning signs: no eligibility checks, prices far below market, no UK-registered pharmacist (check the GPhC register), poor or missing packaging and leaflet, payment by direct bank transfer, shipped without temperature control; MHRA's Andy Morling: 'Always use a registered pharmacy'. https://www.aol.com/news/fake-weight-loss-jab-warning-155912678.html",
+  "Telegraph via Yahoo, 'Beware fake fat jabs when you lose weight in new year': MHRA warning; fake injections on social media; licensed obesity drugs should be obtained from a registered pharmacy against a valid prescription (Dr Zubir Ahmed). https://www.yahoo.com/news/articles/beware-fake-fat-jabs-lose-123436144.html",
+  "Healthcare Management UK, MHRA urges public to avoid illegal online weight-loss medicines this New Year: products may be fake, contaminated, incorrectly dosed or contain unlisted ingredients; use only regulated pharmacies online or in person. https://healthcare-management.uk/news/mhra-urges-public-avoid-illegal-online-weight-loss-medicines/",
+  "Priya and the advert are a made-up example."
+ ],
+ "lines": [
+  {"text": "Would you buy a weight-loss jab from a social media advert?", "caps": "Would you *buy | a *weight-loss jab | from a | *social media | *advert?"},
+  {"text": "Priya sees one in January. No prescription, half the usual price.", "caps": "Priya sees one | in *January. | *No prescription, | *half | the usual price."},
+  {"text": "The pen arrives in a plain envelope. No leaflet, and not kept cold.", "caps": "The pen *arrives | in a *plain | envelope. | *No leaflet, | and not | kept *cold."},
+  {"text": "And that's the danger: it could be fake, the wrong dose.", "caps": "And that's | the *danger: | it could be | *fake, | the *wrong dose."},
+  {"text": "In twenty twenty-five, the UK's medicines regulator seized nearly six thousand fake or unlicensed weight-loss pens.", "caps": "In *2025, | the UK's | *medicines | *regulator | *seized | nearly | *6,000 | fake or | *unlicensed | weight-loss *pens."},
+  {"text": "Real jabs need a prescription, from a registered pharmacy.", "caps": "Real jabs | need a | *prescription, | from a | *registered | *pharmacy."},
+  {"text": "Check the pharmacy on the GPhC register first.", "caps": "*Check | the pharmacy | on the | *GPhC register | *first."},
+  {"text": "Comment JAB and I'll send you the safe-buying checklist.", "caps": "Comment | *JAB | and I'll send you | the *safe-buying | *checklist."},
+  {"text": "Send this to someone starting a new year diet. Follow for more.", "caps": "*Send this | to someone | starting a | *new year | diet. | *Follow | for more."}
+ ]
+}

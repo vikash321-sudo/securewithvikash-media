@@ -1,0 +1,23 @@
+{
+ "title": "Day 27/30: You tapped I agree. What did you just agree to? (ToS;DR)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Wikipedia, Terms of Service; Didn't Read: community project that analyses and grades the terms of service and privacy policies of major sites; services graded from A (best) to E (worst); each aspect assessed as positive, negative, blocker or neutral; extensions for Chrome, Edge, Safari, Firefox and Opera. https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read",
+  "Chrome Web Store listing: rates and labels website terms and privacy policies from very good (Class A) to very bad (Class E); shows the rating by an icon in the address bar; click it for a list of the most important rated points; open source. https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg",
+  "Firefox add-on listing: free, open-source extension; icon in the toolbar; also on Firefox for Android. https://addons.mozilla.org/en-GB/firefox/addon/terms-of-service-didnt-read/",
+  "Mia, the photo app, its forty pages and the page-thirty clause are a made-up example."
+ ],
+ "lines": [
+  {"text": "You tapped \"I agree\". Do you know what you just agreed to?", "caps": "You tapped | *\"I agree\". | Do you *know | what you | *just agreed to?"},
+  {"text": "Mia downloads a free photo app. Forty pages of terms.", "caps": "Mia downloads | a *free | photo app. | *Forty pages | of *terms."},
+  {"text": "She scrolls straight to the button.", "caps": "She *scrolls | straight to | the *button."},
+  {"text": "But buried on page thirty: the app can share her photos and data with partners.", "caps": "But *buried | on *page 30: | the app | can *share | her *photos | and *data | with *partners."},
+  {"text": "Let a free tool read it for you: Terms of Service; Didn't Read.", "caps": "Let a | *free tool | read it | for *you: | *Terms of Service; | *Didn't Read."},
+  {"text": "Add its browser extension, and sites get a grade, from A, the best, to E, the worst.", "caps": "Add its | *browser | *extension, | and sites | get a *grade, | from *A, | the best, | to *E, | the *worst."},
+  {"text": "Tap the grade to see the bad points.", "caps": "*Tap | the grade | to see | the *bad points."},
+  {"text": "Comment AGREE and I'll send you the link.", "caps": "Comment | *AGREE | and I'll send you | the *link."},
+  {"text": "That's Day twenty-seven. Tomorrow: a stolen laptop shouldn't mean stolen files. Follow for more.", "caps": "That's | *Day 27. | *Tomorrow: | a *stolen laptop | shouldn't mean | *stolen files. | *Follow | for more."}
+ ]
+}
