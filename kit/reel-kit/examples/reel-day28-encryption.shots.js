@@ -100,8 +100,8 @@ export function buildShots(E) {
   { const st = cut(1);
     add({ id: 'S02', at: st, note: 'sunny platform by the train: Tom walks off towards the train doors; his closed laptop stays on the bench; pill LAPTOP LEFT BEHIND', draw(lt, d, t) {
       thief.group.visible = false; const k = clamp(lt / d); tom.group.rotation.set(0, -Math.PI / 2 + 0.3, 0); tom.group.position.set(lerp(-1.5, -3.6, eio(k)), 0, lerp(0.95, 0.3, k)); walkPose(tom, lt * 5);
-      platform(lerpV(V3(1.2, 1.7, 7.2), V3(0.9, 1.6, 6.4), eio(k)), V3(-1.9, 0.8, 0.5), 6.5); thief.group.visible = true;
-      pill('LAPTOP LEFT BEHIND', 540, 360, eob(seg(lt, 0.3, 0.6)), '#FFFFFF', RED, 62); { const [x, y] = screen(V3(-0.75, 0.52, 0.62), cam); if (lt > 0.5) label("TOM'S LAPTOP", x + 40, y - 330, x, y - 10, eob(seg(lt, 0.5, 0.8))); }
+      platform(lerpV(V3(0.6, 1.7, 7.2), V3(0.4, 1.6, 6.4), eio(k)), V3(-1.5, 0.8, 0.5), 6.5); thief.group.visible = true;
+      pill('LAPTOP LEFT BEHIND', 540, 360, eob(seg(lt, 0.3, 0.6)), '#FFFFFF', RED, 62); { const [x, y] = screen(V3(-0.75, 0.52, 0.62), cam); if (lt > 0.5) label("TOM'S LAPTOP", Math.min(Math.max(x, 260), 820), y - 330, x, y - 10, eob(seg(lt, 0.5, 0.8))); }
     } });
     cue(st, 'whoosh', { gain: 0.45 }); cue(st + 0.35, 'pop', { gain: 0.4 }); }
 
