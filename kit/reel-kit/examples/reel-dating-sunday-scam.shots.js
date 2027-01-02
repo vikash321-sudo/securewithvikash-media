@@ -127,7 +127,7 @@ export function buildShots(E) {
   { const st = cut(6), ta = WX('talk', 6) - st;
     add({ id: 'S07', at: st, note: 'laptop card: reverse image search of Daniel\'s photo finds it on "Mark", "James" and a stock photo site; on "talk" café: Emma shows her friend the phone; pills REVERSE IMAGE SEARCH, TALK TO SOMEONE YOU TRUST (green)', draw(lt, d, t) {
       if (lt < ta - 0.15) { blurCafe(t + 6); screenCard((g, w, h) => reverse(g, w, h, seg(lt, 0.4, ta - 0.3)), eob(seg(lt, 0, 0.25)), 960); pill('🔍 REVERSE IMAGE SEARCH', 540, 380, eob(seg(lt, 0.05, 0.3)), '#FFFFFF', GREEN, 56); }
-      else { cafeShot(lt - ta, d - ta, { friend: true, pose: { shR: [70, 20, -20], elR: 70, head: [8, 30, 0] } }, V3(-0.1, 1.6, -2.9), V3(-0.2, 1.55, -2.6)); pill('TALK TO SOMEONE YOU TRUST', 540, 340, eob(seg(lt, ta - 0.15, ta + 0.15)), '#FFFFFF', GREEN, 52); }
+      else { cafeShot(lt - ta, d - ta, { friend: true, pose: { shR: [70, 20, -20], elR: 70, head: [8, 30, 0] } }, V3(-0.1, 1.6, -2.42), V3(-0.2, 1.55, -2.3)); pill('TALK TO SOMEONE YOU TRUST', 540, 340, eob(seg(lt, ta - 0.15, ta + 0.15)), '#FFFFFF', GREEN, 52); }
     } });
     cue(st, 'whoosh', { gain: 0.45 }); cue(st + 0.6, 'pop', { gain: 0.35 }); cue(st + ta, 'whoosh', { gain: 0.4 }); }
 
