@@ -1,0 +1,50 @@
+[
+ {
+  "id": "incident-blue-light-card-offline",
+  "image": "cover.jpg",
+  "crop_y": 500,
+  "tag": "INCIDENT OF THE DAY · CYBER ATTACK",
+  "place": "UK",
+  "date": "2 JAN 2027",
+  "headline": "Blue Light Card, the discount scheme for NHS and emergency services staff, took its website and app offline after finding unauthorised access. Members: watch for scam emails and texts.",
+  "slides": [
+   {
+    "title": "What happened",
+    "points": [
+     "On *31 December* Blue Light Card took its *website and app offline* as a precaution.",
+     "On *1 January* it said it had found *unauthorised access* to its systems.",
+     "As of *1 January* it gave *no date* for the site and app to come back."
+    ]
+   },
+   {
+    "title": "How they got in",
+    "points": [
+     "Blue Light Card *hasn't said how* the attackers got in.",
+     "It *hasn't said how long* they had access either.",
+     "*No hacker group* has been named or has claimed it so far."
+    ]
+   },
+   {
+    "title": "Who's affected",
+    "points": [
+     "*Members*: NHS and emergency services staff who use it for *discounts*.",
+     "The company says it is *still checking what was affected*, including *members' data*.",
+     "*No data theft confirmed* yet. It says it will *contact members* if they need to act."
+    ]
+   },
+   {
+    "title": "What to do now",
+    "points": [
+     "Be wary of *unexpected emails, texts or calls* asking for *passwords or payment details*.",
+     "Used the same password elsewhere? *Change it there* and turn on *2-step verification*.",
+     "Forward scam texts to *7726* and scam emails to *report@phishing.gov.uk*."
+    ]
+   }
+  ],
+  "sources": [
+   "https://uk.news.yahoo.com/blue-light-card-explains-why-180308027.html",
+   "https://www.systemtek.co.uk/2027/01/blue-light-card-suffers-cyber-security-breach-as-website-and-app-taken-offline/",
+   "https://skintdad.co.uk/blue-light-card-unauthorised-access/"
+  ]
+ }
+]

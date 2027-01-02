@@ -1215,5 +1215,45 @@
    "https://www.yahoo.com/news/articles/beware-fake-fat-jabs-lose-123436144.html",
    "https://healthcare-management.uk/news/mhra-urges-public-avoid-illegal-online-weight-loss-medicines/"
   ]
+ },
+ {
+  "date": "2027-01-03",
+  "kind": "reel",
+  "id": "reel-day28-encryption",
+  "topic": "Secure Yourself Day 28: a stolen laptop shouldn't mean stolen files; Tom leaves his laptop on the train, the thief doesn't need his password, takes out the drive and reads photos, bank statements and a passport scan on his own computer; fix: Windows Settings > Privacy & security > Device encryption On (BitLocker on Pro), Mac System Settings > Privacy & Security > FileVault Turn On; keep the recovery key safe",
+  "headline": "Laptop stolen? Your password won't save your files. Day 28/30",
+  "dm_keyword": "ENCRYPT",
+  "sources": [
+   "https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df",
+   "https://support.apple.com/en-ie/guide/mac-help/mh11785"
+  ],
+  "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2027-01-03",
+  "kind": "reel",
+  "id": "reel-dating-sunday-scam",
+  "topic": "Dating Sunday romance scam (first Sunday after New Year, busiest day on dating apps): Emma matches with 'Daniel', kind messages every morning, he can never video call, three weeks in an emergency and a GBP500 request; there is no Daniel, photos stolen; fix: never send money to someone you've only met online, reverse image search, talk to someone you trust; 159 + Report Fraud",
+  "headline": "The dating app romance scam (UK)",
+  "dm_keyword": "MATCH",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dating_Sunday",
+   "https://uk.finance.yahoo.com/news/bank-issues-warning-over-increase-135828730.html",
+   "https://www.radionewshub.com/articles/news-updates/Banks-missing-opportunities-to-break-spell-of-romance-scams-says-regulator"
+  ],
+  "voice": "elevenlabs:Miles"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "carousel",
+  "id": "incident-blue-light-card-offline",
+  "topic": "Blue Light Card (UK discount scheme for NHS and emergency services staff) took its website and app offline on 31 Dec 2026 as a precaution; on 1 Jan 2027 said it had identified unauthorised access to its systems; still investigating what was affected incl. member data; no data theft confirmed, no method or group named; advised members to be wary of unexpected emails, texts or calls asking for passwords or payment details",
+  "headline": "Blue Light Card, the discount scheme for NHS and emergency services staff, took its website and app offline after finding unauthorised access. Members: watch for scam emails and texts.",
+  "dm_keyword": null,
+  "sources": [
+   "https://uk.news.yahoo.com/blue-light-card-explains-why-180308027.html",
+   "https://www.systemtek.co.uk/2027/01/blue-light-card-suffers-cyber-security-breach-as-website-and-app-taken-offline/",
+   "https://skintdad.co.uk/blue-light-card-unauthorised-access/"
+  ]
  }
 ]

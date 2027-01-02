@@ -1,0 +1,22 @@
+{
+ "title": "Day 28/30: Laptop stolen? Your password won't protect your files (turn on encryption)",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Microsoft Support, Device Encryption in Windows (Windows 11 and 10): Settings > Privacy & security > Device encryption, turn the toggle On; available on a wide range of devices including Windows Home; BitLocker on Pro, Enterprise, Education; recovery key attached to your Microsoft account. https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df",
+  "Apple Support, Protect data on your Mac with FileVault: Apple menu > System Settings > Privacy & Security > FileVault, Turn On; keeps someone from getting your data without your login password; iCloud or recovery key to unlock. https://support.apple.com/en-ie/guide/mac-help/mh11785",
+  "Tom, the train and the thief are a made-up example. An unencrypted drive can be read when connected to another computer (general awareness; the fix is what the two help pages above describe)."
+ ],
+ "lines": [
+  {"text": "Your laptop has a password. So your files are safe?", "caps": "Your *laptop | has a *password. | So your files | are *safe?"},
+  {"text": "Tom leaves his laptop on the train.", "caps": "Tom *leaves | his laptop | on the *train."},
+  {"text": "The thief doesn't need his password.", "caps": "The *thief | doesn't *need | his password."},
+  {"text": "He pulls out the drive, plugs it into his own computer, and opens everything: photos, bank statements, Tom's passport scan.", "caps": "He pulls out | the *drive, | plugs it into | his *own computer, | and opens | *everything: | *photos, | *bank statements, | Tom's *passport scan."},
+  {"text": "Unless the drive is encrypted. Then it's just scrambled.", "caps": "Unless the drive | is *encrypted. | Then it's just | *scrambled."},
+  {"text": "Windows: Settings, Privacy and security, Device encryption, on.", "caps": "*Windows: | Settings, | *Privacy and security, | *Device encryption, | *on."},
+  {"text": "Mac: Privacy and Security, FileVault, on.", "caps": "*Mac: | Privacy and Security, | *FileVault, | *on."},
+  {"text": "Comment ENCRYPT and I'll send you the steps.", "caps": "Comment | *ENCRYPT | and I'll send you | the *steps."},
+  {"text": "That's Day twenty-eight. Tomorrow: is this shop real? Follow for more.", "caps": "That's | *Day 28. | *Tomorrow: | is this *shop | *real? | *Follow | for more."}
+ ]
+}

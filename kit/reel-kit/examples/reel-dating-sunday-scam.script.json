@@ -1,0 +1,23 @@
+{
+ "title": "The Dating Sunday romance scam (UK): would you send money to someone you've never met?",
+ "voice": "elevenlabs:Miles",
+ "speed": 1.0, "lead": 0.0, "outro": 1.0, "gap": 0.1,
+ "music": "cyber",
+ "sources": [
+  "Wikipedia, Dating Sunday: unofficial name for the first Sunday after New Year's Day, when dating sites and apps are busiest and see the most sign-ups; coined by Match in 2014. In 2027 that is Sunday 3 January. https://en.wikipedia.org/wiki/Dating_Sunday",
+  "Lloyds Banking Group via The Independent / Yahoo, 30 Sep 2026: romance scam reports up 24% in a year; scammers use intense messages and declarations of love, then pressure and emergencies; advice: reverse image search, speak to someone you trust before sending money, a genuine relationship should never depend on money. https://uk.finance.yahoo.com/news/bank-issues-warning-over-increase-135828730.html",
+  "FCA review reported by Radio News Hub, Oct 2025: more than GBP106m lost to romance fraud in the UK in 2024/25; Lloyds: never send money to someone you've met online; few valid reasons someone can't speak to you; image checkers show stolen photos. https://www.radionewshub.com/articles/news-updates/Banks-missing-opportunities-to-break-spell-of-romance-scams-says-regulator",
+  "Emma, Daniel and the GBP500 request are a made-up example."
+ ],
+ "lines": [
+  {"text": "Today is the busiest day of the year on dating apps. And for romance scammers.", "caps": "Today is the | *busiest day | of the year | on *dating apps. | And for | *romance scammers."},
+  {"text": "Emma matches with Daniel. Kind, funny, messages every morning.", "caps": "Emma *matches | with *Daniel. | *Kind, | *funny, | messages | every *morning."},
+  {"text": "But he can never video call.", "caps": "But he can | *never | *video call."},
+  {"text": "Three weeks in: an emergency. Could she send five hundred pounds?", "caps": "*Three weeks in: | an *emergency. | Could she send | *£500?"},
+  {"text": "There is no Daniel. His photos are stolen.", "caps": "There is | *no Daniel. | His photos | are *stolen."},
+  {"text": "Never send money to someone you've only met online.", "caps": "*Never | send *money | to someone | you've only | met *online."},
+  {"text": "Reverse image search their photos, and talk to someone you trust.", "caps": "*Reverse image search | their photos, | and *talk | to someone | you *trust."},
+  {"text": "Comment MATCH for my red flags checklist, and send this to a friend on the apps.", "caps": "Comment | *MATCH | for my | *red flags | checklist, | and *send this | to a friend | on the apps."},
+  {"text": "Follow for more.", "caps": "*Follow | for more."}
+ ]
+}
